@@ -176,7 +176,12 @@ def send_whatsapp_alert(cfg: dict, message: str):
         f"https://api.callmebot.com/whatsapp.php"
         f"?phone={quote_plus(phone)}&text={quote_plus(message)}&apikey={quote_plus(apikey)}"
     )
-    requests.get(url, timeout=15)
+    try:
+        r = requests.get(url, timeout=15)
+        print(f"WhatsApp status={r.status_code}")
+    except Exception as exc:
+        print(f"WhatsApp error={exc}")
+    time.sleep(3)
 
 
 def record_snapshot(asin: str, price: float, was_price: float):
@@ -206,15 +211,23 @@ def run_once(cfg: dict):
 
     exported = []
     seen = set()
+    market_checks = 0
     for product in candidates:
         if product["id"] in seen or product["currentPrice"] <= 0:
             continue
         seen.add(product["id"])
 
-        # Compare with Egyptian local market (B.TECH / Jumia)
-        eg_price, eg_source = fetch_egypt_market_min(product["name"], product["avg90"])
+        # Check multi-store Egyptian market for discounted items or top 35 items
+        has_discount = product["wasPrice"] > product["currentPrice"] * 1.15
+        if has_discount or market_checks < 35:
+            market_checks += 1
+            eg_price, eg_source = fetch_egypt_market_min(product["name"], product["currentPrice"])
+        else:
+            eg_price, eg_source = None, "Amazon Baseline"
         if eg_price:
-            product["marketMin"] = min(product["marketMin"], eg_price)
+            product["marketMin"] = eg_price
+            product["avg90"] = eg_price
+            product["history"] = [eg_price, product["currentPrice"]]
             product["competitorSource"] = eg_source
         else:
             product["competitorSource"] = eg_source
@@ -241,12 +254,11 @@ def run_once(cfg: dict):
         if verdict.verdict_type in ("GLITCH", "REAL"):
             buy_url = f"https://www.{domain}/dp/{product['id']}"
             img_url = product.get("imageUrl", "")
+            short_name = verdict.name[:85] + ("..." if len(verdict.name) > 85 else "")
             plain_msg = (
-                f"[{verdict.verdict_type}] {verdict.name}\n"
-                f"السعر: {product['currentPrice']:,.0f} | السوق ({product['competitorSource']}): {product['marketMin']:,.0f}\n"
-                f"{verdict.reason}\n"
-                f"رابط الشراء: {buy_url}"
-                + (f"\nصورة المنتج: {img_url}" if img_url else "")
+                f"[{verdict.verdict_type}] {short_name}\n"
+                f"السعر: {product['currentPrice']:,.0f} ج.م | السوق ({product['competitorSource']}): {product['marketMin']:,.0f} ج.م\n"
+                f"الخصم: {verdict.real_discount_vs_avg_pct:.0f}% | {buy_url}"
             )
             send_whatsapp_alert(cfg, plain_msg)
             tg_msg = (
@@ -257,6 +269,7 @@ def run_once(cfg: dict):
             )
             send_telegram_alert(cfg, tg_msg, image_url=img_url)
 
+    print(f"Scan complete: {len(exported)} unique products evaluated.")
     if exported:
         EXPORT_PATH.write_text(json.dumps({"deals": exported}, ensure_ascii=False, indent=2), encoding="utf-8")
 

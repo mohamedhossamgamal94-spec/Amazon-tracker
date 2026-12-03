@@ -1,11 +1,10 @@
 """
 Full-Category Amazon.eg Scanner
 Scans Amazon.eg Today's Deals, Best Sellers, Movers & Shakers, and all major departments.
-Computes per-category peer median prices to catch both sudden drops and underpriced listings
-(even from new/unknown sellers with zero price history).
+Uses each product's own Amazon list/was price (never a mixed-category median) so cheap cables
+don't trigger false alarms, and pairs with Egyptian market comparison in monitor.py.
 """
 
-import statistics
 import time
 from typing import Dict, List
 from bs4 import BeautifulSoup
@@ -19,7 +18,6 @@ HEADERS = {
     "Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8,en;q=0.7",
 }
 
-# All major Amazon.eg departments & deal hubs
 AMAZON_EG_FEEDS = [
     ("عروض اليوم", "https://www.amazon.eg/gp/goldbox"),
     ("الأكثر مبيعاً - إلكترونيات", "https://www.amazon.eg/gp/bestsellers/electronics"),
@@ -94,12 +92,17 @@ def _scrape_feed(category_name: str, url: str, max_items: int = 25) -> List[Dict
         if current_price <= 0:
             continue
 
+        baseline = max(current_price, was_price)
         items.append({
             "id": asin,
             "name": name,
             "category": category_name,
             "currentPrice": current_price,
-            "wasPrice": max(current_price, was_price),
+            "wasPrice": baseline,
+            "avg90": baseline,
+            "minHist": current_price,
+            "marketMin": baseline,
+            "history": [baseline, current_price],
             "imageUrl": image_url,
             "sellerName": "Amazon.eg",
             "sellerRating": 85.0,
@@ -109,15 +112,6 @@ def _scrape_feed(category_name: str, url: str, max_items: int = 25) -> List[Dict
         if len(items) >= max_items:
             break
 
-    if len(items) >= 3:
-        peer_prices = [x["currentPrice"] for x in items]
-        peer_median = statistics.median(peer_prices)
-        min_p = min(peer_prices)
-        for item in items:
-            item["avg90"] = peer_median
-            item["minHist"] = min_p
-            item["marketMin"] = peer_median
-            item["history"] = [peer_median, item["currentPrice"]]
     return items
 
 
