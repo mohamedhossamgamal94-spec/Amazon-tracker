@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رادار صفقات أمازون | كاشف غلطات التسعير والخصومات الوهمية</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #0b1120;
+      color: #e2e8f0;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .glass-card {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(51, 65, 85, 0.7);
+      backdrop-filter: blur(10px);
+    }
+    .pulse-dot {
+      animation: pulse-ring 1.8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    @keyframes pulse-ring {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Top Navbar -->
+  <header class="sticky top-0 z-30 border-b border-slate-800 bg-slate-950/90 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
+          <i data-lucide="radar" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base sm:text-lg font-extrabold text-white tracking-tight">رادار صفقات أمازون</h1>
+            <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
+              محرك التحقق الذكي
+            </span>
+          </div>
+          <p class="text-xs text-slate-400">كاشف غلطات التسعير (Price Glitches) وفلترة الخصومات الوهمية</p>
+        </div>
+      </div>
+
+      <nav class="flex items-center gap-1.5 bg-slate-900 p-1 rounded-xl border border-slate-800">
+        <button type="button" data-tab="radar" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition bg-emerald-500 text-slate-950">
+          الرادار المباشر
+        </button>
+        <button type="button" data-tab="analyzer" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition text-slate-300 hover:text-white">
+          فاحص أي منتج
+        </button>
+        <button type="button" data-tab="rules" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition text-slate-300 hover:text-white">
+          قواعد التنبيه والربط
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-5 z-50 hidden max-w-sm rounded-xl border border-emerald-500/40 bg-slate-900 px-4 py-3 text-sm text-slate-100 shadow-2xl"></div>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- Notice Banner -->
+    <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-amber-200">
+      <div class="flex items-center gap-2">
+        <i data-lucide="info" class="w-4 h-4 shrink-0 text-amber-400"></i>
+        <span id="liveStatusText">
+          جاري تحميل آخر بيانات الفحص المباشر من <code class="bg-slate-900 px-1.5 py-0.5 rounded text-amber-300">deals_export.json</code>...
+        </span>
+      </div>
+      <div class="flex items-center gap-2">
+        <label class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-100 font-bold transition">
+          <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+          <span>استيراد JSON</span>
+          <input id="importJsonInput" type="file" accept=".json" class="hidden" />
+        </label>
+        <button type="button" id="exportJsonBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-semibold transition">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i>
+          <span>تصدير</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- KPI Row -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+          <span>غلطات تسعير مكتشفة</span>
+          <i data-lucide="zap" class="w-4 h-4 text-rose-400"></i>
+        </div>
+        <div id="kpiGlitch" class="text-2xl font-extrabold text-rose-400 tabular-nums">0</div>
+        <div class="text-[11px] text-slate-400 mt-1">هبوط حاد ≥ 55% عن المتوسط</div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+          <span>عروض حقيقية تستاهل</span>
+          <i data-lucide="badge-check" class="w-4 h-4 text-emerald-400"></i>
+        </div>
+        <div id="kpiReal" class="text-2xl font-extrabold text-emerald-400 tabular-nums">0</div>
+        <div class="text-[11px] text-slate-400 mt-1">أقل من السوق ومتوسط 90 يوم</div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+          <span>خصومات وهمية مرفوضة</span>
+          <i data-lucide="shield-alert" class="w-4 h-4 text-amber-400"></i>
+        </div>
+        <div id="kpiFake" class="text-2xl font-extrabold text-amber-400 tabular-nums">0</div>
+        <div class="text-[11px] text-slate-400 mt-1">تضخيم سعر شطب لإغراء المشتري</div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+          <span>متوسط التوفير الحقيقي</span>
+          <i data-lucide="trending-down" class="w-4 h-4 text-sky-400"></i>
+        </div>
+        <div id="kpiAvgSave" class="text-2xl font-extrabold text-sky-400 tabular-nums">0%</div>
+        <div class="text-[11px] text-slate-400 mt-1">مقارنة بمتوسط 90 يوم الفعلي</div>
+      </div>
+    </section>
+
+    <!-- TAB 1: RADAR FEED -->
+    <section id="tab-radar" class="space-y-4">
+      <!-- Filters Bar -->
+      <div class="glass-card rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" data-filter="ALL" class="filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-700 text-white">الكل</button>
+          <button type="button" data-filter="GLITCH" class="filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900 text-rose-300 border border-rose-500/30 hover:bg-rose-500/15">🚨 غلطة تسعير</button>
+          <button type="button" data-filter="REAL" class="filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/15">✅ عرض حقيقي</button>
+          <button type="button" data-filter="FAKE" class="filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900 text-amber-300 border border-amber-500/30 hover:bg-amber-500/15">⚠️ خصم وهمي</button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+          <div class="relative w-full sm:w-56">
+            <input id="searchInput" type="text" placeholder="ابحث باسم المنتج أو ASIN..." class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 pr-8 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
+            <i data-lucide="search" class="w-3.5 h-3.5 text-slate-500 absolute right-2.5 top-2.5"></i>
+          </div>
+          <select id="categoryFilter" class="rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-emerald-500">
+            <option value="ALL">كل الأقسام</option>
+            <option value="إلكترونيات">إلكترونيات</option>
+            <option value="لابتوب وكمبيوتر">لابتوب وكمبيوتر</option>
+            <option value="أجهزة منزلية">أجهزة منزلية</option>
+            <option value="ساعات وإكسسوارات">ساعات وإكسسوارات</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Main Grid: List + Detail Chart -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div id="dealsList" class="lg:col-span-7 space-y-3"></div>
+
+        <!-- Selected Deal Deep Inspection -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-2xl p-5 sticky top-20 space-y-4">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span id="detailBadge" class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold mb-1.5"></span>
+                <h2 id="detailTitle" class="text-base font-extrabold text-white leading-snug">اختر منتجاً للفحص</h2>
+                <p id="detailMeta" class="text-xs text-slate-400 mt-0.5"></p>
+              </div>
+              <div class="text-left shrink-0">
+                <div class="text-[11px] text-slate-400">تقييم المصداقية</div>
+                <div id="detailScore" class="text-2xl font-extrabold tabular-nums text-emerald-400">--</div>
+              </div>
+            </div>
+
+            <!-- Verdict Explanation Box -->
+            <div id="detailReasonBox" class="rounded-xl p-3 text-xs leading-relaxed border"></div>
+
+            <!-- Price Breakdown Table -->
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+                <div class="text-slate-400">السعر الحالي على أمازون</div>
+                <div id="detailCurrent" class="text-base font-extrabold text-white tabular-nums mt-0.5">--</div>
+              </div>
+              <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+                <div class="text-slate-400">سعر الشطب المزعوم</div>
+                <div id="detailWas" class="text-base font-bold text-slate-400 line-through tabular-nums mt-0.5">--</div>
+              </div>
+              <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+                <div class="text-slate-400">المتوسط الفعلي (90 يوم)</div>
+                <div id="detailAvg90" class="text-base font-extrabold text-sky-300 tabular-nums mt-0.5">--</div>
+              </div>
+              <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+                <div class="text-slate-400">أقل سعر في السوق المنافس</div>
+                <div id="detailMarket" class="text-base font-extrabold text-purple-300 tabular-nums mt-0.5">--</div>
+              </div>
+            </div>
+
+            <!-- Chart -->
+            <div>
+              <div class="text-xs font-bold text-slate-300 mb-2">منحنى السعر التاريخي (90 يوم) مقابل المنافسين</div>
+              <div class="relative h-60 w-full">
+                <canvas id="radarChart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: INTERACTIVE ANALYZER -->
+    <section id="tab-analyzer" class="hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <form id="analyzerForm" class="lg:col-span-5 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="text-base font-extrabold text-white">افحص أي منتج بنفسك</h2>
+            <div class="flex gap-1.5">
+              <button type="button" data-preset="glitch" class="preset-btn px-2 py-1 rounded-lg bg-rose-500/15 text-rose-300 text-[11px] font-bold border border-rose-500/30">مثال غلطة</button>
+              <button type="button" data-preset="fake" class="preset-btn px-2 py-1 rounded-lg bg-amber-500/15 text-amber-300 text-[11px] font-bold border border-amber-500/30">مثال وهمي</button>
+              <button type="button" data-preset="trap200" class="preset-btn px-2 py-1 rounded-lg bg-purple-500/15 text-purple-300 text-[11px] font-bold border border-purple-500/30">مثال 200 بدل 10,000</button>
+            </div>
+          </div>
+
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block text-slate-300 font-semibold mb-1">اسم المنتج أو ASIN</label>
+              <input id="inName" type="text" required value="سماعة Sony WH-1000XM5 لاسلكية" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 focus:outline-none focus:border-emerald-500" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">السعر الحالي (ج.م)</label>
+                <input id="inCurrent" type="number" min="1" step="any" required value="13999" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 tabular-nums focus:outline-none focus:border-emerald-500" />
+              </div>
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">سعر الشطب المعروض (ج.م)</label>
+                <input id="inWas" type="number" min="1" step="any" required value="19500" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 tabular-nums focus:outline-none focus:border-emerald-500" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">متوسط آخر 90 يوم (ج.م)</label>
+                <input id="inAvg90" type="number" min="1" step="any" required value="14200" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 tabular-nums focus:outline-none focus:border-emerald-500" />
+              </div>
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">أقل سعر تاريخي (ج.م)</label>
+                <input id="inMinHist" type="number" min="1" step="any" required value="12800" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 tabular-nums focus:outline-none focus:border-emerald-500" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">أقل سعر عند المنافسين (ج.م)</label>
+                <input id="inMarket" type="number" min="1" step="any" required value="14100" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 tabular-nums focus:outline-none focus:border-emerald-500" />
+              </div>
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">القسم</label>
+                <select id="inCategory" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 focus:outline-none focus:border-emerald-500">
+                  <option value="إلكترونيات">إلكترونيات</option>
+                  <option value="لابتوب وكمبيوتر">لابتوب وكمبيوتر</option>
+                  <option value="أجهزة منزلية">أجهزة منزلية</option>
+                  <option value="ساعات وإكسسوارات">ساعات وإكسسوارات</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="flex items-center gap-2 pt-1 cursor-pointer select-none">
+              <input id="inTrustedSeller" type="checkbox" checked class="w-4 h-4 accent-emerald-500 rounded" />
+              <span class="text-slate-200 font-semibold">البائع معروف / موثوق (أمازون أو تقييم عالي)</span>
+            </label>
+          </div>
+
+          <div class="flex gap-2 pt-1">
+            <button type="submit" class="flex-1 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm transition">
+              تحليل وكشف حقيقة العرض
+            </button>
+            <button type="button" id="addToRadarBtn" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-bold text-xs transition">
+              + أضف للرادار
+            </button>
+          </div>
+        </form>
+
+        <!-- Analyzer Result -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div>
+              <span id="anBadge" class="inline-block px-3 py-1 rounded-full text-xs font-extrabold mb-1"></span>
+              <h3 id="anTitle" class="text-lg font-extrabold text-white">نتيجة التحليل</h3>
+            </div>
+            <div class="text-center px-4 py-2 rounded-2xl bg-slate-900 border border-slate-800">
+              <div class="text-[11px] text-slate-400">مؤشر الصدق</div>
+              <div id="anScore" class="text-2xl font-extrabold tabular-nums">--</div>
+            </div>
+          </div>
+
+          <div id="anSummary" class="rounded-xl p-3.5 text-xs sm:text-sm leading-relaxed border"></div>
+
+          <div class="grid grid-cols-3 gap-3 text-xs">
+            <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+              <div class="text-slate-400">الخصم المعلن (المظهري)</div>
+              <div id="anClaimedDisc" class="text-lg font-extrabold text-slate-300 tabular-nums mt-0.5">--</div>
+            </div>
+            <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+              <div class="text-slate-400">التوفير الحقيقي (عن 90 يوم)</div>
+              <div id="anRealDisc" class="text-lg font-extrabold text-emerald-400 tabular-nums mt-0.5">--</div>
+            </div>
+            <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+              <div class="text-slate-400">نسبة تضخيم سعر الشطب</div>
+              <div id="anInflation" class="text-lg font-extrabold text-amber-400 tabular-nums mt-0.5">--</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="text-xs font-bold text-slate-300 mb-2">مقارنة بصرية بين السعر الحالي والتاريخي والمنافسين</div>
+            <div class="relative h-60 w-full">
+              <canvas id="analyzerChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ALERT RULES & PYTHON ENGINE -->
+    <section id="tab-rules" class="hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-6 glass-card rounded-2xl p-5 space-y-4">
+          <h2 class="text-base font-extrabold text-white">ضبط حساسية الرادار والتنبيهات</h2>
+          <p class="text-xs text-slate-400">عدّل المعايير دي عشان تغيّر تصنيف العروض في الرادار فوراً وتولّد ملف الإعدادات <code class="text-emerald-300">config.json</code> لمحرك البايثون.</p>
+
+          <div class="space-y-4 text-xs">
+            <div>
+              <div class="flex justify-between font-bold mb-1">
+                <span>حد غلطة التسعير (هبوط عن متوسط 90 يوم)</span>
+                <span id="lblGlitch" class="text-rose-400 tabular-nums">55%</span>
+              </div>
+              <input id="ruleGlitch" type="range" min="35" max="85" value="55" class="w-full accent-rose-500" />
+            </div>
+
+            <div>
+              <div class="flex justify-between font-bold mb-1">
+                <span>الحد الأدنى للعرض الحقيقي (توفير فعلي)</span>
+                <span id="lblReal" class="text-emerald-400 tabular-nums">15%</span>
+              </div>
+              <input id="ruleReal" type="range" min="5" max="45" value="15" class="w-full accent-emerald-500" />
+            </div>
+
+            <div>
+              <div class="flex justify-between font-bold mb-1">
+                <span>حد كشف تضخيم سعر الشطب (Fake List Price)</span>
+                <span id="lblInflation" class="text-amber-400 tabular-nums">20%</span>
+              </div>
+              <input id="ruleInflation" type="range" min="10" max="60" value="20" class="w-full accent-amber-500" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 pt-2">
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">سوق أمازون المستهدف</label>
+                <select id="ruleDomain" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100">
+                  <option value="amazon.eg">amazon.eg (مصر)</option>
+                  <option value="amazon.sa">amazon.sa (السعودية)</option>
+                  <option value="amazon.ae">amazon.ae (الإمارات)</option>
+                  <option value="amazon.com">amazon.com (أمريكا)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">فترة الفحص (بالدقائق)</label>
+                <input id="ruleInterval" type="number" min="1" max="120" value="5" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 tabular-nums" />
+              </div>
+            </div>
+          </div>
+
+          <button type="button" id="downloadConfigBtn" class="w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm transition">
+            تحميل config.json لمحرك المراقبة
+          </button>
+        </div>
+
+        <div class="lg:col-span-6 glass-card rounded-2xl p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-base font-extrabold text-white">معاينة ملف config.json</h2>
+            <button type="button" id="copyConfigBtn" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 border border-slate-700">نسخ</button>
+          </div>
+          <pre id="configPreview" dir="ltr" class="rounded-xl bg-slate-950 border border-slate-800 p-4 text-xs text-emerald-300 overflow-x-auto leading-relaxed"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Initial sample dataset (clearly marked as simulation data for testing)
+    const INITIAL_DEALS = [
+      {
+        id: "B0FRIDGE2000",
+        name: "ثلاجة نوفروست 16 قدم (2,000 بدل 10,000 - بائع غير معروف)",
+        category: "أجهزة منزلية",
+        currentPrice: 2000,
+        wasPrice: 10000,
+        avg90: 9800,
+        minHist: 9100,
+        marketMin: 9700,
+        sellerName: "متجر جديد (بائع غير معروف)",
+        isTrustedSeller: false,
+        competitorSource: "B.TECH / Carrefour",
+        history: [9900, 9800, 9750, 9850, 9800, 2000],
+        timestamp: "منذ دقيقة"
+      },
+      {
+        id: "B09XS7JWHH",
+        name: "سماعة Sony WH-1000XM5 اللاسلكية بعزل الضوضاء",
+        category: "إلكترونيات",
+        currentPrice: 5499,
+        wasPrice: 17500,
+        avg90: 15200,
+        minHist: 13400,
+        marketMin: 14900,
+        competitorSource: "Noon / 2B",
+        history: [15400, 15200, 14900, 15500, 15100, 14800, 15200, 5499],
+        timestamp: "منذ 3 دقائق"
+      },
+      {
+        id: "B0CHX2F5QT",
+        name: "شاشة LG UltraGear 27 بوصة QHD 165Hz",
+        category: "لابتوب وكمبيوتر",
+        currentPrice: 9800,
+        wasPrice: 14000,
+        avg90: 13200,
+        minHist: 10500,
+        marketMin: 12900,
+        competitorSource: "El-Badr / Sigma",
+        history: [13500, 13400, 13100, 13200, 12900, 13300, 13000, 9800],
+        timestamp: "منذ 11 دقيقة"
+      },
+      {
+        id: "B0BSHF7WHW",
+        name: "ساعة ذكية Amazfit GTR 4 مقاومة للماء",
+        category: "ساعات وإكسسوارات",
+        currentPrice: 7450,
+        wasPrice: 12999,
+        avg90: 7600,
+        minHist: 6900,
+        marketMin: 7300,
+        competitorSource: "Noon / Jumia",
+        history: [7500, 7700, 7600, 7400, 7800, 7550, 7600, 7450],
+        timestamp: "منذ 19 دقيقة"
+      },
+      {
+        id: "B09V3KXJPB",
+        name: "ماكينة قهوة De'Longhi Dedica Arte EC885",
+        category: "أجهزة منزلية",
+        currentPrice: 4100,
+        wasPrice: 11500,
+        avg90: 10800,
+        minHist: 9200,
+        marketMin: 10500,
+        competitorSource: "B.TECH / Noon",
+        history: [10900, 10700, 10800, 11000, 10600, 10850, 10750, 4100],
+        timestamp: "منذ 27 دقيقة"
+      },
+      {
+        id: "B0C1H26C46",
+        name: "راوتر TP-Link Archer AX55 Wi-Fi 6",
+        category: "لابتوب وكمبيوتر",
+        currentPrice: 3150,
+        wasPrice: 5200,
+        avg90: 3250,
+        minHist: 2850,
+        marketMin: 3100,
+        competitorSource: "Noon",
+        history: [3200, 3300, 3250, 3190, 3280, 3220, 3250, 3150],
+        timestamp: "منذ 40 دقيقة"
+      },
+      {
+        id: "B0BDJ279KM",
+        name: "قلاية هوائية Philips Essential XL 6.2 لتر",
+        category: "أجهزة منزلية",
+        currentPrice: 5600,
+        wasPrice: 8200,
+        avg90: 7400,
+        minHist: 6100,
+        marketMin: 7150,
+        competitorSource: "Carrefour / B.TECH",
+        history: [7500, 7400, 7350, 7450, 7300, 7400, 7350, 5600],
+        timestamp: "منذ ساعة"
+      }
+    ];
+
+    let state = {
+      deals: [...INITIAL_DEALS],
+      filter: "ALL",
+      category: "ALL",
+      search: "",
+      selectedId: INITIAL_DEALS[0].id,
+      rules: {
+        glitchDropPct: 55,
+        realDealPct: 15,
+        fakeInflationPct: 20,
+        domain: "amazon.eg",
+        intervalMinutes: 5
+      }
+    };
+
+    let radarChartInstance = null;
+    let analyzerChartInstance = null;
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add("hidden"), 3200);
+    }
+
+    function fmtPrice(n) {
+      return Number(n || 0).toLocaleString("en-US", { maximumFractionDigits: 0 }) + " ج.م";
+    }
+
+    // Core Deal & Glitch Evaluation Engine
+    function evaluateDeal(item) {
+      const current = Math.max(1, Number(item.currentPrice));
+      const was = Math.max(current, Number(item.wasPrice || current));
+      const avg90 = Math.max(1, Number(item.avg90 || current));
+      const minHist = Math.max(1, Number(item.minHist || avg90));
+      const marketMin = Math.max(1, Number(item.marketMin || avg90));
+
+      const claimedDiscountPct = ((was - current) / was) * 100;
+      const realDiscountVsAvgPct = ((avg90 - current) / avg90) * 100;
+      const vsMarketPct = ((marketMin - current) / marketMin) * 100;
+      const listInflationPct = ((was - avg90) / avg90) * 100;
+
+      let type = "FAKE";
+      let label = "⚠️ خصم وهمي / مضلل";
+      let score = 25;
+      let reason = "";
+
+      const isTrusted = item.isTrustedSeller !== false;
+      const sellerLabel = item.sellerName || (isTrusted ? "أمازون / بائع موثوق" : "بائع غير معروف");
+
+      const sellerNote = isTrusted ? `بائع موثوق (${sellerLabel})` : `بائع غير معروف (${sellerLabel}) — راجع وقرر بنفسك`;
+
+      if (realDiscountVsAvgPct >= state.rules.glitchDropPct && vsMarketPct >= 35) {
+        type = "GLITCH";
+        label = isTrusted ? "🚨 غلطة تسعير (بائع موثوق)" : "🚨 غلطة تسعير (بائع غير معروف)";
+        score = Math.min(99, Math.round(78 + realDiscountVsAvgPct * 0.25));
+        reason = `هبوط ضخم بنسبة ${realDiscountVsAvgPct.toFixed(1)}% عن متوسط الـ 90 يوم (${fmtPrice(avg90)}) وأقل من المنافسين بـ ${vsMarketPct.toFixed(1)}%. حالة البائع: ${sellerNote}.`;
+      } else if (realDiscountVsAvgPct >= state.rules.realDealPct && vsMarketPct >= 5) {
+        type = "REAL";
+        label = "✅ عرض حقيقي يستاهل";
+        score = Math.min(95, Math.round(62 + realDiscountVsAvgPct * 0.9 + (current <= minHist ? 10 : 0)));
+        reason = `توفير فعلي ${realDiscountVsAvgPct.toFixed(1)}% عن متوسط السعر التاريخي (${fmtPrice(avg90)})، والسعر أرخص من السوق المنافس (${fmtPrice(marketMin)}) بنسبة ${vsMarketPct.toFixed(1)}%.`;
+      } else {
+        type = "FAKE";
+        label = "⚠️ خصم وهمي / تلاعب";
+        const inflationNote = listInflationPct >= state.rules.fakeInflationPct
+          ? `تم تضخيم "سعر الشطب" بنسبة ${listInflationPct.toFixed(1)}% فوق المتوسط الفعلي لإظهار خصم ${claimedDiscountPct.toFixed(0)}%، بينما `
+          : "";
+        score = Math.max(8, Math.round(40 - Math.max(0, listInflationPct) * 0.5 + realDiscountVsAvgPct));
+        reason = `${inflationNote}السعر الحالي (${fmtPrice(current)}) قريب جداً من متوسط الـ 90 يوم (${fmtPrice(avg90)}) ومن سعر السوق المنافس (${fmtPrice(marketMin)}). الخصم المعلن غير حقيقي.`;
+      }
+
+      return {
+        type,
+        label,
+        score,
+        reason,
+        claimedDiscountPct,
+        realDiscountVsAvgPct,
+        vsMarketPct,
+        listInflationPct
+      };
+    }
+
+    function badgeClasses(type) {
+      if (type === "GLITCH") return "bg-rose-500/20 text-rose-300 border border-rose-500/40";
+      if (type === "REAL") return "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40";
+      if (type === "SUSPICIOUS_SELLER") return "bg-purple-500/20 text-purple-300 border border-purple-500/40";
+      return "bg-amber-500/20 text-amber-300 border border-amber-500/40";
+    }
+
+    function renderKPIs() {
+      let glitch = 0, real = 0, fake = 0, sumRealSave = 0, realCount = 0;
+      state.deals.forEach(d => {
+        const ev = evaluateDeal(d);
+        if (ev.type === "GLITCH") { glitch++; sumRealSave += ev.realDiscountVsAvgPct; realCount++; }
+        else if (ev.type === "REAL") { real++; sumRealSave += ev.realDiscountVsAvgPct; realCount++; }
+        else fake++;
+      });
+      document.getElementById("kpiGlitch").textContent = glitch;
+      document.getElementById("kpiReal").textContent = real;
+      document.getElementById("kpiFake").textContent = fake;
+      document.getElementById("kpiAvgSave").textContent = realCount ? Math.round(sumRealSave / realCount) + "%" : "0%";
+    }
+
+    function renderDealsList() {
+      const container = document.getElementById("dealsList");
+      const q = state.search.trim().toLowerCase();
+
+      const filtered = state.deals.filter(d => {
+        const ev = evaluateDeal(d);
+        if (state.filter !== "ALL" && ev.type !== state.filter) return false;
+        if (state.category !== "ALL" && d.category !== state.category) return false;
+        if (q && !d.name.toLowerCase().includes(q) && !d.id.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="glass-card rounded-2xl p-8 text-center text-sm text-slate-400">لا توجد منتجات مطابقة للفلتر الحالي.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(d => {
+        const ev = evaluateDeal(d);
+        const isSelected = d.id === state.selectedId;
+        const borderClass = isSelected ? "border-emerald-400 ring-1 ring-emerald-400/50" : "border-slate-800 hover:border-slate-600";
+        return `
+          <div data-deal-id="${d.id}" class="deal-card cursor-pointer glass-card rounded-2xl p-4 border ${borderClass} transition">
+            <div class="flex items-start justify-between gap-3">
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${badgeClasses(ev.type)}">${ev.label}</span>
+                  <span class="text-[11px] text-slate-400">${d.category} • ${d.id}</span>
+                  <span class="text-[11px] text-slate-500">${d.timestamp || "الآن"}</span>
+                </div>
+                <h3 class="text-sm font-bold text-white leading-snug">${d.name}</h3>
+              </div>
+              <div class="text-left shrink-0">
+                <div class="text-base font-extrabold text-white tabular-nums">${fmtPrice(d.currentPrice)}</div>
+                <div class="text-[11px] text-slate-500 line-through tabular-nums">${fmtPrice(d.wasPrice)}</div>
+              </div>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+              <div class="flex items-center gap-3">
+                <span class="text-slate-400">المعلن: <strong class="text-slate-200 tabular-nums">${ev.claimedDiscountPct.toFixed(0)}%</strong></span>
+                <span class="text-slate-400">الحقيقي: <strong class="${ev.realDiscountVsAvgPct >= 15 ? 'text-emerald-400' : 'text-amber-400'} tabular-nums">${ev.realDiscountVsAvgPct.toFixed(0)}%</strong></span>
+                <span class="text-slate-400">المنافس: <strong class="text-purple-300 tabular-nums">${fmtPrice(d.marketMin)}</strong></span>
+              </div>
+              <span class="font-bold text-sky-400">مصداقية ${ev.score}/100</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".deal-card").forEach(card => {
+        card.addEventListener("click", () => {
+          state.selectedId = card.dataset.dealId;
+          renderDealsList();
+          renderSelectedDetail();
+        });
+      });
+    }
+
+    function renderSelectedDetail() {
+      const item = state.deals.find(d => d.id === state.selectedId) || state.deals[0];
+      if (!item) return;
+      const ev = evaluateDeal(item);
+
+      const badge = document.getElementById("detailBadge");
+      badge.className = `inline-block px-2.5 py-0.5 rounded-full text-xs font-bold mb-1.5 ${badgeClasses(ev.type)}`;
+      badge.textContent = ev.label;
+
+      document.getElementById("detailTitle").textContent = item.name;
+      document.getElementById("detailMeta").textContent = `ASIN: ${item.id} • ${item.category} • مقارنة مع ${item.competitorSource || "السوق"}`;
+
+      const scoreEl = document.getElementById("detailScore");
+      scoreEl.textContent = `${ev.score}/100`;
+      scoreEl.className = `text-2xl font-extrabold tabular-nums ${ev.type === "GLITCH" ? "text-rose-400" : ev.type === "REAL" ? "text-emerald-400" : "text-amber-400"}`;
+
+      const reasonBox = document.getElementById("detailReasonBox");
+      reasonBox.className = `rounded-xl p-3 text-xs leading-relaxed border ${badgeClasses(ev.type)}`;
+      reasonBox.textContent = ev.reason;
+
+      document.getElementById("detailCurrent").textContent = fmtPrice(item.currentPrice);
+      document.getElementById("detailWas").textContent = fmtPrice(item.wasPrice);
+      document.getElementById("detailAvg90").textContent = fmtPrice(item.avg90);
+      document.getElementById("detailMarket").textContent = fmtPrice(item.marketMin);
+
+      const hist = item.history && item.history.length ? item.history : [item.avg90, item.avg90 * 0.98, item.avg90 * 1.02, item.minHist, item.avg90, item.currentPrice];
+      const labels = hist.map((_, idx) => idx === hist.length - 1 ? "الآن" : `نقطة ${idx + 1}`);
+      const marketLine = hist.map(() => item.marketMin);
+      const wasLine = hist.map(() => item.wasPrice);
+
+      const ctx = document.getElementById("radarChart").getContext("2d");
+      if (radarChartInstance) radarChartInstance.destroy();
+      radarChartInstance = new Chart(ctx, {
+        type: "line",
+        data: {
+          labels,
+          datasets: [
+            {
+              label: "سعر أمازون",
+              data: hist,
+              borderColor: "#34d399",
+              backgroundColor: "rgba(52, 211, 153, 0.15)",
+              fill: true,
+              tension: 0.3,
+              borderWidth: 2.5
+            },
+            {
+              label: "أقل سعر منافس",
+              data: marketLine,
+              borderColor: "#c084fc",
+              borderDash: [5, 5],
+              borderWidth: 2,
+              pointRadius: 0
+            },
+            {
+              label: "سعر الشطب المعلن",
+              data: wasLine,
+              borderColor: "#fbbf24",
+              borderDash: [3, 3],
+              borderWidth: 1.5,
+              pointRadius: 0
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { labels: { color: "#cbd5e1", font: { size: 11 } } }
+          },
+          scales: {
+            x: { ticks: { color: "#94a3b8", font: { size: 10 } }, grid: { color: "rgba(51,65,85,0.35)" } },
+            y: { ticks: { color: "#94a3b8", font: { size: 10 } }, grid: { color: "rgba(51,65,85,0.35)" } }
+          }
+        }
+      });
+    }
+
+    function runAnalyzer() {
+      const item = {
+        id: "CUSTOM-" + Math.floor(1000 + Math.random() * 9000),
+        name: document.getElementById("inName").value.trim() || "منتج مخصص",
+        category: document.getElementById("inCategory").value,
+        currentPrice: Number(document.getElementById("inCurrent").value),
+        wasPrice: Number(document.getElementById("inWas").value),
+        avg90: Number(document.getElementById("inAvg90").value),
+        minHist: Number(document.getElementById("inMinHist").value),
+        marketMin: Number(document.getElementById("inMarket").value),
+        isTrustedSeller: document.getElementById("inTrustedSeller").checked,
+        sellerName: document.getElementById("inTrustedSeller").checked ? "أمازون / بائع موثوق" : "بائع غير معروف",
+        competitorSource: "السوق المحلي",
+        timestamp: "الآن"
+      };
+      const ev = evaluateDeal(item);
+
+      const badge = document.getElementById("anBadge");
+      badge.className = `inline-block px-3 py-1 rounded-full text-xs font-extrabold mb-1 ${badgeClasses(ev.type)}`;
+      badge.textContent = ev.label;
+
+      document.getElementById("anTitle").textContent = item.name;
+      const scoreEl = document.getElementById("anScore");
+      scoreEl.textContent = `${ev.score}/100`;
+      scoreEl.className = `text-2xl font-extrabold tabular-nums ${ev.type === "GLITCH" ? "text-rose-400" : ev.type === "REAL" ? "text-emerald-400" : "text-amber-400"}`;
+
+      const sumEl = document.getElementById("anSummary");
+      sumEl.className = `rounded-xl p-3.5 text-xs sm:text-sm leading-relaxed border ${badgeClasses(ev.type)}`;
+      sumEl.textContent = ev.reason;
+
+      document.getElementById("anClaimedDisc").textContent = `${ev.claimedDiscountPct.toFixed(1)}%`;
+      document.getElementById("anRealDisc").textContent = `${ev.realDiscountVsAvgPct.toFixed(1)}%`;
+      document.getElementById("anInflation").textContent = `${Math.max(0, ev.listInflationPct).toFixed(1)}%`;
+
+      const ctx = document.getElementById("analyzerChart").getContext("2d");
+      if (analyzerChartInstance) analyzerChartInstance.destroy();
+      analyzerChartInstance = new Chart(ctx, {
+        type: "bar",
+        data: {
+          labels: ["السعر الحالي", "أقل سعر تاريخي", "أقل منافس", "متوسط 90 يوم", "سعر الشطب المعلن"],
+          datasets: [{
+            label: "السعر (ج.م)",
+            data: [item.currentPrice, item.minHist, item.marketMin, item.avg90, item.wasPrice],
+            backgroundColor: ["#34d399", "#38bdf8", "#c084fc", "#64748b", "#fbbf24"],
+            borderRadius: 8
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: "#cbd5e1", font: { size: 11 } }, grid: { display: false } },
+            y: { ticks: { color: "#94a3b8", font: { size: 11 } }, grid: { color: "rgba(51,65,85,0.35)" } }
+          }
+        }
+      });
+      return item;
+    }
+
+    function updateConfigPreview() {
+      const cfg = {
+        amazon_domain: state.rules.domain,
+        scan_all_categories: true,
+        poll_interval_minutes: Number(state.rules.intervalMinutes),
+        thresholds: {
+          price_glitch_drop_pct: Number(state.rules.glitchDropPct),
+          real_deal_min_pct: Number(state.rules.realDealPct),
+          fake_list_inflation_pct: Number(state.rules.fakeInflationPct)
+        },
+        notifications: {
+          telegram_enabled: true,
+          telegram_bot_token: "YOUR_BOT_TOKEN",
+          telegram_chat_id: "YOUR_CHAT_ID"
+        },
+        watchlist_asins: state.deals.slice(0, 5).map(d => d.id)
+      };
+      document.getElementById("configPreview").textContent = JSON.stringify(cfg, null, 2);
+      return cfg;
+    }
+
+    // Tab switching
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach(b => {
+          b.className = b === btn
+            ? "tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition bg-emerald-500 text-slate-950"
+            : "tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition text-slate-300 hover:text-white";
+        });
+        ["radar", "analyzer", "rules"].forEach(t => {
+          document.getElementById(`tab-${t}`).classList.toggle("hidden", t !== target);
+        });
+        if (target === "analyzer") runAnalyzer();
+        if (target === "rules") updateConfigPreview();
+      });
+    });
+
+    // Filters & Search
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.filter = btn.dataset.filter;
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("ring-2", "ring-white"));
+        btn.classList.add("ring-2", "ring-white");
+        renderDealsList();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      state.search = e.target.value;
+      renderDealsList();
+    });
+
+    document.getElementById("categoryFilter").addEventListener("change", e => {
+      state.category = e.target.value;
+      renderDealsList();
+    });
+
+    // Analyzer events
+    document.getElementById("analyzerForm").addEventListener("submit", e => {
+      e.preventDefault();
+      runAnalyzer();
+      showToast("تم تحليل السعر ومقارنته بالتاريخ والسوق.");
+    });
+
+    document.querySelectorAll(".preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.preset === "trap200") {
+          document.getElementById("inName").value = "منتج بسعر 200 بدل 10,000 من بائع مجهول";
+          document.getElementById("inCurrent").value = 200;
+          document.getElementById("inWas").value = 10000;
+          document.getElementById("inAvg90").value = 9800;
+          document.getElementById("inMinHist").value = 9200;
+          document.getElementById("inMarket").value = 9600;
+          document.getElementById("inCategory").value = "إلكترونيات";
+          document.getElementById("inTrustedSeller").checked = false;
+        } else if (btn.dataset.preset === "glitch") {
+          document.getElementById("inName").value = "لابتوب ASUS Vivobook 15 Core i5";
+          document.getElementById("inCurrent").value = 8999;
+          document.getElementById("inWas").value = 26000;
+          document.getElementById("inAvg90").value = 24500;
+          document.getElementById("inMinHist").value = 22900;
+          document.getElementById("inMarket").value = 24200;
+          document.getElementById("inCategory").value = "لابتوب وكمبيوتر";
+        } else {
+          document.getElementById("inName").value = "شاحن Anker 65W GaN سريع";
+          document.getElementById("inCurrent").value = 1850;
+          document.getElementById("inWas").value = 3200;
+          document.getElementById("inAvg90").value = 1900;
+          document.getElementById("inMinHist").value = 1650;
+          document.getElementById("inMarket").value = 1820;
+          document.getElementById("inCategory").value = "إلكترونيات";
+        }
+        runAnalyzer();
+      });
+    });
+
+    document.getElementById("addToRadarBtn").addEventListener("click", () => {
+      const item = runAnalyzer();
+      item.history = [item.avg90, item.avg90 * 0.99, item.minHist, item.avg90, item.currentPrice];
+      state.deals.unshift(item);
+      state.selectedId = item.id;
+      renderKPIs();
+      renderDealsList();
+      renderSelectedDetail();
+      showToast("تمت إضافة المنتج إلى الرادار المباشر!");
+    });
+
+    // Rules sliders
+    ["ruleGlitch", "ruleReal", "ruleInflation", "ruleDomain", "ruleInterval"].forEach(id => {
+      document.getElementById(id).addEventListener("input", () => {
+        state.rules.glitchDropPct = Number(document.getElementById("ruleGlitch").value);
+        state.rules.realDealPct = Number(document.getElementById("ruleReal").value);
+        state.rules.fakeInflationPct = Number(document.getElementById("ruleInflation").value);
+        state.rules.domain = document.getElementById("ruleDomain").value;
+        state.rules.intervalMinutes = Number(document.getElementById("ruleInterval").value);
+
+        document.getElementById("lblGlitch").textContent = state.rules.glitchDropPct + "%";
+        document.getElementById("lblReal").textContent = state.rules.realDealPct + "%";
+        document.getElementById("lblInflation").textContent = state.rules.fakeInflationPct + "%";
+
+        updateConfigPreview();
+        renderKPIs();
+        renderDealsList();
+        renderSelectedDetail();
+      });
+    });
+
+    // Import / Export JSON
+    document.getElementById("importJsonInput").addEventListener("change", e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          const list = Array.isArray(parsed) ? parsed : parsed.deals;
+          if (!Array.isArray(list) || !list.length) throw new Error("Empty");
+          state.deals = list;
+          state.selectedId = list[0].id;
+          renderKPIs();
+          renderDealsList();
+          renderSelectedDetail();
+          showToast(`تم استيراد ${list.length} منتج بنجاح!`);
+        } catch {
+          showToast("ملف JSON غير صالح. تأكد من تصديره من محرك البايثون.");
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    document.getElementById("exportJsonBtn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify({ deals: state.deals }, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "deals_export.json";
+      a.click();
+      showToast("تم تصدير بيانات الرادار (deals_export.json).");
+    });
+
+    document.getElementById("downloadConfigBtn").addEventListener("click", () => {
+      const cfg = updateConfigPreview();
+      const blob = new Blob([JSON.stringify(cfg, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "config.json";
+      a.click();
+      showToast("تم تحميل config.json.");
+    });
+
+    document.getElementById("copyConfigBtn").addEventListener("click", () => {
+      const text = document.getElementById("configPreview").textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("تم نسخ الإعدادات."));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("تم نسخ الإعدادات.");
+      }
+    });
+
+    async function loadLiveDeals() {
+      const statusEl = document.getElementById("liveStatusText");
+      try {
+        const resp = await fetch("./deals_export.json?t=" + Date.now());
+        if (!resp.ok) throw new Error("Not found");
+        const data = await resp.json();
+        const list = Array.isArray(data) ? data : data.deals;
+        if (Array.isArray(list) && list.length) {
+          state.deals = list;
+          state.selectedId = list[0].id;
+          renderKPIs();
+          renderDealsList();
+          renderSelectedDetail();
+          if (statusEl) {
+            statusEl.innerHTML = `<strong>بيانات حية من آخر فحص تلقائي:</strong> تم تحميل ${list.length} منتج من <code class="bg-slate-900 px-1.5 py-0.5 rounded text-emerald-300">deals_export.json</code>.`;
+          }
+          return;
+        }
+      } catch (_) {}
+      if (statusEl) {
+        statusEl.innerHTML = `البيانات المعروضة حالياً <strong>بيانات محاكاة تجريبية</strong> (في انتظار أول ملف <code class="bg-slate-900 px-1.5 py-0.5 rounded text-amber-300">deals_export.json</code> من الفحص).`;
+      }
+    }
+
+    // Init
+    window.addEventListener("DOMContentLoaded", () => {
+      if (window.lucide) window.lucide.createIcons();
+      renderKPIs();
+      renderDealsList();
+      renderSelectedDetail();
+      updateConfigPreview();
+      loadLiveDeals();
+    });
+  </script>
+</body>
+</html>
