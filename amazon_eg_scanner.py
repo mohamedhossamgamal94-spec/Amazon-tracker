@@ -1,8 +1,8 @@
 """
-Full-Category Amazon.eg Scanner
-Scans Amazon.eg Today's Deals, Best Sellers, Movers & Shakers, and all major departments.
-Uses each product's own Amazon list/was price (never a mixed-category median) so cheap cables
-don't trigger false alarms, and pairs with Egyptian market comparison in monitor.py.
+Balanced Multi-Category Amazon.eg Scanner
+Scans diverse Amazon.eg search & deal feeds across Electronics, Laptops, Appliances,
+Stationery/Notebooks, Mobiles, Watches, Tools, and Toys — capping per-category items
+so no single category dominates the dashboard.
 """
 
 import time
@@ -19,20 +19,14 @@ HEADERS = {
 }
 
 AMAZON_EG_FEEDS = [
-    ("عروض اليوم", "https://www.amazon.eg/gp/goldbox"),
-    ("الأكثر مبيعاً - إلكترونيات", "https://www.amazon.eg/gp/bestsellers/electronics"),
-    ("الأكثر مبيعاً - أجهزة منزلية ومطبخ", "https://www.amazon.eg/gp/bestsellers/kitchen"),
-    ("الأكثر مبيعاً - كمبيوتر ولابتوب", "https://www.amazon.eg/gp/bestsellers/computers"),
-    ("الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية", "https://www.amazon.eg/gp/bestsellers/office-products"),
-    ("الأكثر مبيعاً - موبايلات وتابلت", "https://www.amazon.eg/gp/bestsellers/wireless"),
-    ("الأكثر مبيعاً - أدوات ومعدات", "https://www.amazon.eg/gp/bestsellers/hi"),
-    ("الأكثر مبيعاً - ساعات وإكسسوارات", "https://www.amazon.eg/gp/bestsellers/watches"),
-    ("الأكثر مبيعاً - ألعاب وهوايات", "https://www.amazon.eg/gp/bestsellers/toys"),
-    ("الأكثر مبيعاً - رياضة ولياقة", "https://www.amazon.eg/gp/bestsellers/sports"),
-    ("الأكثر مبيعاً - سوبر ماركت", "https://www.amazon.eg/gp/bestsellers/grocery"),
-    ("الأكثر مبيعاً - عناية وجمال", "https://www.amazon.eg/gp/bestsellers/beauty"),
-    ("الأكثر مبيعاً - مستلزمات سيارات", "https://www.amazon.eg/gp/bestsellers/automotive"),
-    ("الأكثر ارتفاعاً في المبيعات", "https://www.amazon.eg/gp/movers-and-shakers"),
+    ("إلكترونيات وصوتيات", "https://www.amazon.eg/s?k=%D8%B3%D9%85%D8%A7%D8%B9%D8%A9+%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB+%D8%B4%D8%A7%D8%AD%D9%86+%D8%A8%D8%A7%D9%88%D8%B1+%D8%A8%D8%A7%D9%86%D9%83"),
+    ("لابتوب وكمبيوتر", "https://www.amazon.eg/s?k=%D9%84%D8%A7%D8%A8%D8%AA%D9%88%D8%A8+%D8%B4%D8%A7%D8%B4%D8%A9+%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1+SSD"),
+    ("أجهزة منزلية ومطبخ", "https://www.amazon.eg/s?k=%D9%82%D9%84%D8%A7%D9%8A%D8%A9+%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9+%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9+%D9%82%D9%87%D9%88%D8%A9+%D8%AB%D9%84%D8%A7%D8%AC%D8%A9"),
+    ("قرطاسية وكشاكيل", "https://www.amazon.eg/s?k=%D9%83%D8%B4%D9%83%D9%88%D9%84+%D8%B3%D9%84%D9%83+A4+%D8%AF%D9%81%D8%AA%D8%B1"),
+    ("موبايلات وتابلت", "https://www.amazon.eg/s?k=%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84+%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC+%D8%B4%D8%A7%D9%88%D9%85%D9%8A+%D8%AA%D8%A7%D8%A8%D9%84%D8%AA"),
+    ("ساعات وإكسسوارات", "https://www.amazon.eg/s?k=%D8%B3%D8%A7%D8%B9%D8%A9+%D8%B0%D9%83%D9%8A%D8%A9+smartwatch"),
+    ("أدوات ومعدات", "https://www.amazon.eg/s?k=%D8%B4%D9%86%D9%8A%D9%88%D8%B1+%D8%B7%D9%82%D9%85+%D8%B9%D8%AF%D8%A9+%D9%85%D9%8A%D8%B2%D8%A7%D9%86"),
+    ("ألعاب وهوايات", "https://www.amazon.eg/gp/bestsellers/toys"),
 ]
 
 
@@ -44,9 +38,9 @@ def _parse_egp(text: str) -> float:
         return 0.0
 
 
-def _scrape_feed(category_name: str, url: str, max_items: int = 25) -> List[Dict]:
+def _scrape_feed(category_name: str, url: str, max_items: int = 8) -> List[Dict]:
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
+        resp = requests.get(url, headers=HEADERS, timeout=12)
         if not resp.ok:
             return []
     except Exception:
@@ -73,6 +67,7 @@ def _scrape_feed(category_name: str, url: str, max_items: int = 25) -> List[Dict
 
         title_el = (
             card.select_one("h2 a span")
+            or card.select_one("h2 span")
             or card.select_one("div._cDEzb_p13n-sc-css-line-clamp-3_g3dy1")
             or card.select_one("a.a-link-normal span")
         )
@@ -109,16 +104,17 @@ def _scrape_feed(category_name: str, url: str, max_items: int = 25) -> List[Dict
             "sellerReviews": 10,
             "isAmazonOrFba": False,
         })
-        if len(items) >= max_items:
-            break
 
-    return items
+    # Prioritize items with actual discounts within each category, capped at max_items
+    items.sort(key=lambda x: (x["wasPrice"] - x["currentPrice"]) / max(1.0, x["wasPrice"]), reverse=True)
+    return items[:max_items]
 
 
 def scan_all_amazon_eg_departments(delay_seconds: float = 0.8) -> List[Dict]:
     all_items: List[Dict] = []
     for idx, (cat_name, url) in enumerate(AMAZON_EG_FEEDS):
-        batch = _scrape_feed(cat_name, url)
+        batch = _scrape_feed(cat_name, url, max_items=8)
+        print(f"[Scanner] {cat_name}: {len(batch)} items")
         all_items.extend(batch)
         if idx < len(AMAZON_EG_FEEDS) - 1:
             time.sleep(delay_seconds)

@@ -147,11 +147,17 @@
           </div>
           <select id="categoryFilter" class="rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-emerald-500">
             <option value="ALL">كل الأقسام</option>
-            <option value="إلكترونيات">إلكترونيات</option>
-            <option value="لابتوب وكمبيوتر">لابتوب وكمبيوتر</option>
-            <option value="أجهزة منزلية">أجهزة منزلية</option>
-            <option value="ساعات وإكسسوارات">ساعات وإكسسوارات</option>
           </select>
+          <select id="sortFilter" class="rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-emerald-500">
+            <option value="SMART">الأقوى والأهم أولاً</option>
+            <option value="DISCOUNT">أكبر توفير حقيقي %</option>
+            <option value="PRICE_ASC">الأقل سعراً</option>
+            <option value="PRICE_DESC">الأعلى سعراً</option>
+          </select>
+          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs text-slate-200 cursor-pointer select-none">
+            <input id="hideFakeToggle" type="checkbox" class="accent-emerald-500 rounded" />
+            <span>إخفاء الوهمي</span>
+          </label>
         </div>
       </div>
 
@@ -503,6 +509,8 @@
       filter: "ALL",
       category: "ALL",
       search: "",
+      sortBy: "SMART",
+      hideFake: false,
       selectedId: INITIAL_DEALS[0].id,
       rules: {
         glitchDropPct: 55,
@@ -608,12 +616,23 @@
       const container = document.getElementById("dealsList");
       const q = state.search.trim().toLowerCase();
 
-      const filtered = state.deals.filter(d => {
-        const ev = evaluateDeal(d);
-        if (state.filter !== "ALL" && ev.type !== state.filter) return false;
-        if (state.category !== "ALL" && d.category !== state.category) return false;
-        if (q && !d.name.toLowerCase().includes(q) && !d.id.toLowerCase().includes(q)) return false;
-        return true;
+      const filtered = state.deals
+        .map(d => ({ d, ev: evaluateDeal(d) }))
+        .filter(({ d, ev }) => {
+          if (state.hideFake && ev.type === "FAKE") return false;
+          if (state.filter !== "ALL" && ev.type !== state.filter) return false;
+          if (state.category !== "ALL" && d.category !== state.category) return false;
+          if (q && !d.name.toLowerCase().includes(q) && !d.id.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+      const rank = { GLITCH: 0, REAL: 1, FAKE: 2 };
+      filtered.sort((a, b) => {
+        if (state.sortBy === "DISCOUNT") return b.ev.realDiscountVsAvgPct - a.ev.realDiscountVsAvgPct;
+        if (state.sortBy === "PRICE_ASC") return a.d.currentPrice - b.d.currentPrice;
+        if (state.sortBy === "PRICE_DESC") return b.d.currentPrice - a.d.currentPrice;
+        const rDiff = (rank[a.ev.type] ?? 2) - (rank[b.ev.type] ?? 2);
+        return rDiff !== 0 ? rDiff : b.ev.realDiscountVsAvgPct - a.ev.realDiscountVsAvgPct;
       });
 
       if (!filtered.length) {
@@ -621,14 +640,17 @@
         return;
       }
 
-      container.innerHTML = filtered.map(d => {
-        const ev = evaluateDeal(d);
+      container.innerHTML = filtered.map(({ d, ev }) => {
         const isSelected = d.id === state.selectedId;
         const borderClass = isSelected ? "border-emerald-400 ring-1 ring-emerald-400/50" : "border-slate-800 hover:border-slate-600";
+        const thumb = d.imageUrl
+          ? `<img src="${d.imageUrl}" alt="" class="w-12 h-12 rounded-xl object-contain bg-white p-1 shrink-0 border border-slate-700" loading="lazy" />`
+          : "";
         return `
           <div data-deal-id="${d.id}" class="deal-card cursor-pointer glass-card rounded-2xl p-4 border ${borderClass} transition">
             <div class="flex items-start justify-between gap-3">
-              <div class="space-y-1">
+              ${thumb}
+              <div class="space-y-1 flex-1 min-w-0">
                 <div class="flex flex-wrap items-center gap-2">
                   <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${badgeClasses(ev.type)}">${ev.label}</span>
                   <span class="text-[11px] text-slate-400">${d.category} • ${d.id}</span>
@@ -651,12 +673,16 @@
                 <span class="text-slate-400">الحقيقي: <strong class="${ev.realDiscountVsAvgPct >= 15 ? 'text-emerald-400' : 'text-amber-400'} tabular-nums">${ev.realDiscountVsAvgPct.toFixed(0)}%</strong></span>
                 <span class="text-slate-400">المنافس: <strong class="text-purple-300 tabular-nums">${fmtPrice(d.marketMin)}</strong></span>
               </div>
-              <span class="font-bold text-sky-400">مصداقية ${ev.score}/100</span>
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-sky-400">مصداقية ${ev.score}/100</span>
+                <a href="https://www.amazon.eg/dp/${encodeURIComponent(d.id)}" target="_blank" rel="noopener noreferrer" class="quick-buy px-2.5 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40 font-bold transition">شراء ↗</a>
+              </div>
             </div>
           </div>
         `;
       }).join("");
 
+      container.querySelectorAll(".quick-buy").forEach(a => a.addEventListener("click", e => e.stopPropagation()));
       container.querySelectorAll(".deal-card").forEach(card => {
         card.addEventListener("click", () => {
           state.selectedId = card.dataset.dealId;
@@ -875,8 +901,27 @@
       renderDealsList();
     });
 
+    function populateCategories() {
+      const sel = document.getElementById("categoryFilter");
+      const currentVal = state.category;
+      const cats = Array.from(new Set(state.deals.map(d => d.category).filter(Boolean)));
+      sel.innerHTML = `<option value="ALL">كل الأقسام (${cats.length})</option>` + cats.map(c => `<option value="${c}">${c}</option>`).join("");
+      sel.value = cats.includes(currentVal) ? currentVal : "ALL";
+      state.category = sel.value;
+    }
+
     document.getElementById("categoryFilter").addEventListener("change", e => {
       state.category = e.target.value;
+      renderDealsList();
+    });
+
+    document.getElementById("sortFilter").addEventListener("change", e => {
+      state.sortBy = e.target.value;
+      renderDealsList();
+    });
+
+    document.getElementById("hideFakeToggle").addEventListener("change", e => {
+      state.hideFake = e.target.checked;
       renderDealsList();
     });
 
@@ -924,6 +969,7 @@
       item.history = [item.avg90, item.avg90 * 0.99, item.minHist, item.avg90, item.currentPrice];
       state.deals.unshift(item);
       state.selectedId = item.id;
+      populateCategories();
       renderKPIs();
       renderDealsList();
       renderSelectedDetail();
@@ -962,6 +1008,7 @@
           if (!Array.isArray(list) || !list.length) throw new Error("Empty");
           state.deals = list;
           state.selectedId = list[0].id;
+          populateCategories();
           renderKPIs();
           renderDealsList();
           renderSelectedDetail();

@@ -251,6 +251,9 @@ def run_once(cfg: dict):
             real_deal_pct=thresholds.get("real_deal_min_pct", 15),
             fake_inflation_pct=thresholds.get("fake_list_inflation_pct", 20),
         )
+        product["verdictType"] = verdict.verdict_type
+        product["score"] = verdict.score
+        product["realDiscountPct"] = verdict.real_discount_vs_avg_pct
         exported.append(product)
 
         if verdict.verdict_type in ("GLITCH", "REAL"):
@@ -274,6 +277,8 @@ def run_once(cfg: dict):
             send_telegram_alert(cfg, tg_msg, image_url=img_url)
 
     print(f"Scan complete: {len(exported)} unique products evaluated.")
+    rank = {"GLITCH": 0, "REAL": 1, "FAKE": 2}
+    exported.sort(key=lambda x: (rank.get(x.get("verdictType", "FAKE"), 2), -float(x.get("realDiscountPct", 0))))
     if exported:
         EXPORT_PATH.write_text(json.dumps({"deals": exported}, ensure_ascii=False, indent=2), encoding="utf-8")
 
