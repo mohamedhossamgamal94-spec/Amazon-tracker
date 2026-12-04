@@ -1,506 +1,6 @@
 {
   "deals": [
     {
-      "id": "B0DH8JZ2Z4",
-      "name": "كابل USB-C الى USB-C 2.0 من انكر (3 قدم/0.9 متر)، كيبل شحن مضفر من النوع سي عالي المتانة متوافق مع جميع اجهزة اندرويد والمزيد",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 157.0,
-      "wasPrice": 157.0,
-      "avg90": 99.0,
-      "minHist": 157.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        157.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61AhUb5kzcL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0GNSJBNQM",
-      "name": "ساوند كور سماعات اذن لاسلكية R60i NC بخاصية الغاء الضوضاء التكيفية، صوت عالي الدقة، ترجمة ال دي ايه سي، 6 ميكروفونات، وقت تشغيل 50 ساعة، اسود، ضمان 18 شهر",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 1699.0,
-      "wasPrice": 1699.0,
-      "avg90": 749.0,
-      "minHist": 1699.0,
-      "marketMin": 749.0,
-      "history": [
-        749.0,
-        1699.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/31JniANPxCL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "2B"
-    },
-    {
-      "id": "B09Y37BSM9",
-      "name": "محول قابس السفر من اي لوك",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 59.0,
-      "wasPrice": 59.0,
-      "avg90": 99.0,
-      "minHist": 59.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        59.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61BALBWHw3L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0D7TDWZVN",
-      "name": "حامل أجهزة إلكترونية متنقلة من لفشوليانغبين بحجم 1 عبوة للهاتف، أسود، شفط ثنائي وقابل للغسل مع قبضة قوية",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 32.0,
-      "wasPrice": 32.0,
-      "avg90": 99.0,
-      "minHist": 32.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        32.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/614-6dpQVVL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B09C7ZGNFY",
-      "name": "كابلات الهاتف المحمول LDNIO LS441، كابل USB من النوع C للشحن السريع 2.4 أمبير، بطول 1 متر - رمادي",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 66.86,
-      "wasPrice": 66.86,
-      "avg90": 99.0,
-      "minHist": 66.86,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        66.86
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51J1F4t0zZL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DRDQZBC5",
-      "name": "بطاريات ايه ايه من الزنك والكربون شديد التحمل من كاميليون – بطارية اقتصادية لتوفير الطاقة (عبوة تحتوي على 12 قطعة)، موديل R6",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 100.0,
-      "wasPrice": 100.0,
-      "avg90": 99.0,
-      "minHist": 100.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        100.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61PTz7lj6EL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B08D11MN1M",
-      "name": "حامل أجهزة إلكترونية محمول من موناديكوس متوافق مع الحواسيب المحمولة قابل للتعديل والطي مع تبريد من سبيكة ألومنيوم فضي",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 103.0,
-      "wasPrice": 103.0,
-      "avg90": 99.0,
-      "minHist": 103.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        103.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61fRwSb0z0L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0FZV8QYYW",
-      "name": "كابل USB-C إلى USB-C GP-C59 65 واط يدعم سلسلة موبايلات آبل آيفون 17 و16 و15 واي باد برو وماك بوك بمنفذ USB-C وسامسونج جالكسي وبيكسل وأجهزة التابلت من جي باور، 1 متر، أسود",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 59.0,
-      "wasPrice": 59.0,
-      "avg90": 99.0,
-      "minHist": 59.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        59.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61XYQ9W7AIL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DH575N5P",
-      "name": "مشترك كهربائي بـ 5 منافذ مع مفتاح تشغيل، بقدرة 3500 وات من اي لوك، أسود، 1.5 م",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 255.0,
-      "wasPrice": 255.0,
-      "avg90": 99.0,
-      "minHist": 255.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        255.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71ZNVWh1odL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0BYD5H31D",
-      "name": "ماوس بلوتوث لاسلكي بإضاءة ليد محمول مزدوج الوضع قابل لإعادة الشحن (بلوتوث 5.2 ومستقبل USB) من كانمابي، للاب توب/سطح المكتب/التابلت (أسود)",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 115.0,
-      "wasPrice": 115.0,
-      "avg90": 99.0,
-      "minHist": 115.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        115.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61aJwjV4NaL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B07SNSXNSX",
-      "name": "بطارية باناسونيك CR2032 ليثيوم 3 فولت (عبوة من قطعتين)",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 49.0,
-      "wasPrice": 49.0,
-      "avg90": 99.0,
-      "minHist": 49.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        49.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/612zMwF7nBL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0CLKQKFL3",
-      "name": "موزع كهربائي صغير من اي لوك، 3 م، أصفر",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 180.0,
-      "wasPrice": 180.0,
-      "avg90": 99.0,
-      "minHist": 180.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        180.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61NmJeGoz7L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DLX19H1P",
-      "name": "واقي شاشة لأجهزة آبل آيفون 13 مصنوع من الزجاج المقسى مضاد للتجسس و بصمات الأصابع مع فلتر الخصوصية",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 89.1,
-      "wasPrice": 89.1,
-      "avg90": 99.0,
-      "minHist": 89.1,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        89.1
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51mIqZm7EVL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0F3WHKRPC",
-      "name": "كابل من آي لوك بطول 1 متر نوع USB-A إلى لايتنينغ متوافق مع آيفون وآيباد وآيبود",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 109.0,
-      "wasPrice": 109.0,
-      "avg90": 99.0,
-      "minHist": 109.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        109.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61s4Qpf672L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DMN9X3T8",
-      "name": "حامل أجهزة من كي إم تكنولوجي لجميع الهواتف والأجهزة اللوحية، دوران 360° وقابل للطي ومضاد للانزلاق، معدن وسيليكون، أسود",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 59.45,
-      "wasPrice": 59.45,
-      "avg90": 99.0,
-      "minHist": 59.45,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        59.45
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61-WxB5KpdL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DRDPYXM4",
-      "name": "بطاريات سوبر هيفي ديوتي ايه ايه R6 زنك-كربون من كاميليون – طاقة موثوقة للاستخدام اليومي (الفئة الخضراء، عبوة تحتوي على 20 بطارية)",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 18500.0,
-      "wasPrice": 18500.0,
-      "avg90": 20000.0,
-      "minHist": 18500.0,
-      "marketMin": 20000.0,
-      "history": [
-        20000.0,
-        18500.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/710Z932Lm8L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DRDPSKQH",
-      "name": "بطاريات زنك-كربون ايه ايه ايه من كميليون شديدة لتحامل R03 - طاقة أقتصادية (صندوق من 12 قطعة)",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 100.0,
-      "wasPrice": 100.0,
-      "avg90": 99.0,
-      "minHist": 100.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        100.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61TPFfrwSFL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0CNH6ZSN4",
-      "name": "كابل شحن ونقل بيانات مرتفع الجودة من النوع سي إلى لايتنينج بقدرة 20 وات جوي رووم، بطول 1 متر، موديل S-CL020A9 - أبيض",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 150.0,
-      "wasPrice": 150.0,
-      "avg90": 99.0,
-      "minHist": 150.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        150.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51pwmezCQDL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0BWF4R3TY",
-      "name": "مشترك كهرباء GP342 واقي من اندفاع التيار من جي باور، 220 فولت مع ثلاثة مقابس عالمية يوفر منفذي شحن من النوع C بقدرة 20 وات - اسود ورمادي",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 464.52,
-      "wasPrice": 464.52,
-      "avg90": 999.0,
-      "minHist": 464.52,
-      "marketMin": 999.0,
-      "history": [
-        999.0,
-        464.52
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61wkUfssTSL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B09ZYK87LY",
-      "name": "محول USB-C انثى الى USB ذكر LC150 من لدنيو، حجم صغير، مناسب لاجهزة متعددة، مصنوع من الالومنيوم - رمادي",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 79.0,
-      "wasPrice": 79.0,
-      "avg90": 99.0,
-      "minHist": 79.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        79.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/514nvbYbN3L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DHHDRCVQ",
-      "name": "اورايمو سماعات داخل الأذن لاسلكية من سلسلة لايت OEB 311 بصوت جهوري عميق وقت تشغيل 30 ساعة شحن اسرع ممكن تقنية اي ان سي شريط رقبة مريح منخفض الاستجابة مغناطيسية مقاومة للعرق اقتران مزدوج أسود | Deep bass, 30-hour playtime,, low latency, dual pairing and sweat-resistant magnetic earbuds.",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 620.65,
-      "wasPrice": 620.65,
-      "avg90": 999.0,
-      "minHist": 620.65,
-      "marketMin": 999.0,
-      "history": [
-        999.0,
-        620.65
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41bWP7ohGzL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B09SQ21VHK",
-      "name": "مجموعة محول USB نوع سي إلى لايتنينج، كابل شحن متعدد USB نوع سي إلى نوع سي/جهاز iOS/محول مايكرو يحتوي على بطاقة تخزين وحامل موبايل ودبوس إخراج الشريحة من هيسيمينج، أسود",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 64.0,
-      "wasPrice": 64.0,
-      "avg90": 99.0,
-      "minHist": 64.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        64.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/613BV29Uu2L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DRDRKKDK",
-      "name": "بطاريات للعمل الشاق جدا ايه ايه R03 زنك-كربون من كاميليون – طاقة موثوقة للاستخدام اليومي (الفئة الخضراء، عبوة تحتوي على 20 بطارية)",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 110.0,
-      "wasPrice": 110.0,
-      "avg90": 99.0,
-      "minHist": 110.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        110.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61kQTrVSzbL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0CWS8386Q",
-      "name": "مجموعة من 4 بطاريات من لورد (إيه إيه) 15 فولت، زنك.",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 40.0,
-      "wasPrice": 40.0,
-      "avg90": 99.0,
-      "minHist": 40.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        40.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61ITinYI5tL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B08JD5PV9F",
-      "name": "فلاش ميموري من كينغستون بسعة 64.0 جيجابايت مع منفذ USB 3.2 Gen 1 من نوع USB",
-      "category": "الأكثر مبيعاً - إلكترونيات",
-      "currentPrice": 349.0,
-      "wasPrice": 349.0,
-      "avg90": 999.0,
-      "minHist": 349.0,
-      "marketMin": 999.0,
-      "history": [
-        999.0,
-        349.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71nRbWbgsgL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
       "id": "B09381LZWT",
       "name": "ورق للطباعة مقاس A4 بوزن 80 جرام للورقة من مالتي اوفيس - عبوة تضم 500 ورقة، قد تختلف العبوة | One ream of 500 sheets for copiers, laser and inkjet printers",
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
@@ -706,11 +206,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 89.2,
       "wasPrice": 89.2,
-      "avg90": 89.2,
+      "avg90": 99.0,
       "minHist": 89.2,
-      "marketMin": 89.2,
+      "marketMin": 99.0,
       "history": [
-        89.2,
+        99.0,
         89.2
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61EdEvtH9JL._AC_UL300_SR300,200_.jpg",
@@ -718,7 +218,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0CPDZDXCF",
@@ -726,11 +226,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 219.3,
       "wasPrice": 219.3,
-      "avg90": 219.3,
+      "avg90": 99.0,
       "minHist": 219.3,
-      "marketMin": 219.3,
+      "marketMin": 99.0,
       "history": [
-        219.3,
+        99.0,
         219.3
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71EYIJ1QkjL._AC_UL300_SR300,200_.jpg",
@@ -738,7 +238,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0FKMXXPKF",
@@ -746,11 +246,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 42.1,
       "wasPrice": 42.1,
-      "avg90": 42.1,
+      "avg90": 99.0,
       "minHist": 42.1,
-      "marketMin": 42.1,
+      "marketMin": 99.0,
       "history": [
-        42.1,
+        99.0,
         42.1
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/7121fxeaE8L._AC_UL300_SR300,200_.jpg",
@@ -758,7 +258,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0CVRQ6SY4",
@@ -766,11 +266,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 108.99,
       "wasPrice": 108.99,
-      "avg90": 108.99,
+      "avg90": 99.0,
       "minHist": 108.99,
-      "marketMin": 108.99,
+      "marketMin": 99.0,
       "history": [
-        108.99,
+        99.0,
         108.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61h8My0ZwvL._AC_UL300_SR300,200_.jpg",
@@ -778,7 +278,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0C55G28KL",
@@ -786,11 +286,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 4.0,
       "wasPrice": 4.0,
-      "avg90": 4.0,
+      "avg90": 99.0,
       "minHist": 4.0,
-      "marketMin": 4.0,
+      "marketMin": 99.0,
       "history": [
-        4.0,
+        99.0,
         4.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51BSAdsVrIL._AC_UL300_SR300,200_.jpg",
@@ -798,7 +298,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0F376YFMN",
@@ -806,11 +306,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 23.0,
       "wasPrice": 23.0,
-      "avg90": 23.0,
+      "avg90": 99.0,
       "minHist": 23.0,
-      "marketMin": 23.0,
+      "marketMin": 99.0,
       "history": [
-        23.0,
+        99.0,
         23.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-Mxthn-SL._AC_UL300_SR300,200_.jpg",
@@ -818,7 +318,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0GZPKHNNZ",
@@ -826,11 +326,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 75.0,
       "wasPrice": 75.0,
-      "avg90": 75.0,
+      "avg90": 99.0,
       "minHist": 75.0,
-      "marketMin": 75.0,
+      "marketMin": 99.0,
       "history": [
-        75.0,
+        99.0,
         75.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/717riUXuVUL._AC_UL300_SR300,200_.jpg",
@@ -838,7 +338,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B003YE5ZKO",
@@ -846,11 +346,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 15.0,
       "wasPrice": 15.0,
-      "avg90": 15.0,
+      "avg90": 99.0,
       "minHist": 15.0,
-      "marketMin": 15.0,
+      "marketMin": 99.0,
       "history": [
-        15.0,
+        99.0,
         15.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81Sy9-7LHIL._AC_UL300_SR300,200_.jpg",
@@ -858,7 +358,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0BJ2WG2KC",
@@ -866,11 +366,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 79.21,
       "wasPrice": 79.21,
-      "avg90": 79.21,
+      "avg90": 99.0,
       "minHist": 79.21,
-      "marketMin": 79.21,
+      "marketMin": 99.0,
       "history": [
-        79.21,
+        99.0,
         79.21
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61MeL0ZPCGL._AC_UL300_SR300,200_.jpg",
@@ -878,7 +378,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0FFW2JHDH",
@@ -886,11 +386,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 60.0,
       "wasPrice": 60.0,
-      "avg90": 60.0,
+      "avg90": 99.0,
       "minHist": 60.0,
-      "marketMin": 60.0,
+      "marketMin": 99.0,
       "history": [
-        60.0,
+        99.0,
         60.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51fdNUjFqkL._AC_UL300_SR300,200_.jpg",
@@ -898,7 +398,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0DDTQDPSY",
@@ -906,11 +406,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 46.0,
       "wasPrice": 46.0,
-      "avg90": 46.0,
+      "avg90": 99.0,
       "minHist": 46.0,
-      "marketMin": 46.0,
+      "marketMin": 99.0,
       "history": [
-        46.0,
+        99.0,
         46.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71AyLT7DKSL._AC_UL300_SR300,200_.jpg",
@@ -918,7 +418,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0DLT67T9F",
@@ -926,11 +426,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 44.0,
       "wasPrice": 44.0,
-      "avg90": 44.0,
+      "avg90": 99.0,
       "minHist": 44.0,
-      "marketMin": 44.0,
+      "marketMin": 99.0,
       "history": [
-        44.0,
+        99.0,
         44.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71c8zyBJ1PL._AC_UL300_SR300,200_.jpg",
@@ -938,7 +438,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0BS1YGYPL",
@@ -946,11 +446,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 14.0,
       "wasPrice": 14.0,
-      "avg90": 14.0,
+      "avg90": 99.0,
       "minHist": 14.0,
-      "marketMin": 14.0,
+      "marketMin": 99.0,
       "history": [
-        14.0,
+        99.0,
         14.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51z+ICJ2U8L._AC_UL300_SR300,200_.jpg",
@@ -958,7 +458,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0FLWJPBTP",
@@ -966,11 +466,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 59.33,
       "wasPrice": 59.33,
-      "avg90": 59.33,
+      "avg90": 99.0,
       "minHist": 59.33,
-      "marketMin": 59.33,
+      "marketMin": 99.0,
       "history": [
-        59.33,
+        99.0,
         59.33
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61lg9qkeXXL._AC_UL300_SR300,200_.jpg",
@@ -978,7 +478,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B07XRTRHZT",
@@ -986,11 +486,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 29.0,
       "wasPrice": 29.0,
-      "avg90": 29.0,
+      "avg90": 99.0,
       "minHist": 29.0,
-      "marketMin": 29.0,
+      "marketMin": 99.0,
       "history": [
-        29.0,
+        99.0,
         29.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Z65Fq7bmL._AC_UL300_SR300,200_.jpg",
@@ -998,7 +498,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0FB9GJFGM",
@@ -1006,11 +506,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 10.0,
       "wasPrice": 10.0,
-      "avg90": 10.0,
+      "avg90": 99.0,
       "minHist": 10.0,
-      "marketMin": 10.0,
+      "marketMin": 99.0,
       "history": [
-        10.0,
+        99.0,
         10.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71JhmAFqk4L._AC_UL300_SR300,200_.jpg",
@@ -1018,7 +518,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B00FFE8TDG",
@@ -1026,11 +526,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 39.99,
       "wasPrice": 39.99,
-      "avg90": 39.99,
+      "avg90": 99.0,
       "minHist": 39.99,
-      "marketMin": 39.99,
+      "marketMin": 99.0,
       "history": [
-        39.99,
+        99.0,
         39.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71z7HgX8LFL._AC_UL300_SR300,200_.jpg",
@@ -1038,7 +538,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B07DWF8YRJ",
@@ -1046,11 +546,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 47.99,
       "wasPrice": 47.99,
-      "avg90": 47.99,
+      "avg90": 99.0,
       "minHist": 47.99,
-      "marketMin": 47.99,
+      "marketMin": 99.0,
       "history": [
-        47.99,
+        99.0,
         47.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61uwzEaH2-L._AC_UL300_SR300,200_.jpg",
@@ -1058,7 +558,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0842HKTMQ",
@@ -1066,11 +566,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 55.99,
       "wasPrice": 55.99,
-      "avg90": 55.99,
+      "avg90": 99.0,
       "minHist": 55.99,
-      "marketMin": 55.99,
+      "marketMin": 99.0,
       "history": [
-        55.99,
+        99.0,
         55.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Lj8VhEgiL._AC_UL300_SR300,200_.jpg",
@@ -1078,7 +578,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0CBRVT6P7",
@@ -1086,11 +586,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 75.0,
       "wasPrice": 75.0,
-      "avg90": 75.0,
+      "avg90": 99.0,
       "minHist": 75.0,
-      "marketMin": 75.0,
+      "marketMin": 99.0,
       "history": [
-        75.0,
+        99.0,
         75.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vu0PCuGJL._AC_UL300_SR300,200_.jpg",
@@ -1098,7 +598,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0DJDJ4TWV",
@@ -1106,11 +606,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 15.25,
       "wasPrice": 15.25,
-      "avg90": 15.25,
+      "avg90": 99.0,
       "minHist": 15.25,
-      "marketMin": 15.25,
+      "marketMin": 99.0,
       "history": [
-        15.25,
+        99.0,
         15.25
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/515sWrk9efL._AC_UL300_SR300,200_.jpg",
@@ -1118,7 +618,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B08YY2YCRR",
@@ -1126,11 +626,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 252.99,
       "wasPrice": 252.99,
-      "avg90": 252.99,
+      "avg90": 99.0,
       "minHist": 252.99,
-      "marketMin": 252.99,
+      "marketMin": 99.0,
       "history": [
-        252.99,
+        99.0,
         252.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71tfw2qfwUL._AC_UL300_SR300,200_.jpg",
@@ -1138,7 +638,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B00UEMFGJO",
@@ -1146,11 +646,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 40.95,
       "wasPrice": 40.95,
-      "avg90": 40.95,
+      "avg90": 99.0,
       "minHist": 40.95,
-      "marketMin": 40.95,
+      "marketMin": 99.0,
       "history": [
-        40.95,
+        99.0,
         40.95
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61dMpOPnHoL._AC_UL300_SR300,200_.jpg",
@@ -1158,7 +658,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B07BZ265BB",
@@ -1166,11 +666,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 14.99,
       "wasPrice": 14.99,
-      "avg90": 14.99,
+      "avg90": 99.0,
       "minHist": 14.99,
-      "marketMin": 14.99,
+      "marketMin": 99.0,
       "history": [
-        14.99,
+        99.0,
         14.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71P6wETHJQL._AC_UL300_SR300,200_.jpg",
@@ -1178,7 +678,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0CVW9DPCB",
@@ -1186,11 +686,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 295.95,
       "wasPrice": 295.95,
-      "avg90": 295.95,
+      "avg90": 115.0,
       "minHist": 295.95,
-      "marketMin": 295.95,
+      "marketMin": 115.0,
       "history": [
-        295.95,
+        115.0,
         295.95
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/712t3O9xoaL._AC_UL300_SR300,200_.jpg",
@@ -1198,7 +698,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "2B"
     },
     {
       "id": "B018SJBUIA",
@@ -1834,506 +1334,6 @@
         172.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IFk14BpnL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B09NRNLTZV",
-      "name": "منشفة مايكروفايبر - 4 قطع، 35 سم × 40 سم",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 59.0,
-      "wasPrice": 59.0,
-      "avg90": 59.0,
-      "minHist": 59.0,
-      "marketMin": 59.0,
-      "history": [
-        59.0,
-        59.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Y-MqQtGzL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0CXPDG6KV",
-      "name": "فرشة تنظيف لإزالة الغبار والأتربة من الأجزاء التفصيلية للسيارة بشعيرات ناعمة وبدون غطاء لتنظيف التابلوه والأجزاء الداخلية والخارجية وفتحة السقف والأسطح الجلدية من ايه ام رولز، مجموعة من قطعتين",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 42.69,
-      "wasPrice": 42.69,
-      "avg90": 42.69,
-      "minHist": 42.69,
-      "marketMin": 42.69,
-      "history": [
-        42.69,
-        42.69
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61b14ZGFlDL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B096L5ZB2L",
-      "name": "ماء تنظيف زجاج السيارة من اوفلاين اوتو، 2 لتر",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 47.0,
-      "wasPrice": 47.0,
-      "avg90": 47.0,
-      "minHist": 47.0,
-      "marketMin": 47.0,
-      "history": [
-        47.0,
-        47.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81oZjO-+pDL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0931ZQ9Q6",
-      "name": "RABIGALA Balaclava Face Mask Ski Mask for Men Women UV Protection Neck Gaiter for Skiing Motorcycle",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 69.0,
-      "wasPrice": 69.0,
-      "avg90": 69.0,
-      "minHist": 69.0,
-      "marketMin": 69.0,
-      "history": [
-        69.0,
-        69.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71k7CX6oGWL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0CCXZ8NXN",
-      "name": "معطر جو اير او معلق للسيارة، اكسسوارات السيارات من جودرج اير، رائحة زهرة الورود (7.5 جم)",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 93.0,
-      "wasPrice": 93.0,
-      "avg90": 93.0,
-      "minHist": 93.0,
-      "marketMin": 93.0,
-      "history": [
-        93.0,
-        93.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71CfU2PG9ML._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0BGPLGQKQ",
-      "name": "سلة مهملات من ميتسيا مصنوعة من ABS بسعة 1977.48 سم مكعب باللون الأسود مقاومة للماء و قابلة للطي و معلقة",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 51.42,
-      "wasPrice": 51.42,
-      "avg90": 51.42,
-      "minHist": 51.42,
-      "marketMin": 51.42,
-      "history": [
-        51.42,
-        51.42
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/613Kq2rkjOL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0DPGCVJ4C",
-      "name": "فرشاة متعددة الاستخدامات لتنظيف الزجاج بطول 24 سم، مزودة بكاشطة وممسحة مطاطية، لتنظيف النوافذ والمكاتب والجدران والأسطح الزجاجية، أداة منزلية متينة وفعالة للتنظيف",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 61.25,
-      "wasPrice": 61.25,
-      "avg90": 61.25,
-      "minHist": 61.25,
-      "marketMin": 61.25,
-      "history": [
-        61.25,
-        61.25
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/31+lcHrr7GL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0DMF1DHF3",
-      "name": "فرشاة تنظيف الزجاج الأمامي للسيارة وإزالة الشحوم من سيليرفلور، فرشاة تنظيف زجاج السيارة مقاومة للمطر، 120 مل، منظف زجاج السيارة، طلاء سائل كاره للماء، ملحقات تنظيف زجاج السيارة",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 44.0,
-      "wasPrice": 44.0,
-      "avg90": 44.0,
-      "minHist": 44.0,
-      "marketMin": 44.0,
-      "history": [
-        44.0,
-        44.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61ar-pQMTfL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B08WJNDTZZ",
-      "name": "واقي سيارة 3 في 1 من فريدا، راسبيري ايس كريم - 300 مل",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 74.0,
-      "wasPrice": 74.0,
-      "avg90": 74.0,
-      "minHist": 74.0,
-      "marketMin": 74.0,
-      "history": [
-        74.0,
-        74.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51VaKFoKswL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0BKWXJB29",
-      "name": "توتال انيرجيز كوارتز 7000 S 10W-40 تقنية صناعية - 5 لتر",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 1449.0,
-      "wasPrice": 1449.0,
-      "avg90": 1449.0,
-      "minHist": 1449.0,
-      "marketMin": 1449.0,
-      "history": [
-        1449.0,
-        1449.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71D3lCv+7ZL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0F5BM9THK",
-      "name": "ايونك منشفة تجفيف سيارة احترافية فاخرة من المايكروفايبر، فائقة الامتصاص مع تقنية الحلقة الملفوفة، تجفيف خالٍ من الخطوط والخدوش للسيارات 40 × 60 سم (رمادي)",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 295.0,
-      "wasPrice": 295.0,
-      "avg90": 295.0,
-      "minHist": 295.0,
-      "marketMin": 295.0,
-      "history": [
-        295.0,
-        295.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71STMzVfgKL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B09NCVS7V4",
-      "name": "قاعدة اكواب للسيارة من سينجارو، 4 قطع حامل اكواب عالمية مانعة للانزلاق مدمجة في كوستر زينة، ملحقات السيارة الداخلية، لون اسود",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 94.5,
-      "wasPrice": 94.5,
-      "avg90": 94.5,
-      "minHist": 94.5,
-      "marketMin": 94.5,
-      "history": [
-        94.5,
-        94.5
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/713NNLmDI4L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0H8LNT7J9",
-      "name": "منظم صندوق خلفي للسيارة متين من قماش أوكسفورد بغطاء فيلكرو و4 جيوب خارجية قابل للطي بأحزمة مانعة للانزلاق ومقابض حمل من دي بيل™، أسود، متوسط، 48 لتر",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 473.0,
-      "wasPrice": 473.0,
-      "avg90": 473.0,
-      "minHist": 473.0,
-      "marketMin": 473.0,
-      "history": [
-        473.0,
-        473.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71KX3CuJ42L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0BYXNFXV5",
-      "name": "توتال انيرجيز كوارتز 5000 SL 20W-50-5 لتر (4 لتر + 1 مجاني)",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 1099.0,
-      "wasPrice": 1099.0,
-      "avg90": 1099.0,
-      "minHist": 1099.0,
-      "marketMin": 1099.0,
-      "history": [
-        1099.0,
-        1099.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61VJgigVzoL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B08WJLCBC9",
-      "name": "معطر جو للسيارة يثبت على مراية السيارة، بزيوت عطرية وغطاء موزع خشبي، برائحة بلاك ايس، أسود",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 53.0,
-      "wasPrice": 53.0,
-      "avg90": 53.0,
-      "minHist": 53.0,
-      "marketMin": 53.0,
-      "history": [
-        53.0,
-        53.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61t6oWZxGXL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B09JSG21L6",
-      "name": "قماشة تنظيف من إيرلاب من المايكروفايبر، أزرق، 41 × 41 سم، 4 قطع، فائقة الامتصاص وخالية من الوبر والخطوط",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 129.85,
-      "wasPrice": 129.85,
-      "avg90": 129.85,
-      "minHist": 129.85,
-      "marketMin": 129.85,
-      "history": [
-        129.85,
-        129.85
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81ngRlrcn+L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0C5VJ3XTK",
-      "name": "TotalEnergies - سائل تنظيف الزجاج الأمامي ضد الحشرات",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 149.0,
-      "wasPrice": 149.0,
-      "avg90": 149.0,
-      "minHist": 149.0,
-      "marketMin": 149.0,
-      "history": [
-        149.0,
-        149.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61bqcxcc8FL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0CWNNWT5D",
-      "name": "غطاء دراجة نارية خارجي عالمي مقاوم للماء والغبار مقاس XXL من فافوتو | غطاء سكوتر اوكسفورد بالأشعة فوق البنفسجية مع فتحة قفل، مقاوم للرياح، خطوط عاكسة، مقاوم للماء، 245.1 × 104.9 × 125 سم",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 388.0,
-      "wasPrice": 388.0,
-      "avg90": 388.0,
-      "minHist": 388.0,
-      "marketMin": 388.0,
-      "history": [
-        388.0,
-        388.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61oOHtETNyL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B096L7LCRY",
-      "name": "فوطة مايكروفايبر للسيارات دبل فيس، 25×35سم - ألوان متنوعة - مقاس صغير",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 18.17,
-      "wasPrice": 18.17,
-      "avg90": 18.17,
-      "minHist": 18.17,
-      "marketMin": 18.17,
-      "history": [
-        18.17,
-        18.17
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71AJWihjPoL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B091J64SNB",
-      "name": "كمبرسر للسيارة 2 اسطوانة 12 فولت موديل توتال TTAC2506",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 155000.0,
-      "wasPrice": 155000.0,
-      "avg90": 155000.0,
-      "minHist": 155000.0,
-      "marketMin": 155000.0,
-      "history": [
-        155000.0,
-        155000.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/610WP8BiEwL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B098TWVN97",
-      "name": "توتال تمساح كوريك 2 طن 15 باوند الموديل: توتال THT108225",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 1595.79,
-      "wasPrice": 1595.79,
-      "avg90": 1595.79,
-      "minHist": 1595.79,
-      "marketMin": 1595.79,
-      "history": [
-        1595.79,
-        1595.79
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51Xltlc1PiS._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B09V27R871",
-      "name": "مظلة واقية من الشمس للزجاج الامامي للسيارة قابلة للطي من ان سي، تحجب الاشعة فوق البنفسجية للسيارة [48 25.6 انش (122 × 65 سم)] تناسب معظم السيارات",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 125.0,
-      "wasPrice": 125.0,
-      "avg90": 125.0,
-      "minHist": 125.0,
-      "marketMin": 125.0,
-      "history": [
-        125.0,
-        125.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41gto9vM37L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0CMVB27L8",
-      "name": "معطر جو من فوج، بنكهة الفراولة",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 33.8,
-      "wasPrice": 33.8,
-      "avg90": 33.8,
-      "minHist": 33.8,
-      "marketMin": 33.8,
-      "history": [
-        33.8,
-        33.8
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51M4INEDahL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B0FPG9SN51",
-      "name": "فوطة فائقة السماكة من المايكروفايبر من ايونك – 1200 جرام لكل متر مربع – عالية الامتصاص ولا تترك وبرًا أو خدوشًا ومتعددة الاستخدامات للسيارة والمنزل والمكتب – لون رمادي (مقاس 40 × 40 سم)",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 240.0,
-      "wasPrice": 240.0,
-      "avg90": 240.0,
-      "minHist": 240.0,
-      "marketMin": 240.0,
-      "history": [
-        240.0,
-        240.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61ppxZXrWiL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B09W6668DR",
-      "name": "مزيل صدأ متعدد الاستخدامات في عبوة إعادة تعبئة، سعة 400 مل",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 109.0,
-      "wasPrice": 109.0,
-      "avg90": 109.0,
-      "minHist": 109.0,
-      "marketMin": 109.0,
-      "history": [
-        109.0,
-        109.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51RirKpH17L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
