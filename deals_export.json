@@ -1,37 +1,7 @@
 {
-  "generatedAt": "2026-12-04T13:40:21.531182+00:00",
+  "generatedAt": "2026-12-04T13:45:21.588510+00:00",
   "total": 8,
   "deals": [
-    {
-      "id": "B094D42LRN",
-      "name": "ألعاب مونتيسوري للأولاد والبنات من سن 1 - 3 سنوات، ألعاب خشبية للفرز والتركيب للأطفال في مرحلة ما قبل المدرسة، ألعاب تعليمية، ألعاب تركيب للتعرف على الألوان، هدية أحجية تعليمية خشب",
-      "category": "ألعاب وهوايات",
-      "currentPrice": 81.0,
-      "wasPrice": 81.0,
-      "avg90": 83.57,
-      "minHist": 81.0,
-      "marketMin": null,
-      "history": [
-        81.0,
-        81.0,
-        81.0,
-        81.0,
-        90.0,
-        90.0,
-        81.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Bmvb0E+wL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "غير محدد (صفحة بحث)",
-      "sellerRating": 0.0,
-      "sellerReviews": 0,
-      "isAmazonOrFba": false,
-      "hasRealHistory": true,
-      "timestamp": "2026-12-04T13:40:21.531182+00:00",
-      "competitorSource": "لا يوجد مطابق دقيق",
-      "verdictType": "FAKE",
-      "score": 41,
-      "realDiscountPct": 3.1
-    },
     {
       "id": "B0CDHKJM39",
       "name": "صلصال سحري يجف بالهواء من ريزنور، صلصال ناعم وخفيف للأعمال اليدوية، مع أدوات نحت واكسسوارات للزينة على شكل حيوانات، هدية فنية للأطفال من عمر 3 إلى 12 سنة، 12 لون، 12 قطعة",
@@ -48,6 +18,7 @@
         30.0,
         30.0,
         30.0,
+        30.0,
         30.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41sD5i-YxkL._AC_UL300_SR300,200_.jpg",
@@ -56,7 +27,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T13:40:21.531182+00:00",
+      "timestamp": "2026-12-04T13:45:21.588510+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -78,6 +49,7 @@
         94.5,
         94.5,
         94.5,
+        94.5,
         94.5
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71HqFGroRsL._AC_UL300_SR300,200_.jpg",
@@ -86,7 +58,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T13:40:21.531182+00:00",
+      "timestamp": "2026-12-04T13:45:21.588510+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -108,6 +80,7 @@
         87.0,
         87.0,
         87.0,
+        87.0,
         87.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IPTx5fflL._AC_UL300_SR300,200_.jpg",
@@ -116,7 +89,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T13:40:21.531182+00:00",
+      "timestamp": "2026-12-04T13:45:21.588510+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -138,6 +111,7 @@
         89.0,
         89.0,
         89.0,
+        89.0,
         89.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/516MhI2XF8L._AC_UL300_SR300,200_.jpg",
@@ -146,7 +120,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T13:40:21.531182+00:00",
+      "timestamp": "2026-12-04T13:45:21.588510+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -168,6 +142,7 @@
         87.68,
         87.68,
         87.68,
+        87.68,
         87.68
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71bLSnh8nEL._AC_UL300_SR300,200_.jpg",
@@ -176,11 +151,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T13:40:21.531182+00:00",
+      "timestamp": "2026-12-04T13:45:21.588510+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
-      "realDiscountPct": -0.0
+      "realDiscountPct": 0.0
     },
     {
       "id": "B091CZJK32",
@@ -198,6 +173,7 @@
         78.11,
         78.11,
         78.11,
+        78.11,
         78.11
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W3yu9wAcL._AC_UL300_SR300,200_.jpg",
@@ -206,7 +182,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T13:40:21.531182+00:00",
+      "timestamp": "2026-12-04T13:45:21.588510+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -228,6 +204,7 @@
         104.41,
         104.41,
         104.41,
+        104.41,
         104.41
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/617mjaIG1eL._AC_UL300_SR300,200_.jpg",
@@ -236,11 +213,42 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T13:40:21.531182+00:00",
+      "timestamp": "2026-12-04T13:45:21.588510+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
       "realDiscountPct": -0.0
+    },
+    {
+      "id": "B094D42LRN",
+      "name": "ألعاب مونتيسوري للأولاد والبنات من سن 1 - 3 سنوات، ألعاب خشبية للفرز والتركيب للأطفال في مرحلة ما قبل المدرسة، ألعاب تعليمية، ألعاب تركيب للتعرف على الألوان، هدية أحجية تعليمية خشب",
+      "category": "ألعاب وهوايات",
+      "currentPrice": 90.0,
+      "wasPrice": 90.0,
+      "avg90": 84.38,
+      "minHist": 81.0,
+      "marketMin": null,
+      "history": [
+        81.0,
+        81.0,
+        81.0,
+        81.0,
+        90.0,
+        90.0,
+        81.0,
+        90.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Bmvb0E+wL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "غير محدد (صفحة بحث)",
+      "sellerRating": 0.0,
+      "sellerReviews": 0,
+      "isAmazonOrFba": false,
+      "hasRealHistory": true,
+      "timestamp": "2026-12-04T13:45:21.588510+00:00",
+      "competitorSource": "لا يوجد مطابق دقيق",
+      "verdictType": "FAKE",
+      "score": 35,
+      "realDiscountPct": -6.7
     }
   ]
 }
