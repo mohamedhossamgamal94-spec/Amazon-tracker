@@ -126,11 +126,11 @@
       "category": "الأكثر مبيعاً - ألعاب وهوايات",
       "currentPrice": 77.87,
       "wasPrice": 77.87,
-      "avg90": 99.0,
+      "avg90": 40.0,
       "minHist": 77.87,
-      "marketMin": 99.0,
+      "marketMin": 40.0,
       "history": [
-        99.0,
+        40.0,
         77.87
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W3yu9wAcL._AC_UL300_SR300,200_.jpg",
@@ -138,7 +138,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B09DG9YK7G",
@@ -346,11 +346,11 @@
       "category": "الأكثر مبيعاً - ألعاب وهوايات",
       "currentPrice": 63.0,
       "wasPrice": 63.0,
-      "avg90": 115.0,
+      "avg90": 99.0,
       "minHist": 63.0,
-      "marketMin": 115.0,
+      "marketMin": 99.0,
       "history": [
-        115.0,
+        99.0,
         63.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61OemvX0anS._AC_UL300_SR300,200_.jpg",
@@ -358,7 +358,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0FYXQ7K64",
