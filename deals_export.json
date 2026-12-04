@@ -1,19 +1,19 @@
 {
   "deals": [
     {
-      "id": "B0FB9GJFGM",
-      "name": "شيبسي جبنة 10 جنيه | جبنة",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 10.0,
-      "wasPrice": 10.0,
+      "id": "B0CDHKJM39",
+      "name": "صلصال سحري يجف بالهواء من ريزنور، صلصال ناعم وخفيف للأعمال اليدوية، مع أدوات نحت واكسسوارات للزينة على شكل حيوانات، هدية فنية للأطفال من عمر 3 إلى 12 سنة، 12 لون، 12 قطعة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 30.0,
+      "wasPrice": 30.0,
       "avg90": 99.0,
-      "minHist": 10.0,
+      "minHist": 30.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        10.0
+        30.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71JhmAFqk4L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41sD5i-YxkL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -21,19 +21,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B00FFE8TDG",
-      "name": "ارز مصري من الضحى - 1 كجم",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 39.99,
-      "wasPrice": 39.99,
+      "id": "B094D42LRN",
+      "name": "ألعاب مونتيسوري للأولاد والبنات من سن 1 - 3 سنوات، ألعاب خشبية للفرز والتركيب للأطفال في مرحلة ما قبل المدرسة، ألعاب تعليمية، ألعاب تركيب للتعرف على الألوان، هدية أحجية تعليمية خشب",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 81.0,
+      "wasPrice": 81.0,
       "avg90": 99.0,
-      "minHist": 39.99,
+      "minHist": 81.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        39.99
+        81.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71z7HgX8LFL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Bmvb0E+wL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -41,19 +41,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B07DWF8YRJ",
-      "name": "عبوة حليب كامل الدسم من لمار- 1 لتر",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 47.99,
-      "wasPrice": 47.99,
+      "id": "B0DFLKYMG6",
+      "name": "لعبة شطرنج مغناطيسية من هكوسوس، لعبة شطرنج مغناطيسية عائلية ممتعة مع 28 قطعة احجار، لعبة شطرنج مغناطيسية للاطفال والكبار، هدايا العاب مغناطيسية للاولاد والبنات، 2-4 لاعبين",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 94.5,
+      "wasPrice": 94.5,
       "avg90": 99.0,
-      "minHist": 47.99,
+      "minHist": 94.5,
       "marketMin": 99.0,
       "history": [
         99.0,
-        47.99
+        94.5
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61uwzEaH2-L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71HqFGroRsL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -61,39 +61,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0842HKTMQ",
-      "name": "المراعي لبن كامل الدسم 1 لتر بلاستيك",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 55.99,
-      "wasPrice": 55.99,
-      "avg90": 115.0,
-      "minHist": 55.99,
-      "marketMin": 115.0,
-      "history": [
-        115.0,
-        55.99
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Lj8VhEgiL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "2B"
-    },
-    {
-      "id": "B0CBRVT6P7",
-      "name": "زجاجة ماء من ايلانو 600 ملليلتر 12 قطعة",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 75.0,
-      "wasPrice": 75.0,
+      "id": "B0HFWPDS6T",
+      "name": "لعبة سكويشي على شكل زبدة بحجم 113 جم، صغيرة وذات ارتفاع بطيء من البولي يوريثان (قطعة واحدة عشوائية)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 87.0,
+      "wasPrice": 87.0,
       "avg90": 99.0,
-      "minHist": 75.0,
+      "minHist": 87.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        75.0
+        87.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vu0PCuGJL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IPTx5fflL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -101,19 +81,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0DJDJ4TWV",
-      "name": "مشروب منكه من ڤكولا بنكهة الكولا دايت في علبة سعة 300.0 مليلترات",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 15.25,
-      "wasPrice": 15.25,
+      "id": "B0H5HGV3M8",
+      "name": "كتاب تلوين ماندالا كبير الحجم - 24 رسمة احترافية عالية الدقة للبالغين والاطفال الموهوبين بجودة فائقة (كوزي فريندز)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 89.0,
+      "wasPrice": 89.0,
       "avg90": 99.0,
-      "minHist": 15.25,
+      "minHist": 89.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        15.25
+        89.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/515sWrk9efL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/516MhI2XF8L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -121,19 +101,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B08YY2YCRR",
-      "name": "زيت زهرة دوار الشمس من كريستال - 2.2 لتر",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 252.99,
-      "wasPrice": 252.99,
+      "id": "B0C2PV8S6Z",
+      "name": "انابيب بوب حسية على شكل زرافة، 4 عبوات من لعبة الزرافة بقاعدة شفط تلسكوبية، العاب سفر فيدجيت للاطفال الصغار من سن 3 و4 و5 و6 و7 و8 و9 سنوات للاولاد والبنات",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 87.68,
+      "wasPrice": 87.68,
       "avg90": 99.0,
-      "minHist": 252.99,
+      "minHist": 87.68,
       "marketMin": 99.0,
       "history": [
         99.0,
-        252.99
+        87.68
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71tfw2qfwUL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71bLSnh8nEL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -141,19 +121,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B00UEMFGJO",
-      "name": "سكر ابيض من الضحى، 1 كجم",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 40.95,
-      "wasPrice": 40.95,
+      "id": "B091CZJK32",
+      "name": "لعبة كريتيف للاطفال بتصميم فك واسنان التمساح الذي يعض الاصبع لعبة مسلية",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 77.87,
+      "wasPrice": 77.87,
       "avg90": 99.0,
-      "minHist": 40.95,
+      "minHist": 77.87,
       "marketMin": 99.0,
       "history": [
         99.0,
-        40.95
+        77.87
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61dMpOPnHoL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W3yu9wAcL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -161,19 +141,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B07BZ265BB",
-      "name": "مكرونة سباجيتي من المطابخ، 400 جرام",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 14.99,
-      "wasPrice": 14.99,
+      "id": "B09DG9YK7G",
+      "name": "لعبة اكسيلوفون خشبية من تيفويب، آلات موسيقية إبداعية خشبية 8 نوتات، اكسيلوفون للاطفال، تنمية المهارات الموسيقية للأطفال",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 104.41,
+      "wasPrice": 104.41,
       "avg90": 99.0,
-      "minHist": 14.99,
+      "minHist": 104.41,
       "marketMin": 99.0,
       "history": [
         99.0,
-        14.99
+        104.41
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71P6wETHJQL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/617mjaIG1eL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -181,39 +161,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0CVW9DPCB",
-      "name": "حليب كرتون كامل الدسم من جهينة عبوة متعددة 1 لتر الترا ايدج - 6 عبوات، وفر 10 جنيه",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 295.95,
-      "wasPrice": 295.95,
-      "avg90": 115.0,
-      "minHist": 295.95,
-      "marketMin": 115.0,
-      "history": [
-        115.0,
-        295.95
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/712t3O9xoaL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "2B"
-    },
-    {
-      "id": "B018SJBUIA",
-      "name": "دقيق مصرى الضحى 1 كيلو",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 41.95,
-      "wasPrice": 41.95,
+      "id": "B0F943TZMZ",
+      "name": "مجموعة خشخيشات للأطفال من عمر 0 ​​إلى 6 أشهر، مع علبة تخزين وألعاب مخصصة لمرحلة التسنين، مناسبة البنات والأولاد الرضع بعمر 3 إلى 12 شهر، هدية مثالية للمواليد الجدد في عيد الميلاد، 11 قطعة، لون بينك",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 278.0,
+      "wasPrice": 278.0,
       "avg90": 99.0,
-      "minHist": 41.95,
+      "minHist": 278.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        41.95
+        278.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81RIRHWpo0L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/519JU4SjSKL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -221,19 +181,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0D9FH4JTD",
-      "name": "مولتو اكس اكس ال معجنات محشوة كريمة - 60 جم",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 9.99,
-      "wasPrice": 9.99,
+      "id": "B0BN76V6R2",
+      "name": "لوح رسم رقمي من ماجيك تشوكبورد بمقاس 21.6 سم، أسود، متوافق مع ويندوز، للرسم والكتابة وتدوين الملاحظات وتطوير الإبداع",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 65.83,
+      "wasPrice": 65.83,
       "avg90": 99.0,
-      "minHist": 9.99,
+      "minHist": 65.83,
       "marketMin": 99.0,
       "history": [
         99.0,
-        9.99
+        65.83
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71XNgSLAooL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61QcpyGG6zL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -241,39 +201,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0BZPJ9R6S",
-      "name": "شاي ليبتون أسود ناعم، 500 جرام",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 113.75,
-      "wasPrice": 113.75,
-      "avg90": 115.0,
-      "minHist": 113.75,
-      "marketMin": 115.0,
-      "history": [
-        115.0,
-        113.75
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vcdIylBTL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "2B"
-    },
-    {
-      "id": "B0B34QF2S2",
-      "name": "ارز ابيض مصري من الساعة - 1 كجم",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 38.5,
-      "wasPrice": 38.5,
+      "id": "B0GKX5JJNK",
+      "name": "جوانتي إطلاق شبكة العنكبوت قابل للتفعيل بالحركة للأطفال، مجموعة ألعاب قاذف سبايدر مان الواقعية للعب والحفلات التنكرية من كيدز زون",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 85.0,
+      "wasPrice": 85.0,
       "avg90": 99.0,
-      "minHist": 38.5,
+      "minHist": 85.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        38.5
+        85.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81oKs2KY29L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81O7-DJzXGL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -281,19 +221,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B087TTC9SN",
-      "name": "شاي ناعم سائب من العروسة بوزن 250 جرام (عبوة من قطعة واحدة)",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 51.99,
-      "wasPrice": 51.99,
+      "id": "B0BS9T5JG5",
+      "name": "لعبة مضمار تسلق السلالم الكهربائية للاطفال من كيدولوجي، العاب على شكل بطة دوارة مع اضواء وامضة وموسيقى للاطفال الصغار الاولاد والبنات (3 شرائح بطة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 148.45,
+      "wasPrice": 148.45,
       "avg90": 99.0,
-      "minHist": 51.99,
+      "minHist": 148.45,
       "marketMin": 99.0,
       "history": [
         99.0,
-        51.99
+        148.45
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Wt3mQoH+L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vG+KdbEKL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -301,19 +241,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B07CF4MH9V",
-      "name": "مكرونة شعيرية المصري من المطابخ، 400 جرام",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 14.99,
-      "wasPrice": 14.99,
+      "id": "B0HLXJ15PJ",
+      "name": "كتاب تلوين بعنوان (Cozy Girl&Freinds) مع 24 رسمة احترافية للكبار والأطفال الموهوبين، كبير الحجم",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 109.0,
+      "wasPrice": 109.0,
       "avg90": 99.0,
-      "minHist": 14.99,
+      "minHist": 109.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        14.99
+        109.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81cbH8dtSsL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Yw+jomw6L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -321,24 +261,244 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0CJQMXH1P",
-      "name": "مشروب منكه من بيبسي كولا بنكهة الكولا، دايت وزيرو سكر، في زجاجة سعة 1.5 لتر",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 36.5,
-      "wasPrice": 36.5,
-      "avg90": 115.0,
-      "minHist": 36.5,
-      "marketMin": 115.0,
+      "id": "B0GX8DMRWJ",
+      "name": "مكعب الجبن الاسفنجي، مكعب ضغط الجبن المزيف، لعبة محاكاة تخفيف التوتر، لعبة يد إسفنجية لتخفيف التوتر، كرات ضغط إسفنجية بالجبن الناعم، جوائز الفصول الدراسية، العاب تململ تهدئة للبالغين",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 107.0,
+      "wasPrice": 107.0,
+      "avg90": 99.0,
+      "minHist": 107.0,
+      "marketMin": 99.0,
       "history": [
-        115.0,
-        36.5
+        99.0,
+        107.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51NWUHgV8PL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-nKZK6+vL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B09X9GDJXJ",
+      "name": "العاب بطة الاستحمام من يورفيلا، بطة مطاطية عائلية تصدر صوت صرير وبطة عائمة، لعبة ديكور حفلات استقبال المولود الجديد للاطفال الصغار الاولاد والبنات (عائلة بطة غمزة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 36.6,
+      "wasPrice": 36.6,
+      "avg90": 99.0,
+      "minHist": 36.6,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        36.6
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41hLrjP+klL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0BK8MVX46",
+      "name": "مجموعة الرسم الضخمة 208 قطعة - مجموعة رسم للأطفال مع أقلام تلوين، وأقلام شمعية، وألوان باستيل زيتية، وألوان مائية، وإكسسوارات فنية للاولاد و البنات (ازرق _ زهري)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 275.01,
+      "wasPrice": 275.01,
+      "avg90": 99.0,
+      "minHist": 275.01,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        275.01
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81bikcE2BOL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B081VFXQZN",
+      "name": "ألعاب كرات المحيط البلاستيكية الناعمة - 50 قطعة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 94.0,
+      "wasPrice": 94.0,
+      "avg90": 99.0,
+      "minHist": 94.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        94.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71SpB2aOfpL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CH8B616Y",
+      "name": "لوح رسم رقمي من هابيبايف بمقاس 21.6 سم، متعدد الألوان، متوافق مع ويندوز، للرسم والكتابة والتعلم",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 63.0,
+      "wasPrice": 63.0,
+      "avg90": 99.0,
+      "minHist": 63.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        63.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61OemvX0anS._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0FYXQ7K64",
+      "name": "مجموعة 20 سيارة لعبة بالشد العكسي للأطفال من كيدز زون، سيارات سباق صغيرة مع صندوق تخزين، هدايا للحفلات، لعب للأولاد والبنات من عمر 3 سنوات فما فوق (20)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 222.0,
+      "wasPrice": 222.0,
+      "avg90": 99.0,
+      "minHist": 222.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        222.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Cy9BSNPzL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0FTZ312YW",
+      "name": "ألعاب شخشيخة حيوانات قطيفة ناعمة للأطفال من كيدز زون، ألعاب يدوية للأطفال الرضع مع علامات تصدر صوت طقطقة، شخشيخة لتنمية الحواس للأطفال حديثي الولادة والأطفال الصغار (شخصيات متنوعة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 113.0,
+      "wasPrice": 113.0,
+      "avg90": 99.0,
+      "minHist": 113.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        113.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51eIX+1vEdL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0HFK2TJWY",
+      "name": "كرة دامبلينج بحجم 8.5 سم من المالتوز والجليتر، بطيئة الارتداد، بعد ضغطها تعود إلى شكلها الأصلي، قطعة واحدة عشوائية",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 137.0,
+      "wasPrice": 137.0,
+      "avg90": 99.0,
+      "minHist": 137.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        137.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/7114VBqKhFL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0HBN62YNK",
+      "name": "مكعب ضغط بجل سكويز لامع شفاف مضاد للإجهاد | تصميم مكعب فريد, ألوان متنوعة, مقاوم للتمزق, لعبة حسية, للأعمار 3+",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 91.0,
+      "wasPrice": 91.0,
+      "avg90": 99.0,
+      "minHist": 91.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        91.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/615o-bagEaL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B09CPV16J5",
+      "name": "Beauenty Magic Water Book, Water Coloring Book, Doodling Paint with Water Magic Pen Painting Board For Children Education Drawing Toy,",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 24.0,
+      "wasPrice": 24.0,
+      "avg90": 99.0,
+      "minHist": 24.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        24.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81UkicuRn-L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0GXXR5L93",
+      "name": "لعبة كرة زلابية إسفنجية ملونة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 104.5,
+      "wasPrice": 104.5,
+      "avg90": 99.0,
+      "minHist": 104.5,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        104.5
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Rs+dCJm6L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CG3F4FM7",
+      "name": "كتاب تلوين مائي سحري للأطفال من كاكونوكي، 5 قطع، كتب تلوين قابلة لإعادة الاستخدام للأطفال لا تسبب الفوضى، مع أقلام مائية للأولاد والبنات بعمر 3 و4 و5 و6 سنوات، التصميم ب",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 98.19,
+      "wasPrice": 98.19,
+      "avg90": 99.0,
+      "minHist": 98.19,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        98.19
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81QSzGNq4eL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
     }
   ]
 }
