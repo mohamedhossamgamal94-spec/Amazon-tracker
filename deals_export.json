@@ -1,19 +1,99 @@
 {
   "deals": [
     {
-      "id": "B09NRNLTZV",
-      "name": "منشفة مايكروفايبر - 4 قطع، 35 سم × 40 سم",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 59.0,
-      "wasPrice": 59.0,
+      "id": "B0FKHGKKD2",
+      "name": "جل استحمام معطر برائحة الاوركيد السحرية يدوم لمدة 30 ساعة من لوكس، 500 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 82.99,
+      "wasPrice": 82.99,
+      "avg90": 99.0,
+      "minHist": 82.99,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        82.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/718aR7p-7nL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DC5F7P3N",
+      "name": "سيروم معالجة الرموش من كابيكسي بألوان متعددة للجنسين بحجم 10 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 246.58,
+      "wasPrice": 246.58,
+      "avg90": 99.0,
+      "minHist": 246.58,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        246.58
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61g+vjBnbAL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0976FWQDX",
+      "name": "كريم ترطيب مويست- 1 - 100 مل، من بوركس",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 155.0,
+      "wasPrice": 155.0,
+      "avg90": 99.0,
+      "minHist": 155.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        155.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51Z6ALE-jAL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B07LG24QPF",
+      "name": "مزيل عرق رول اون من نيفيا للرجال، مضاد للبكتيريا بلون اسود داكن، برائحة الخشب ، 50 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 92.5,
+      "wasPrice": 92.5,
+      "avg90": 99.0,
+      "minHist": 92.5,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        92.5
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71YD+C0zhHL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0BXB2CNQ3",
+      "name": "جل هيدرو لتنظيف الوجه من فاكيشن، 200 مل، ابيض/اخضر",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 229.0,
+      "wasPrice": 229.0,
       "avg90": 115.0,
-      "minHist": 59.0,
+      "minHist": 229.0,
       "marketMin": 115.0,
       "history": [
         115.0,
-        59.0
+        229.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Y-MqQtGzL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41+1qC+AUtL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -21,19 +101,19 @@
       "competitorSource": "2B"
     },
     {
-      "id": "B096L5ZB2L",
-      "name": "ماء تنظيف زجاج السيارة من اوفلاين اوتو، 2 لتر",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 47.0,
-      "wasPrice": 47.0,
+      "id": "B09KXYC7QV",
+      "name": "بخاخ جسم للرجال من اكس، 150 مل، لون أسود، الكمثرى وخشب الأرز المجمد",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 174.94,
+      "wasPrice": 174.94,
       "avg90": 99.0,
-      "minHist": 47.0,
+      "minHist": 174.94,
       "marketMin": 99.0,
       "history": [
         99.0,
-        47.0
+        174.94
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81oZjO-+pDL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51EPoDmXgHL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -41,19 +121,59 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0CXPDG6KV",
-      "name": "فرشة تنظيف لإزالة الغبار والأتربة من الأجزاء التفصيلية للسيارة بشعيرات ناعمة وبدون غطاء لتنظيف التابلوه والأجزاء الداخلية والخارجية وفتحة السقف والأسطح الجلدية من ايه ام رولز، مجموعة من قطعتين",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 42.69,
-      "wasPrice": 42.69,
+      "id": "B092312R94",
+      "name": "ماكينة حلاقة شعر قابلة للشحن للرجال من في جي ار، موديل فضي ودهبي V-071",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 385.0,
+      "wasPrice": 385.0,
+      "avg90": 349.0,
+      "minHist": 385.0,
+      "marketMin": 349.0,
+      "history": [
+        349.0,
+        385.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Rl6XVemdL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B07BXZSCRL",
+      "name": "منظف الوجه المائي ومزيل المكياج اليومي ميسيلار من غارنييه - 400 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 295.99,
+      "wasPrice": 295.99,
+      "avg90": 115.0,
+      "minHist": 295.99,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        295.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51Z2OL1x66L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B07NP92L9P",
+      "name": "شفرة حلاقة يدوية من كوين باي لورد بنمط خرطوشة مصنوعة من المطاط للنساء باللون الوردي، عبوة من 4 قطع",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 71.5,
+      "wasPrice": 71.5,
       "avg90": 99.0,
-      "minHist": 42.69,
+      "minHist": 71.5,
       "marketMin": 99.0,
       "history": [
         99.0,
-        42.69
+        71.5
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61b14ZGFlDL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71yXiUz49XL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -61,19 +181,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0931ZQ9Q6",
-      "name": "RABIGALA Balaclava Face Mask Ski Mask for Men Women UV Protection Neck Gaiter for Skiing Motorcycle",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 69.0,
-      "wasPrice": 69.0,
+      "id": "B08WJQ45WP",
+      "name": "صابون سائل لليدين مع مضخة من فريدا هاندز، 520 غرام مع زجاجة صابون سائل لليدين من الساحل الشمالي، 520 غرام",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 90.0,
+      "wasPrice": 90.0,
       "avg90": 99.0,
-      "minHist": 69.0,
+      "minHist": 90.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        69.0
+        90.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71k7CX6oGWL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61wBYEYjp+L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -81,19 +201,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0CCXZ8NXN",
-      "name": "معطر جو اير او معلق للسيارة، اكسسوارات السيارات من جودرج اير، رائحة زهرة الورود (7.5 جم)",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 93.0,
-      "wasPrice": 93.0,
+      "id": "B07MW1FL4H",
+      "name": "فوج دايناميك عطر بخاخ للجسم للرجال يدوم طويلا بدون غاز 120 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 114.95,
+      "wasPrice": 114.95,
       "avg90": 99.0,
-      "minHist": 93.0,
+      "minHist": 114.95,
       "marketMin": 99.0,
       "history": [
         99.0,
-        93.0
+        114.95
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71CfU2PG9ML._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61-feXipltL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -101,19 +221,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0DPGCVJ4C",
-      "name": "فرشاة متعددة الاستخدامات لتنظيف الزجاج بطول 24 سم، مزودة بكاشطة وممسحة مطاطية، لتنظيف النوافذ والمكاتب والجدران والأسطح الزجاجية، أداة منزلية متينة وفعالة للتنظيف",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 61.25,
-      "wasPrice": 61.25,
+      "id": "B0CZ94NRQW",
+      "name": "وسادات قطنية عضوية بيضاء (مزيل المكياج",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 77.0,
+      "wasPrice": 77.0,
       "avg90": 99.0,
-      "minHist": 61.25,
+      "minHist": 77.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        61.25
+        77.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/31+lcHrr7GL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61pi-hgdSjL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -121,19 +241,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0DMF1DHF3",
-      "name": "فرشاة تنظيف الزجاج الأمامي للسيارة وإزالة الشحوم من سيليرفلور، فرشاة تنظيف زجاج السيارة مقاومة للمطر، 120 مل، منظف زجاج السيارة، طلاء سائل كاره للماء، ملحقات تنظيف زجاج السيارة",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 28.0,
-      "wasPrice": 28.0,
+      "id": "B0GHFQTPMJ",
+      "name": "حمض الهيالورونيك لتكبير الشفاه من الببتيد (بيوني بينك) - 9 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 82.25,
+      "wasPrice": 82.25,
       "avg90": 99.0,
-      "minHist": 28.0,
+      "minHist": 82.25,
       "marketMin": 99.0,
       "history": [
         99.0,
-        28.0
+        82.25
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61ar-pQMTfL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41SusRdWDRL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -141,19 +261,39 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0BKWXJB29",
-      "name": "توتال انيرجيز كوارتز 7000 S 10W-40 تقنية صناعية - 5 لتر",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 1449.0,
-      "wasPrice": 1449.0,
+      "id": "B0FBKPWHYV",
+      "name": "كريم من كابيكسي لجميع أنواع الشعر، 250 مليلتر، مغذي يحتوي على حمض الهيالورونيك وسيراميدز، مرطب ومقوي سريع المفعول",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 199.8,
+      "wasPrice": 199.8,
+      "avg90": 99.0,
+      "minHist": 199.8,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        199.8
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51Cs+nnefdL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DC5DYDHL",
+      "name": "سائل كابيكسي للجنسين للشعر الخفيف 70 مل لتقوية ونمو الشعر مع البيوتين والكافيين والمستخلصات النباتية بدون رائحة",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 446.83,
+      "wasPrice": 446.83,
       "avg90": 999.0,
-      "minHist": 1449.0,
+      "minHist": 446.83,
       "marketMin": 999.0,
       "history": [
         999.0,
-        1449.0
+        446.83
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71D3lCv+7ZL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41cTMmt1LHL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -161,19 +301,39 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0BGPLGQKQ",
-      "name": "سلة مهملات من ميتسيا مصنوعة من ABS بسعة 1977.48 سم مكعب باللون الأسود مقاومة للماء و قابلة للطي و معلقة",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 51.42,
-      "wasPrice": 51.42,
+      "id": "B07FZMWXKR",
+      "name": "شامبو الفيف اكسترا اورديناري بزيت الجوجوبا من لوريال باريس، سعة 400 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 172.99,
+      "wasPrice": 172.99,
+      "avg90": 99.0,
+      "minHist": 172.99,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        172.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IFk14BpnL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0B3DQ2655",
+      "name": "بخاخ تونيك مكثف للشعر من كابيكسي 125 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 314.08,
+      "wasPrice": 314.08,
       "avg90": 115.0,
-      "minHist": 51.42,
+      "minHist": 314.08,
       "marketMin": 115.0,
       "history": [
         115.0,
-        51.42
+        314.08
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/613Kq2rkjOL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41qmL-jO3oL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -181,19 +341,19 @@
       "competitorSource": "2B"
     },
     {
-      "id": "B08WJNDTZZ",
-      "name": "واقي سيارة 3 في 1 من فريدا، راسبيري ايس كريم - 300 مل",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 74.0,
-      "wasPrice": 74.0,
+      "id": "B07ZYCC467",
+      "name": "نيفيا مزيل عرق رجالي دييب برون 50 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 92.5,
+      "wasPrice": 92.5,
       "avg90": 99.0,
-      "minHist": 74.0,
+      "minHist": 92.5,
       "marketMin": 99.0,
       "history": [
         99.0,
-        74.0
+        92.5
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51VaKFoKswL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71BmO3Ev+kL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -201,59 +361,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0H8LNT7J9",
-      "name": "منظم صندوق خلفي للسيارة متين من قماش أوكسفورد بغطاء فيلكرو و4 جيوب خارجية قابل للطي بأحزمة مانعة للانزلاق ومقابض حمل من دي بيل™، أسود، متوسط، 48 لتر",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 473.0,
-      "wasPrice": 473.0,
-      "avg90": 999.0,
-      "minHist": 473.0,
-      "marketMin": 999.0,
-      "history": [
-        999.0,
-        473.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71KX3CuJ42L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0BYXNFXV5",
-      "name": "توتال انيرجيز كوارتز 5000 SL 20W-50-5 لتر (4 لتر + 1 مجاني)",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 1099.0,
-      "wasPrice": 1099.0,
-      "avg90": 1099.0,
-      "minHist": 1099.0,
-      "marketMin": 1099.0,
-      "history": [
-        1099.0,
-        1099.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61VJgigVzoL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
-    },
-    {
-      "id": "B09NCVS7V4",
-      "name": "قاعدة اكواب للسيارة من سينجارو، 4 قطع حامل اكواب عالمية مانعة للانزلاق مدمجة في كوستر زينة، ملحقات السيارة الداخلية، لون اسود",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 94.5,
-      "wasPrice": 94.5,
+      "id": "B0DVCSTC9H",
+      "name": "حليب مرطب للجسم من دير - 300 مل - مع زيت جوز الهند | زبدة الشيا | زيت الارغان | مغذي وترطيب | تجديد البشرة | بشرة ناعمة للوجه والجسم",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 160.0,
+      "wasPrice": 160.0,
       "avg90": 99.0,
-      "minHist": 94.5,
+      "minHist": 160.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        94.5
+        160.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/713NNLmDI4L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51F09xpd1tL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -261,19 +381,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0F5BM9THK",
-      "name": "ايونك منشفة تجفيف سيارة احترافية فاخرة من المايكروفايبر، فائقة الامتصاص مع تقنية الحلقة الملفوفة، تجفيف خالٍ من الخطوط والخدوش للسيارات 40 × 60 سم (رمادي)",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 295.0,
-      "wasPrice": 295.0,
+      "id": "B0B74JWMQ6",
+      "name": "كيس قناع الشعر بالصبار من ايفا مع بروتينات الصبار والزبادي 250 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 57.0,
+      "wasPrice": 57.0,
       "avg90": 115.0,
-      "minHist": 295.0,
+      "minHist": 57.0,
       "marketMin": 115.0,
       "history": [
         115.0,
-        295.0
+        57.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71STMzVfgKL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71k3xf+9ahL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -281,59 +401,19 @@
       "competitorSource": "2B"
     },
     {
-      "id": "B091J64SNB",
-      "name": "كمبرسر للسيارة 2 اسطوانة 12 فولت موديل توتال TTAC2506",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 155000.0,
-      "wasPrice": 155000.0,
-      "avg90": 500000.0,
-      "minHist": 155000.0,
-      "marketMin": 500000.0,
-      "history": [
-        500000.0,
-        155000.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/610WP8BiEwL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B08WJLCBC9",
-      "name": "معطر جو للسيارة يثبت على مراية السيارة، بزيوت عطرية وغطاء موزع خشبي، برائحة بلاك ايس، أسود",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 53.0,
-      "wasPrice": 53.0,
-      "avg90": 115.0,
-      "minHist": 53.0,
-      "marketMin": 115.0,
-      "history": [
-        115.0,
-        53.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61t6oWZxGXL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "2B"
-    },
-    {
-      "id": "B096L7LCRY",
-      "name": "فوطة مايكروفايبر للسيارات دبل فيس، 25×35سم - ألوان متنوعة - مقاس صغير",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 18.17,
-      "wasPrice": 18.17,
+      "id": "B0F1YZVL5R",
+      "name": "كريم مغذٍ ومصفف للشعر مضاد للتطاير (200 مل) | مضاد لتجعد الشعر",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 245.0,
+      "wasPrice": 245.0,
       "avg90": 99.0,
-      "minHist": 18.17,
+      "minHist": 245.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        18.17
+        245.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71AJWihjPoL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61TWk-8khEL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -341,19 +421,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B09V27R871",
-      "name": "مظلة واقية من الشمس للزجاج الامامي للسيارة قابلة للطي من ان سي، تحجب الاشعة فوق البنفسجية للسيارة [48 25.6 انش (122 × 65 سم)] تناسب معظم السيارات",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 125.0,
-      "wasPrice": 125.0,
+      "id": "B08WJL45KJ",
+      "name": "صابونة حمض الساليسليك من خمس خمسات، 50 جم",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 30.9,
+      "wasPrice": 30.9,
       "avg90": 99.0,
-      "minHist": 125.0,
+      "minHist": 30.9,
       "marketMin": 99.0,
       "history": [
         99.0,
-        125.0
+        30.9
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41gto9vM37L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61SRoM-MhWL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -361,39 +441,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0CMVB27L8",
-      "name": "معطر جو من فوج، بنكهة الفراولة",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 33.8,
-      "wasPrice": 33.8,
-      "avg90": 115.0,
-      "minHist": 33.8,
-      "marketMin": 115.0,
-      "history": [
-        115.0,
-        33.8
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51M4INEDahL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "2B"
-    },
-    {
-      "id": "B0C5VJ3XTK",
-      "name": "TotalEnergies - سائل تنظيف الزجاج الأمامي ضد الحشرات",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 149.0,
-      "wasPrice": 149.0,
+      "id": "B08ZYCXGWN",
+      "name": "شامبو ألو إيفا لتقوية الشعر بالصبار وزيت الأرجان المغربي - 230 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 57.0,
+      "wasPrice": 57.0,
       "avg90": 99.0,
-      "minHist": 149.0,
+      "minHist": 57.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        149.0
+        57.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61bqcxcc8FL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71dzVJ2NvjL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -401,19 +461,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0DHRY1YL5",
-      "name": "مجموعة سدادات مانعة للتسرب للفجوات في السيارة - منظم فجوة مقعد السيارة، سدادة فجوة المقعد مع حامل موبايل، منظم جانبي لمقعد السيارة لمنع سقوط الأغراض بين المقاعد (قطعتان-أسود)",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 84.0,
-      "wasPrice": 84.0,
+      "id": "B0CQJYSLD2",
+      "name": "شفرات دوركو ايف 2 سيمبل 5+1 (للنساء)",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 22.0,
+      "wasPrice": 22.0,
       "avg90": 99.0,
-      "minHist": 84.0,
+      "minHist": 22.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        84.0
+        22.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W7EqjJc0L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/618z-EKLaXL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -421,79 +481,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B08WJQ6RY3",
-      "name": "واقي سيارة 3 في 1 من فريدا، فروستي - 300 مل",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 74.0,
-      "wasPrice": 74.0,
+      "id": "B0DG6WZSJM",
+      "name": "جل للوجه من ليلك مرطب للبشرة الحسّاسة، 100 مل",
+      "category": "الأكثر مبيعاً - عناية وجمال",
+      "currentPrice": 202.05,
+      "wasPrice": 202.05,
       "avg90": 99.0,
-      "minHist": 74.0,
+      "minHist": 202.05,
       "marketMin": 99.0,
       "history": [
         99.0,
-        74.0
+        202.05
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41cjBbCITnL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0998DWDKY",
-      "name": "حامل مناديل جلد للسيارة للتعليق على الجزء الخلفي بمسند رأس المقعد، حامل مناديل قابل للتعليق للسيارة، حامل مناديل ورقية متعدد الاستخدامات للسيارة، من ساينش",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 75.0,
-      "wasPrice": 75.0,
-      "avg90": 115.0,
-      "minHist": 75.0,
-      "marketMin": 115.0,
-      "history": [
-        115.0,
-        75.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61urPoaN7iS._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "2B"
-    },
-    {
-      "id": "B09JSG21L6",
-      "name": "قماشة تنظيف من إيرلاب من المايكروفايبر، أزرق، 41 × 41 سم، 4 قطع، فائقة الامتصاص وخالية من الوبر والخطوط",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 129.85,
-      "wasPrice": 129.85,
-      "avg90": 99.0,
-      "minHist": 129.85,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        129.85
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81ngRlrcn+L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B098TWVN97",
-      "name": "توتال تمساح كوريك 2 طن 15 باوند الموديل: توتال THT108225",
-      "category": "الأكثر مبيعاً - مستلزمات سيارات",
-      "currentPrice": 1595.79,
-      "wasPrice": 1595.79,
-      "avg90": 999.0,
-      "minHist": 1595.79,
-      "marketMin": 999.0,
-      "history": [
-        999.0,
-        1595.79
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51Xltlc1PiS._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51CAOtoK8vL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
