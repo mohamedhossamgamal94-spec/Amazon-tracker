@@ -1,6 +1,506 @@
 {
   "deals": [
     {
+      "id": "B0CDHKJM39",
+      "name": "صلصال سحري يجف بالهواء من ريزنور، صلصال ناعم وخفيف للأعمال اليدوية، مع أدوات نحت واكسسوارات للزينة على شكل حيوانات، هدية فنية للأطفال من عمر 3 إلى 12 سنة، 12 لون، 12 قطعة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 30.21,
+      "wasPrice": 30.21,
+      "avg90": 99.0,
+      "minHist": 30.21,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        30.21
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41sD5i-YxkL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B094D42LRN",
+      "name": "ألعاب مونتيسوري للأولاد والبنات من سن 1 - 3 سنوات، ألعاب خشبية للفرز والتركيب للأطفال في مرحلة ما قبل المدرسة، ألعاب تعليمية، ألعاب تركيب للتعرف على الألوان، هدية أحجية تعليمية خشب",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 90.0,
+      "wasPrice": 90.0,
+      "avg90": 99.0,
+      "minHist": 90.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        90.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Bmvb0E+wL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DFLKYMG6",
+      "name": "لعبة شطرنج مغناطيسية من هكوسوس، لعبة شطرنج مغناطيسية عائلية ممتعة مع 28 قطعة احجار، لعبة شطرنج مغناطيسية للاطفال والكبار، هدايا العاب مغناطيسية للاولاد والبنات، 2-4 لاعبين",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 94.5,
+      "wasPrice": 94.5,
+      "avg90": 99.0,
+      "minHist": 94.5,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        94.5
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71HqFGroRsL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0HFWPDS6T",
+      "name": "لعبة سكويشي على شكل زبدة بحجم 113 جم، صغيرة وذات ارتفاع بطيء من البولي يوريثان (قطعة واحدة عشوائية)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 87.0,
+      "wasPrice": 87.0,
+      "avg90": 99.0,
+      "minHist": 87.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        87.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IPTx5fflL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0H5HGV3M8",
+      "name": "كتاب تلوين ماندالا كبير الحجم - 24 رسمة احترافية عالية الدقة للبالغين والاطفال الموهوبين بجودة فائقة (كوزي فريندز)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 89.0,
+      "wasPrice": 89.0,
+      "avg90": 99.0,
+      "minHist": 89.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        89.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/516MhI2XF8L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0C2PV8S6Z",
+      "name": "انابيب بوب حسية على شكل زرافة، 4 عبوات من لعبة الزرافة بقاعدة شفط تلسكوبية، العاب سفر فيدجيت للاطفال الصغار من سن 3 و4 و5 و6 و7 و8 و9 سنوات للاولاد والبنات",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 87.68,
+      "wasPrice": 87.68,
+      "avg90": 99.0,
+      "minHist": 87.68,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        87.68
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71bLSnh8nEL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B091CZJK32",
+      "name": "لعبة كريتيف للاطفال بتصميم فك واسنان التمساح الذي يعض الاصبع لعبة مسلية",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 77.87,
+      "wasPrice": 77.87,
+      "avg90": 99.0,
+      "minHist": 77.87,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        77.87
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W3yu9wAcL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B09DG9YK7G",
+      "name": "لعبة اكسيلوفون خشبية من تيفويب، آلات موسيقية إبداعية خشبية 8 نوتات، اكسيلوفون للاطفال، تنمية المهارات الموسيقية للأطفال",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 104.41,
+      "wasPrice": 104.41,
+      "avg90": 99.0,
+      "minHist": 104.41,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        104.41
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/617mjaIG1eL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0F943TZMZ",
+      "name": "مجموعة خشخيشات للأطفال من عمر 0 ​​إلى 6 أشهر، مع علبة تخزين وألعاب مخصصة لمرحلة التسنين، مناسبة البنات والأولاد الرضع بعمر 3 إلى 12 شهر، هدية مثالية للمواليد الجدد في عيد الميلاد، 11 قطعة، لون بينك",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 278.0,
+      "wasPrice": 278.0,
+      "avg90": 99.0,
+      "minHist": 278.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        278.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/519JU4SjSKL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0BN76V6R2",
+      "name": "لوح رسم رقمي من ماجيك تشوكبورد بمقاس 21.6 سم، أسود، متوافق مع ويندوز، للرسم والكتابة وتدوين الملاحظات وتطوير الإبداع",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 65.83,
+      "wasPrice": 65.83,
+      "avg90": 99.0,
+      "minHist": 65.83,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        65.83
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61QcpyGG6zL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0GKX5JJNK",
+      "name": "جوانتي إطلاق شبكة العنكبوت قابل للتفعيل بالحركة للأطفال، مجموعة ألعاب قاذف سبايدر مان الواقعية للعب والحفلات التنكرية من كيدز زون",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 85.0,
+      "wasPrice": 85.0,
+      "avg90": 99.0,
+      "minHist": 85.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        85.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81O7-DJzXGL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0BS9T5JG5",
+      "name": "لعبة مضمار تسلق السلالم الكهربائية للاطفال من كيدولوجي، العاب على شكل بطة دوارة مع اضواء وامضة وموسيقى للاطفال الصغار الاولاد والبنات (3 شرائح بطة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 148.45,
+      "wasPrice": 148.45,
+      "avg90": 99.0,
+      "minHist": 148.45,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        148.45
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vG+KdbEKL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0HLXJ15PJ",
+      "name": "كتاب تلوين بعنوان (Cozy Girl&Freinds) مع 24 رسمة احترافية للكبار والأطفال الموهوبين، كبير الحجم",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 109.0,
+      "wasPrice": 109.0,
+      "avg90": 99.0,
+      "minHist": 109.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        109.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Yw+jomw6L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0GX8DMRWJ",
+      "name": "مكعب الجبن الاسفنجي، مكعب ضغط الجبن المزيف، لعبة محاكاة تخفيف التوتر، لعبة يد إسفنجية لتخفيف التوتر، كرات ضغط إسفنجية بالجبن الناعم، جوائز الفصول الدراسية، العاب تململ تهدئة للبالغين",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 107.0,
+      "wasPrice": 107.0,
+      "avg90": 99.0,
+      "minHist": 107.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        107.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-nKZK6+vL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B09X9GDJXJ",
+      "name": "العاب بطة الاستحمام من يورفيلا، بطة مطاطية عائلية تصدر صوت صرير وبطة عائمة، لعبة ديكور حفلات استقبال المولود الجديد للاطفال الصغار الاولاد والبنات (عائلة بطة غمزة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 36.6,
+      "wasPrice": 36.6,
+      "avg90": 99.0,
+      "minHist": 36.6,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        36.6
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41hLrjP+klL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0BK8MVX46",
+      "name": "مجموعة الرسم الضخمة 208 قطعة - مجموعة رسم للأطفال مع أقلام تلوين، وأقلام شمعية، وألوان باستيل زيتية، وألوان مائية، وإكسسوارات فنية للاولاد و البنات (ازرق _ زهري)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 275.01,
+      "wasPrice": 275.01,
+      "avg90": 99.0,
+      "minHist": 275.01,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        275.01
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81bikcE2BOL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B081VFXQZN",
+      "name": "ألعاب كرات المحيط البلاستيكية الناعمة - 50 قطعة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 94.0,
+      "wasPrice": 94.0,
+      "avg90": 115.0,
+      "minHist": 94.0,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        94.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71SpB2aOfpL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B0CH8B616Y",
+      "name": "لوح رسم رقمي من هابيبايف بمقاس 21.6 سم، متعدد الألوان، متوافق مع ويندوز، للرسم والكتابة والتعلم",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 63.0,
+      "wasPrice": 63.0,
+      "avg90": 115.0,
+      "minHist": 63.0,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        63.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61OemvX0anS._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B0FYXQ7K64",
+      "name": "مجموعة 20 سيارة لعبة بالشد العكسي للأطفال من كيدز زون، سيارات سباق صغيرة مع صندوق تخزين، هدايا للحفلات، لعب للأولاد والبنات من عمر 3 سنوات فما فوق (20)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 222.0,
+      "wasPrice": 222.0,
+      "avg90": 115.0,
+      "minHist": 222.0,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        222.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Cy9BSNPzL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B0FTZ312YW",
+      "name": "ألعاب شخشيخة حيوانات قطيفة ناعمة للأطفال من كيدز زون، ألعاب يدوية للأطفال الرضع مع علامات تصدر صوت طقطقة، شخشيخة لتنمية الحواس للأطفال حديثي الولادة والأطفال الصغار (شخصيات متنوعة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 113.0,
+      "wasPrice": 113.0,
+      "avg90": 99.0,
+      "minHist": 113.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        113.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51eIX+1vEdL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0HFK2TJWY",
+      "name": "كرة دامبلينج بحجم 8.5 سم من المالتوز والجليتر، بطيئة الارتداد، بعد ضغطها تعود إلى شكلها الأصلي، قطعة واحدة عشوائية",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 137.0,
+      "wasPrice": 137.0,
+      "avg90": 99.0,
+      "minHist": 137.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        137.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/7114VBqKhFL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0HBN62YNK",
+      "name": "مكعب ضغط بجل سكويز لامع شفاف مضاد للإجهاد | تصميم مكعب فريد, ألوان متنوعة, مقاوم للتمزق, لعبة حسية, للأعمار 3+",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 91.0,
+      "wasPrice": 91.0,
+      "avg90": 99.0,
+      "minHist": 91.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        91.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/615o-bagEaL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B09CPV16J5",
+      "name": "Beauenty Magic Water Book, Water Coloring Book, Doodling Paint with Water Magic Pen Painting Board For Children Education Drawing Toy,",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 24.0,
+      "wasPrice": 24.0,
+      "avg90": 99.0,
+      "minHist": 24.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        24.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81UkicuRn-L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0GXXR5L93",
+      "name": "لعبة كرة زلابية إسفنجية ملونة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 104.5,
+      "wasPrice": 104.5,
+      "avg90": 99.0,
+      "minHist": 104.5,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        104.5
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Rs+dCJm6L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CG3F4FM7",
+      "name": "كتاب تلوين مائي سحري للأطفال من كاكونوكي، 5 قطع، كتب تلوين قابلة لإعادة الاستخدام للأطفال لا تسبب الفوضى، مع أقلام مائية للأولاد والبنات بعمر 3 و4 و5 و6 سنوات، التصميم ب",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 98.19,
+      "wasPrice": 98.19,
+      "avg90": 99.0,
+      "minHist": 98.19,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        98.19
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81QSzGNq4eL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
       "id": "B0DC5F7P3N",
       "name": "سيروم معالجة الرموش من كابيكسي بألوان متعددة للجنسين بحجم 10 مل",
       "category": "الأكثر مبيعاً - عناية وجمال",
@@ -126,11 +626,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 62.98,
       "wasPrice": 62.98,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 62.98,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         62.98
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51fOLYjKnML._AC_UL300_SR300,200_.jpg",
@@ -138,7 +638,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B0FBKPWHYV",
@@ -206,11 +706,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 77.0,
       "wasPrice": 77.0,
-      "avg90": 99.0,
+      "avg90": 77.0,
       "minHist": 77.0,
-      "marketMin": 99.0,
+      "marketMin": 77.0,
       "history": [
-        99.0,
+        77.0,
         77.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61pi-hgdSjL._AC_UL300_SR300,200_.jpg",
@@ -218,7 +718,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0DC5DYDHL",
@@ -226,11 +726,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 446.83,
       "wasPrice": 446.83,
-      "avg90": 999.0,
+      "avg90": 446.83,
       "minHist": 446.83,
-      "marketMin": 999.0,
+      "marketMin": 446.83,
       "history": [
-        999.0,
+        446.83,
         446.83
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41cTMmt1LHL._AC_UL300_SR300,200_.jpg",
@@ -238,7 +738,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0FDGPNG5D",
@@ -246,11 +746,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 31825.0,
       "wasPrice": 31825.0,
-      "avg90": 20000.0,
+      "avg90": 31825.0,
       "minHist": 31825.0,
-      "marketMin": 20000.0,
+      "marketMin": 31825.0,
       "history": [
-        20000.0,
+        31825.0,
         31825.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41gY94rYiML._AC_UL300_SR300,200_.jpg",
@@ -258,7 +758,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B07BXZSCRL",
@@ -266,11 +766,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 295.99,
       "wasPrice": 295.99,
-      "avg90": 115.0,
+      "avg90": 295.99,
       "minHist": 295.99,
-      "marketMin": 115.0,
+      "marketMin": 295.99,
       "history": [
-        115.0,
+        295.99,
         295.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51Z2OL1x66L._AC_UL300_SR300,200_.jpg",
@@ -278,7 +778,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0GHFQTPMJ",
@@ -286,11 +786,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 82.25,
       "wasPrice": 82.25,
-      "avg90": 99.0,
+      "avg90": 82.25,
       "minHist": 82.25,
-      "marketMin": 99.0,
+      "marketMin": 82.25,
       "history": [
-        99.0,
+        82.25,
         82.25
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41SusRdWDRL._AC_UL300_SR300,200_.jpg",
@@ -298,7 +798,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0B3DQ2655",
@@ -306,11 +806,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 314.08,
       "wasPrice": 314.08,
-      "avg90": 115.0,
+      "avg90": 314.08,
       "minHist": 314.08,
-      "marketMin": 115.0,
+      "marketMin": 314.08,
       "history": [
-        115.0,
+        314.08,
         314.08
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41qmL-jO3oL._AC_UL300_SR300,200_.jpg",
@@ -318,7 +818,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B07NP92L9P",
@@ -326,11 +826,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 71.5,
       "wasPrice": 71.5,
-      "avg90": 99.0,
+      "avg90": 71.5,
       "minHist": 71.5,
-      "marketMin": 99.0,
+      "marketMin": 71.5,
       "history": [
-        99.0,
+        71.5,
         71.5
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71yXiUz49XL._AC_UL300_SR300,200_.jpg",
@@ -338,7 +838,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B08ZYCXGWN",
@@ -346,11 +846,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 57.0,
       "wasPrice": 57.0,
-      "avg90": 99.0,
+      "avg90": 57.0,
       "minHist": 57.0,
-      "marketMin": 99.0,
+      "marketMin": 57.0,
       "history": [
-        99.0,
+        57.0,
         57.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71dzVJ2NvjL._AC_UL300_SR300,200_.jpg",
@@ -358,7 +858,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B09KXYC7QV",
@@ -366,11 +866,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 174.94,
       "wasPrice": 174.94,
-      "avg90": 115.0,
+      "avg90": 174.94,
       "minHist": 174.94,
-      "marketMin": 115.0,
+      "marketMin": 174.94,
       "history": [
-        115.0,
+        174.94,
         174.94
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51EPoDmXgHL._AC_UL300_SR300,200_.jpg",
@@ -378,7 +878,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0B74JWMQ6",
@@ -386,11 +886,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 57.0,
       "wasPrice": 57.0,
-      "avg90": 99.0,
+      "avg90": 57.0,
       "minHist": 57.0,
-      "marketMin": 99.0,
+      "marketMin": 57.0,
       "history": [
-        99.0,
+        57.0,
         57.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71k3xf+9ahL._AC_UL300_SR300,200_.jpg",
@@ -398,7 +898,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0DVCSTC9H",
@@ -406,11 +906,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 160.0,
       "wasPrice": 160.0,
-      "avg90": 115.0,
+      "avg90": 160.0,
       "minHist": 160.0,
-      "marketMin": 115.0,
+      "marketMin": 160.0,
       "history": [
-        115.0,
+        160.0,
         160.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51F09xpd1tL._AC_UL300_SR300,200_.jpg",
@@ -418,7 +918,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B091NZSHBC",
@@ -426,11 +926,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 60.0,
       "wasPrice": 60.0,
-      "avg90": 99.0,
+      "avg90": 60.0,
       "minHist": 60.0,
-      "marketMin": 99.0,
+      "marketMin": 60.0,
       "history": [
-        99.0,
+        60.0,
         60.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/618nzMMriSL._AC_UL300_SR300,200_.jpg",
@@ -438,7 +938,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B07MW1FL4H",
@@ -446,11 +946,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 114.95,
       "wasPrice": 114.95,
-      "avg90": 99.0,
+      "avg90": 114.95,
       "minHist": 114.95,
-      "marketMin": 99.0,
+      "marketMin": 114.95,
       "history": [
-        99.0,
+        114.95,
         114.95
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61-feXipltL._AC_UL300_SR300,200_.jpg",
@@ -458,7 +958,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0F1YZVL5R",
@@ -466,11 +966,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 245.0,
       "wasPrice": 245.0,
-      "avg90": 99.0,
+      "avg90": 245.0,
       "minHist": 245.0,
-      "marketMin": 99.0,
+      "marketMin": 245.0,
       "history": [
-        99.0,
+        245.0,
         245.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61TWk-8khEL._AC_UL300_SR300,200_.jpg",
@@ -478,7 +978,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B07FZMWXKR",
@@ -486,11 +986,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 172.99,
       "wasPrice": 172.99,
-      "avg90": 99.0,
+      "avg90": 172.99,
       "minHist": 172.99,
-      "marketMin": 99.0,
+      "marketMin": 172.99,
       "history": [
-        99.0,
+        172.99,
         172.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IFk14BpnL._AC_UL300_SR300,200_.jpg",
@@ -498,7 +998,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     }
   ]
 }
