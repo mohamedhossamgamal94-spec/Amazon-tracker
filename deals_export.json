@@ -1,18 +1,44 @@
 {
-  "generatedAt": "2026-12-04T23:15:24.882106+00:00",
+  "generatedAt": "2026-12-04T23:40:24.114784+00:00",
   "total": 8,
   "deals": [
+    {
+      "id": "B096N9YPC8",
+      "name": "سماعة لاسلكية ام 10 تي دبليو اس جديدة مع علبة شحن لاسلكية بلوتوث 5.1 9D صوت ممتاز باس عميق مقاومة للماء بتصنيف IPX7 مع ميكروفون ووقت تشغيل 6 ساعات",
+      "category": "إلكترونيات وصوتيات",
+      "currentPrice": 124.0,
+      "wasPrice": 136.0,
+      "avg90": 124.0,
+      "minHist": 124.0,
+      "marketMin": null,
+      "history": [
+        124.0,
+        124.0
+      ],
+      "imageUrl": "https://m.media-amazon.com/images/I/41btGX2zKxS._AC_UL320_.jpg",
+      "sellerName": "غير محدد (صفحة بحث)",
+      "sellerRating": 0.0,
+      "sellerReviews": 0,
+      "isAmazonOrFba": false,
+      "hasRealHistory": false,
+      "timestamp": "2026-12-04T23:40:24.114784+00:00",
+      "competitorSource": "لا يوجد مطابق دقيق",
+      "verdictType": "FAKE",
+      "score": 38,
+      "realDiscountPct": 8.8
+    },
     {
       "id": "B0F2B7N2NM",
       "name": "سماعات أذن داخلية طراز P41i بإلغاء ضوضاء تكيفي وشاحن باور بانك (كابل USB نوع C مدمج) وتشغيل 192 ساعة وصوت غامر ومكالمات ايه اي واضحة و6 ميكروفونات وحماية IPX5 وبلوتوث 5.3 من ساوند كور انكر - لون أسود",
       "category": "إلكترونيات وصوتيات",
       "currentPrice": 2155.0,
       "wasPrice": 4399.0,
-      "avg90": 2380.0,
+      "avg90": 2361.25,
       "minHist": 2155.0,
       "marketMin": null,
       "history": [
         4630.0,
+        2155.0,
         2155.0,
         2155.0,
         2155.0,
@@ -30,35 +56,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T23:15:24.882106+00:00",
+      "timestamp": "2026-12-04T23:40:24.114784+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
-      "score": 14,
-      "realDiscountPct": 9.5
-    },
-    {
-      "id": "B096N9YPC8",
-      "name": "سماعة لاسلكية ام 10 تي دبليو اس جديدة مع علبة شحن لاسلكية بلوتوث 5.1 9D صوت ممتاز باس عميق مقاومة للماء بتصنيف IPX7 مع ميكروفون ووقت تشغيل 6 ساعات",
-      "category": "إلكترونيات وصوتيات",
-      "currentPrice": 124.0,
-      "wasPrice": 136.0,
-      "avg90": 124.0,
-      "minHist": 124.0,
-      "marketMin": null,
-      "history": [
-        124.0
-      ],
-      "imageUrl": "https://m.media-amazon.com/images/I/41btGX2zKxS._AC_UL320_.jpg",
-      "sellerName": "غير محدد (صفحة بحث)",
-      "sellerRating": 0.0,
-      "sellerReviews": 0,
-      "isAmazonOrFba": false,
-      "hasRealHistory": false,
-      "timestamp": "2026-12-04T23:15:24.882106+00:00",
-      "competitorSource": "لا يوجد مطابق دقيق",
-      "verdictType": "FAKE",
-      "score": 38,
-      "realDiscountPct": 8.8
+      "score": 12,
+      "realDiscountPct": 8.7
     },
     {
       "id": "B08XBWMCZW",
@@ -66,12 +68,13 @@
       "category": "إلكترونيات وصوتيات",
       "currentPrice": 137.0,
       "wasPrice": 169.0,
-      "avg90": 138.33,
+      "avg90": 138.0,
       "minHist": 137.0,
       "marketMin": null,
       "history": [
         139.0,
         139.0,
+        137.0,
         137.0
       ],
       "imageUrl": "https://m.media-amazon.com/images/I/61ueUjza47L._AC_UL320_.jpg",
@@ -80,11 +83,11 @@
       "sellerReviews": 30,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T23:15:24.882106+00:00",
+      "timestamp": "2026-12-04T23:40:24.114784+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 30,
-      "realDiscountPct": 1.0
+      "realDiscountPct": 0.7
     },
     {
       "id": "B0GZD1D5TJ",
@@ -98,6 +101,7 @@
       "history": [
         199.0,
         199.0,
+        199.0,
         199.0
       ],
       "imageUrl": "https://m.media-amazon.com/images/I/51hZVjfd3sL._AC_UL320_.jpg",
@@ -106,7 +110,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T23:15:24.882106+00:00",
+      "timestamp": "2026-12-04T23:40:24.114784+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 18,
@@ -124,6 +128,7 @@
       "history": [
         139.0,
         139.0,
+        139.0,
         139.0
       ],
       "imageUrl": "https://m.media-amazon.com/images/I/41qBR5LvNrL._AC_UL320_.jpg",
@@ -132,7 +137,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T23:15:24.882106+00:00",
+      "timestamp": "2026-12-04T23:40:24.114784+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 29,
@@ -156,6 +161,7 @@
         279.12,
         279.12,
         279.12,
+        279.12,
         279.12
       ],
       "imageUrl": "https://m.media-amazon.com/images/I/61tMtRSZiSL._AC_UL320_.jpg",
@@ -164,7 +170,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T23:15:24.882106+00:00",
+      "timestamp": "2026-12-04T23:40:24.114784+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -188,6 +194,7 @@
         229.99,
         229.99,
         229.99,
+        229.99,
         229.99
       ],
       "imageUrl": "https://m.media-amazon.com/images/I/51P69TxysbL._AC_UL320_.jpg",
@@ -196,7 +203,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T23:15:24.882106+00:00",
+      "timestamp": "2026-12-04T23:40:24.114784+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -208,12 +215,13 @@
       "category": "إلكترونيات وصوتيات",
       "currentPrice": 217.5,
       "wasPrice": 290.0,
-      "avg90": 211.33,
+      "avg90": 212.88,
       "minHist": 199.0,
       "marketMin": null,
       "history": [
         217.5,
         199.0,
+        217.5,
         217.5
       ],
       "imageUrl": "https://m.media-amazon.com/images/I/61HSvEe1BOL._AC_UL320_.jpg",
@@ -222,11 +230,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T23:15:24.882106+00:00",
+      "timestamp": "2026-12-04T23:40:24.114784+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
-      "score": 23,
-      "realDiscountPct": -2.9
+      "score": 24,
+      "realDiscountPct": -2.2
     }
   ]
 }
