@@ -1,6 +1,506 @@
 {
   "deals": [
     {
+      "id": "B0DH8JZ2Z4",
+      "name": "كابل USB-C الى USB-C 2.0 من انكر (3 قدم/0.9 متر)، كيبل شحن مضفر من النوع سي عالي المتانة متوافق مع جميع اجهزة اندرويد والمزيد",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 157.0,
+      "wasPrice": 157.0,
+      "avg90": 99.0,
+      "minHist": 157.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        157.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61AhUb5kzcL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0GNSJBNQM",
+      "name": "ساوند كور سماعات اذن لاسلكية R60i NC بخاصية الغاء الضوضاء التكيفية، صوت عالي الدقة، ترجمة ال دي ايه سي، 6 ميكروفونات، وقت تشغيل 50 ساعة، اسود، ضمان 18 شهر",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 1699.0,
+      "wasPrice": 1699.0,
+      "avg90": 749.0,
+      "minHist": 1699.0,
+      "marketMin": 749.0,
+      "history": [
+        749.0,
+        1699.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/31JniANPxCL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B09Y37BSM9",
+      "name": "محول قابس السفر من اي لوك",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 59.0,
+      "wasPrice": 59.0,
+      "avg90": 99.0,
+      "minHist": 59.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        59.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61BALBWHw3L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0D7TDWZVN",
+      "name": "حامل أجهزة إلكترونية متنقلة من لفشوليانغبين بحجم 1 عبوة للهاتف، أسود، شفط ثنائي وقابل للغسل مع قبضة قوية",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 32.0,
+      "wasPrice": 32.0,
+      "avg90": 115.0,
+      "minHist": 32.0,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        32.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/614-6dpQVVL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B0DRDQZBC5",
+      "name": "بطاريات ايه ايه من الزنك والكربون شديد التحمل من كاميليون – بطارية اقتصادية لتوفير الطاقة (عبوة تحتوي على 12 قطعة)، موديل R6",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 100.0,
+      "wasPrice": 100.0,
+      "avg90": 99.0,
+      "minHist": 100.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        100.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61PTz7lj6EL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B09C7ZGNFY",
+      "name": "كابلات الهاتف المحمول LDNIO LS441، كابل USB من النوع C للشحن السريع 2.4 أمبير، بطول 1 متر - رمادي",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 66.86,
+      "wasPrice": 66.86,
+      "avg90": 99.0,
+      "minHist": 66.86,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        66.86
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51J1F4t0zZL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DH575N5P",
+      "name": "مشترك كهربائي بـ 5 منافذ مع مفتاح تشغيل، بقدرة 3500 وات من اي لوك، أسود، 1.5 م",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 255.0,
+      "wasPrice": 255.0,
+      "avg90": 99.0,
+      "minHist": 255.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        255.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71ZNVWh1odL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CLKQKFL3",
+      "name": "موزع كهربائي صغير من اي لوك، 3 م، أصفر",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 180.0,
+      "wasPrice": 180.0,
+      "avg90": 99.0,
+      "minHist": 180.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        180.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61NmJeGoz7L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0FZV8QYYW",
+      "name": "كابل USB-C إلى USB-C GP-C59 65 واط يدعم سلسلة موبايلات آبل آيفون 17 و16 و15 واي باد برو وماك بوك بمنفذ USB-C وسامسونج جالكسي وبيكسل وأجهزة التابلت من جي باور، 1 متر، أسود",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 59.0,
+      "wasPrice": 59.0,
+      "avg90": 99.0,
+      "minHist": 59.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        59.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61XYQ9W7AIL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0BYD5H31D",
+      "name": "ماوس بلوتوث لاسلكي بإضاءة ليد محمول مزدوج الوضع قابل لإعادة الشحن (بلوتوث 5.2 ومستقبل USB) من كانمابي، للاب توب/سطح المكتب/التابلت (أسود)",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 115.0,
+      "wasPrice": 115.0,
+      "avg90": 99.0,
+      "minHist": 115.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        115.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61aJwjV4NaL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B08D11MN1M",
+      "name": "حامل أجهزة إلكترونية محمول من موناديكوس متوافق مع الحواسيب المحمولة قابل للتعديل والطي مع تبريد من سبيكة ألومنيوم فضي",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 103.0,
+      "wasPrice": 103.0,
+      "avg90": 99.0,
+      "minHist": 103.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        103.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61fRwSb0z0L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DRDPSKQH",
+      "name": "بطاريات زنك-كربون ايه ايه ايه من كميليون شديدة لتحامل R03 - طاقة أقتصادية (صندوق من 12 قطعة)",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 100.0,
+      "wasPrice": 100.0,
+      "avg90": 99.0,
+      "minHist": 100.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        100.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61TPFfrwSFL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DLX19H1P",
+      "name": "واقي شاشة لأجهزة آبل آيفون 13 مصنوع من الزجاج المقسى مضاد للتجسس و بصمات الأصابع مع فلتر الخصوصية",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 89.1,
+      "wasPrice": 89.1,
+      "avg90": 99.0,
+      "minHist": 89.1,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        89.1
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51mIqZm7EVL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B07SNSXNSX",
+      "name": "بطارية باناسونيك CR2032 ليثيوم 3 فولت (عبوة من قطعتين)",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 49.0,
+      "wasPrice": 49.0,
+      "avg90": 99.0,
+      "minHist": 49.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        49.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/612zMwF7nBL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DMN9X3T8",
+      "name": "حامل أجهزة من كي إم تكنولوجي لجميع الهواتف والأجهزة اللوحية، دوران 360° وقابل للطي ومضاد للانزلاق، معدن وسيليكون، أسود",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 59.45,
+      "wasPrice": 59.45,
+      "avg90": 99.0,
+      "minHist": 59.45,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        59.45
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61-WxB5KpdL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0F3WHKRPC",
+      "name": "كابل من آي لوك بطول 1 متر نوع USB-A إلى لايتنينغ متوافق مع آيفون وآيباد وآيبود",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 109.0,
+      "wasPrice": 109.0,
+      "avg90": 99.0,
+      "minHist": 109.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        109.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61s4Qpf672L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CNH6ZSN4",
+      "name": "كابل شحن ونقل بيانات مرتفع الجودة من النوع سي إلى لايتنينج بقدرة 20 وات جوي رووم، بطول 1 متر، موديل S-CL020A9 - أبيض",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 150.0,
+      "wasPrice": 150.0,
+      "avg90": 99.0,
+      "minHist": 150.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        150.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51pwmezCQDL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0F7FVY8FS",
+      "name": "سماعات اذن سبيس بادز نيو بريميوم OTW-323 بصوت غامر لأنماط الحياة الديناميكية من اورايمو - اسود | Low-Latency Gaming, IPX4 Water Resistance, Deep Bass, Clear Calls, Secure Fit, Half-In-Ear Sensor.",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 657.0,
+      "wasPrice": 657.0,
+      "avg90": 657.0,
+      "minHist": 657.0,
+      "marketMin": 657.0,
+      "history": [
+        657.0,
+        657.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/417Uq1PbmuL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B09SQ21VHK",
+      "name": "مجموعة محول USB نوع سي إلى لايتنينج، كابل شحن متعدد USB نوع سي إلى نوع سي/جهاز iOS/محول مايكرو يحتوي على بطاقة تخزين وحامل موبايل ودبوس إخراج الشريحة من هيسيمينج، أسود",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 64.0,
+      "wasPrice": 64.0,
+      "avg90": 115.0,
+      "minHist": 64.0,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        64.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/613BV29Uu2L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B0BWF4R3TY",
+      "name": "مشترك كهرباء GP342 واقي من اندفاع التيار من جي باور، 220 فولت مع ثلاثة مقابس عالمية يوفر منفذي شحن من النوع C بقدرة 20 وات - اسود ورمادي",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 464.52,
+      "wasPrice": 464.52,
+      "avg90": 999.0,
+      "minHist": 464.52,
+      "marketMin": 999.0,
+      "history": [
+        999.0,
+        464.52
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61wkUfssTSL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0FXH9N788",
+      "name": "بطاريات شديدة التحمل 6 AA سوداء + 6 AAA سوداء، سوداء من ايفريداي",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 204.0,
+      "wasPrice": 204.0,
+      "avg90": 99.0,
+      "minHist": 204.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        204.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/714DUDnj3qL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DHHDRCVQ",
+      "name": "اورايمو سماعات داخل الأذن لاسلكية من سلسلة لايت OEB 311 بصوت جهوري عميق وقت تشغيل 30 ساعة شحن اسرع ممكن تقنية اي ان سي شريط رقبة مريح منخفض الاستجابة مغناطيسية مقاومة للعرق اقتران مزدوج أسود | Deep bass, 30-hour playtime,, low latency, dual pairing and sweat-resistant magnetic earbuds.",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 620.65,
+      "wasPrice": 620.65,
+      "avg90": 999.0,
+      "minHist": 620.65,
+      "marketMin": 999.0,
+      "history": [
+        999.0,
+        620.65
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41bWP7ohGzL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B09ZYK87LY",
+      "name": "محول USB-C انثى الى USB ذكر LC150 من لدنيو، حجم صغير، مناسب لاجهزة متعددة، مصنوع من الالومنيوم - رمادي",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 79.0,
+      "wasPrice": 79.0,
+      "avg90": 99.0,
+      "minHist": 79.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        79.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/514nvbYbN3L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CPC8TF59",
+      "name": "باور بانك من جوي روم سعة 10000 مللي أمبير بشحن لاسلكي مغناطيسي للهواتف الذكية و الأجهزة اللوحية باللون الأسود | JR-W050 10000mAh magnetic power bank with 20W PD, wireless charge, and ring stand in sleek black.",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 920.0,
+      "wasPrice": 920.0,
+      "avg90": 999.0,
+      "minHist": 920.0,
+      "marketMin": 999.0,
+      "history": [
+        999.0,
+        920.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51oJDqUFT0L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B00AHXXJVW",
+      "name": "موسع نطاق واي فاي 300 ميجابت في الثانية TL-WA850RE من تي بي-لينك، أبيض",
+      "category": "الأكثر مبيعاً - إلكترونيات",
+      "currentPrice": 709.0,
+      "wasPrice": 709.0,
+      "avg90": 999.0,
+      "minHist": 709.0,
+      "marketMin": 999.0,
+      "history": [
+        999.0,
+        709.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61eCzGg4AXL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
       "id": "B09Z5YTC7Z",
       "name": "فالكيري اقلام ماركر ثنائية الرأس رفيع وإزميل عريض قلم تحديد ألوان متعددة عدد 48",
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
@@ -106,11 +606,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 72.0,
       "wasPrice": 72.0,
-      "avg90": 72.0,
+      "avg90": 115.0,
       "minHist": 72.0,
-      "marketMin": 72.0,
+      "marketMin": 115.0,
       "history": [
-        72.0,
+        115.0,
         72.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51fnFZctEFL._AC_UL300_SR300,200_.jpg",
@@ -118,7 +618,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "2B"
     },
     {
       "id": "B0846D5CBP",
@@ -126,11 +626,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 1129.0,
       "wasPrice": 1129.0,
-      "avg90": 1129.0,
+      "avg90": 999.0,
       "minHist": 1129.0,
-      "marketMin": 1129.0,
+      "marketMin": 999.0,
       "history": [
-        1129.0,
+        999.0,
         1129.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/514Kel0a1xL._AC_UL300_SR300,200_.jpg",
@@ -138,7 +638,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B01LWQADKY",
@@ -146,11 +646,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 14.0,
       "wasPrice": 14.0,
-      "avg90": 14.0,
+      "avg90": 99.0,
       "minHist": 14.0,
-      "marketMin": 14.0,
+      "marketMin": 99.0,
       "history": [
-        14.0,
+        99.0,
         14.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41KrUULyvuL._AC_UL300_SR300,200_.jpg",
@@ -158,7 +658,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0CPDZDXCF",
@@ -166,11 +666,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 219.3,
       "wasPrice": 219.3,
-      "avg90": 219.3,
+      "avg90": 115.0,
       "minHist": 219.3,
-      "marketMin": 219.3,
+      "marketMin": 115.0,
       "history": [
-        219.3,
+        115.0,
         219.3
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71EYIJ1QkjL._AC_UL300_SR300,200_.jpg",
@@ -178,7 +678,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Amazon Baseline"
+      "competitorSource": "2B"
     },
     {
       "id": "B07MX9X6LN",
@@ -186,11 +686,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 299.58,
       "wasPrice": 299.58,
-      "avg90": 999.0,
+      "avg90": 115.0,
       "minHist": 299.58,
-      "marketMin": 999.0,
+      "marketMin": 115.0,
       "history": [
-        999.0,
+        115.0,
         299.58
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61SSN2JeucL._AC_UL300_SR300,200_.jpg",
@@ -198,7 +698,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B0F376YFMN",
@@ -206,11 +706,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 23.0,
       "wasPrice": 23.0,
-      "avg90": 99.0,
+      "avg90": 23.0,
       "minHist": 23.0,
-      "marketMin": 99.0,
+      "marketMin": 23.0,
       "history": [
-        99.0,
+        23.0,
         23.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-Mxthn-SL._AC_UL300_SR300,200_.jpg",
@@ -218,7 +718,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0FKMXXPKF",
@@ -226,11 +726,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 42.1,
       "wasPrice": 42.1,
-      "avg90": 99.0,
+      "avg90": 42.1,
       "minHist": 42.1,
-      "marketMin": 99.0,
+      "marketMin": 42.1,
       "history": [
-        99.0,
+        42.1,
         42.1
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/7121fxeaE8L._AC_UL300_SR300,200_.jpg",
@@ -238,7 +738,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B003YE5ZKO",
@@ -246,11 +746,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 15.0,
       "wasPrice": 15.0,
-      "avg90": 99.0,
+      "avg90": 15.0,
       "minHist": 15.0,
-      "marketMin": 99.0,
+      "marketMin": 15.0,
       "history": [
-        99.0,
+        15.0,
         15.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81Sy9-7LHIL._AC_UL300_SR300,200_.jpg",
@@ -258,7 +758,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0GZPKHNNZ",
@@ -286,11 +786,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 89.2,
       "wasPrice": 89.2,
-      "avg90": 99.0,
+      "avg90": 89.2,
       "minHist": 89.2,
-      "marketMin": 99.0,
+      "marketMin": 89.2,
       "history": [
-        99.0,
+        89.2,
         89.2
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61EdEvtH9JL._AC_UL300_SR300,200_.jpg",
@@ -298,7 +798,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0CVRQ6SY4",
@@ -306,11 +806,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 108.99,
       "wasPrice": 108.99,
-      "avg90": 99.0,
+      "avg90": 108.99,
       "minHist": 108.99,
-      "marketMin": 99.0,
+      "marketMin": 108.99,
       "history": [
-        99.0,
+        108.99,
         108.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61h8My0ZwvL._AC_UL300_SR300,200_.jpg",
@@ -318,7 +818,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B09G34PYN4",
@@ -366,11 +866,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 79.21,
       "wasPrice": 79.21,
-      "avg90": 99.0,
+      "avg90": 79.21,
       "minHist": 79.21,
-      "marketMin": 99.0,
+      "marketMin": 79.21,
       "history": [
-        99.0,
+        79.21,
         79.21
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61MeL0ZPCGL._AC_UL300_SR300,200_.jpg",
@@ -378,7 +878,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0FFW2JHDH",
@@ -386,11 +886,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 60.0,
       "wasPrice": 60.0,
-      "avg90": 99.0,
+      "avg90": 60.0,
       "minHist": 60.0,
-      "marketMin": 99.0,
+      "marketMin": 60.0,
       "history": [
-        99.0,
+        60.0,
         60.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51fdNUjFqkL._AC_UL300_SR300,200_.jpg",
@@ -398,7 +898,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0CN1JJTHX",
@@ -406,11 +906,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 53.0,
       "wasPrice": 53.0,
-      "avg90": 99.0,
+      "avg90": 53.0,
       "minHist": 53.0,
-      "marketMin": 99.0,
+      "marketMin": 53.0,
       "history": [
-        99.0,
+        53.0,
         53.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71GMidxImXL._AC_UL300_SR300,200_.jpg",
@@ -418,7 +918,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0FKMPS56H",
@@ -426,11 +926,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 45.79,
       "wasPrice": 45.79,
-      "avg90": 99.0,
+      "avg90": 45.79,
       "minHist": 45.79,
-      "marketMin": 99.0,
+      "marketMin": 45.79,
       "history": [
-        99.0,
+        45.79,
         45.79
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71JXkuNBaFL._AC_UL300_SR300,200_.jpg",
@@ -438,7 +938,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0DLT67T9F",
@@ -446,11 +946,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 44.0,
       "wasPrice": 44.0,
-      "avg90": 99.0,
+      "avg90": 44.0,
       "minHist": 44.0,
-      "marketMin": 99.0,
+      "marketMin": 44.0,
       "history": [
-        99.0,
+        44.0,
         44.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71c8zyBJ1PL._AC_UL300_SR300,200_.jpg",
@@ -458,7 +958,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0DDTQDPSY",
@@ -486,11 +986,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 29.0,
       "wasPrice": 29.0,
-      "avg90": 99.0,
+      "avg90": 29.0,
       "minHist": 29.0,
-      "marketMin": 99.0,
+      "marketMin": 29.0,
       "history": [
-        99.0,
+        29.0,
         29.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Z65Fq7bmL._AC_UL300_SR300,200_.jpg",
@@ -498,222 +998,22 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0CDHKJM39",
-      "name": "صلصال سحري يجف بالهواء من ريزنور، صلصال ناعم وخفيف للأعمال اليدوية، مع أدوات نحت واكسسوارات للزينة على شكل حيوانات، هدية فنية للأطفال من عمر 3 إلى 12 سنة، 12 لون، 12 قطعة",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 30.0,
-      "wasPrice": 30.0,
-      "avg90": 99.0,
-      "minHist": 30.0,
-      "marketMin": 99.0,
+      "id": "B00FFE8TDG",
+      "name": "ارز مصري من الضحى - 1 كجم",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 39.99,
+      "wasPrice": 39.99,
+      "avg90": 39.99,
+      "minHist": 39.99,
+      "marketMin": 39.99,
       "history": [
-        99.0,
-        30.0
+        39.99,
+        39.99
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41sD5i-YxkL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B094D42LRN",
-      "name": "ألعاب مونتيسوري للأولاد والبنات من سن 1 - 3 سنوات، ألعاب خشبية للفرز والتركيب للأطفال في مرحلة ما قبل المدرسة، ألعاب تعليمية، ألعاب تركيب للتعرف على الألوان، هدية أحجية تعليمية خشب",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 81.0,
-      "wasPrice": 81.0,
-      "avg90": 99.0,
-      "minHist": 81.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        81.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Bmvb0E+wL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0DFLKYMG6",
-      "name": "لعبة شطرنج مغناطيسية من هكوسوس، لعبة شطرنج مغناطيسية عائلية ممتعة مع 28 قطعة احجار، لعبة شطرنج مغناطيسية للاطفال والكبار، هدايا العاب مغناطيسية للاولاد والبنات، 2-4 لاعبين",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 79.5,
-      "wasPrice": 79.5,
-      "avg90": 99.0,
-      "minHist": 79.5,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        79.5
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71HqFGroRsL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0HFWPDS6T",
-      "name": "لعبة سكويشي على شكل زبدة بحجم 113 جم، صغيرة وذات ارتفاع بطيء من البولي يوريثان (قطعة واحدة عشوائية)",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 87.0,
-      "wasPrice": 87.0,
-      "avg90": 99.0,
-      "minHist": 87.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        87.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IPTx5fflL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B09DG9YK7G",
-      "name": "لعبة اكسيلوفون خشبية من تيفويب، آلات موسيقية إبداعية خشبية 8 نوتات، اكسيلوفون للاطفال، تنمية المهارات الموسيقية للأطفال",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 104.41,
-      "wasPrice": 104.41,
-      "avg90": 99.0,
-      "minHist": 104.41,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        104.41
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/617mjaIG1eL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0C2PV8S6Z",
-      "name": "انابيب بوب حسية على شكل زرافة، 4 عبوات من لعبة الزرافة بقاعدة شفط تلسكوبية، العاب سفر فيدجيت للاطفال الصغار من سن 3 و4 و5 و6 و7 و8 و9 سنوات للاولاد والبنات",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 87.68,
-      "wasPrice": 87.68,
-      "avg90": 99.0,
-      "minHist": 87.68,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        87.68
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71bLSnh8nEL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B091CZJK32",
-      "name": "لعبة كريتيف للاطفال بتصميم فك واسنان التمساح الذي يعض الاصبع لعبة مسلية",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 77.87,
-      "wasPrice": 77.87,
-      "avg90": 99.0,
-      "minHist": 77.87,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        77.87
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W3yu9wAcL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0H5HGV3M8",
-      "name": "كتاب تلوين ماندالا كبير الحجم - 24 رسمة احترافية عالية الدقة للبالغين والاطفال الموهوبين بجودة فائقة (كوزي فريندز)",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 89.0,
-      "wasPrice": 89.0,
-      "avg90": 99.0,
-      "minHist": 89.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        89.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/516MhI2XF8L._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0F943TZMZ",
-      "name": "مجموعة خشخيشات للأطفال من عمر 0 ​​إلى 6 أشهر، مع علبة تخزين وألعاب مخصصة لمرحلة التسنين، مناسبة البنات والأولاد الرضع بعمر 3 إلى 12 شهر، هدية مثالية للمواليد الجدد في عيد الميلاد، 11 قطعة، لون بينك",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 278.0,
-      "wasPrice": 278.0,
-      "avg90": 99.0,
-      "minHist": 278.0,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        278.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/519JU4SjSKL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B0BN76V6R2",
-      "name": "لوح رسم رقمي من ماجيك تشوكبورد بمقاس 21.6 سم، أسود، متوافق مع ويندوز، للرسم والكتابة وتدوين الملاحظات وتطوير الإبداع",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 65.83,
-      "wasPrice": 65.83,
-      "avg90": 99.0,
-      "minHist": 65.83,
-      "marketMin": 99.0,
-      "history": [
-        99.0,
-        65.83
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61QcpyGG6zL._AC_UL300_SR300,200_.jpg",
-      "sellerName": "Amazon.eg",
-      "sellerRating": 85.0,
-      "sellerReviews": 10,
-      "isAmazonOrFba": false,
-      "competitorSource": "Raya"
-    },
-    {
-      "id": "B081VFXQZN",
-      "name": "ألعاب كرات المحيط البلاستيكية الناعمة - 50 قطعة",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 94.0,
-      "wasPrice": 94.0,
-      "avg90": 94.0,
-      "minHist": 94.0,
-      "marketMin": 94.0,
-      "history": [
-        94.0,
-        94.0
-      ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71SpB2aOfpL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71z7HgX8LFL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -721,19 +1021,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0HLXJ15PJ",
-      "name": "كتاب تلوين بعنوان (Cozy Girl&Freinds) مع 24 رسمة احترافية للكبار والأطفال الموهوبين، كبير الحجم",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 109.0,
-      "wasPrice": 109.0,
-      "avg90": 109.0,
-      "minHist": 109.0,
-      "marketMin": 109.0,
+      "id": "B0FB9GJFGM",
+      "name": "شيبسي جبنة 10 جنيه | جبنة",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 10.0,
+      "wasPrice": 10.0,
+      "avg90": 10.0,
+      "minHist": 10.0,
+      "marketMin": 10.0,
       "history": [
-        109.0,
-        109.0
+        10.0,
+        10.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Yw+jomw6L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71JhmAFqk4L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -741,19 +1041,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0GKX5JJNK",
-      "name": "جوانتي إطلاق شبكة العنكبوت قابل للتفعيل بالحركة للأطفال، مجموعة ألعاب قاذف سبايدر مان الواقعية للعب والحفلات التنكرية من كيدز زون",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 85.0,
-      "wasPrice": 85.0,
-      "avg90": 85.0,
-      "minHist": 85.0,
-      "marketMin": 85.0,
+      "id": "B07DWF8YRJ",
+      "name": "عبوة حليب كامل الدسم من لمار- 1 لتر",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 47.99,
+      "wasPrice": 47.99,
+      "avg90": 47.99,
+      "minHist": 47.99,
+      "marketMin": 47.99,
       "history": [
-        85.0,
-        85.0
+        47.99,
+        47.99
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81O7-DJzXGL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61uwzEaH2-L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -761,19 +1061,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0BS9T5JG5",
-      "name": "لعبة مضمار تسلق السلالم الكهربائية للاطفال من كيدولوجي، العاب على شكل بطة دوارة مع اضواء وامضة وموسيقى للاطفال الصغار الاولاد والبنات (3 شرائح بطة)",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 148.45,
-      "wasPrice": 148.45,
-      "avg90": 148.45,
-      "minHist": 148.45,
-      "marketMin": 148.45,
+      "id": "B0842HKTMQ",
+      "name": "المراعي لبن كامل الدسم 1 لتر بلاستيك",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 55.99,
+      "wasPrice": 55.99,
+      "avg90": 55.99,
+      "minHist": 55.99,
+      "marketMin": 55.99,
       "history": [
-        148.45,
-        148.45
+        55.99,
+        55.99
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vG+KdbEKL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Lj8VhEgiL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -781,19 +1081,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B09X9GDJXJ",
-      "name": "العاب بطة الاستحمام من يورفيلا، بطة مطاطية عائلية تصدر صوت صرير وبطة عائمة، لعبة ديكور حفلات استقبال المولود الجديد للاطفال الصغار الاولاد والبنات (عائلة بطة غمزة)",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 36.6,
-      "wasPrice": 36.6,
-      "avg90": 36.6,
-      "minHist": 36.6,
-      "marketMin": 36.6,
+      "id": "B0CBRVT6P7",
+      "name": "زجاجة ماء من ايلانو 600 ملليلتر 12 قطعة",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 75.0,
+      "wasPrice": 75.0,
+      "avg90": 75.0,
+      "minHist": 75.0,
+      "marketMin": 75.0,
       "history": [
-        36.6,
-        36.6
+        75.0,
+        75.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41hLrjP+klL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vu0PCuGJL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -801,19 +1101,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0BK8MVX46",
-      "name": "مجموعة الرسم الضخمة 208 قطعة - مجموعة رسم للأطفال مع أقلام تلوين، وأقلام شمعية، وألوان باستيل زيتية، وألوان مائية، وإكسسوارات فنية للاولاد و البنات (ازرق _ زهري)",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 275.01,
-      "wasPrice": 275.01,
-      "avg90": 275.01,
-      "minHist": 275.01,
-      "marketMin": 275.01,
+      "id": "B0DJDJ4TWV",
+      "name": "مشروب منكه من ڤكولا بنكهة الكولا دايت في علبة سعة 300.0 مليلترات",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 15.25,
+      "wasPrice": 15.25,
+      "avg90": 15.25,
+      "minHist": 15.25,
+      "marketMin": 15.25,
       "history": [
-        275.01,
-        275.01
+        15.25,
+        15.25
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81bikcE2BOL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/515sWrk9efL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -821,19 +1121,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0GX8DMRWJ",
-      "name": "مكعب الجبن الاسفنجي، مكعب ضغط الجبن المزيف، لعبة محاكاة تخفيف التوتر، لعبة يد إسفنجية لتخفيف التوتر، كرات ضغط إسفنجية بالجبن الناعم، جوائز الفصول الدراسية، العاب تململ تهدئة للبالغين",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 107.0,
-      "wasPrice": 107.0,
-      "avg90": 107.0,
-      "minHist": 107.0,
-      "marketMin": 107.0,
+      "id": "B00UEMFGJO",
+      "name": "سكر ابيض من الضحى، 1 كجم",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 40.95,
+      "wasPrice": 40.95,
+      "avg90": 40.95,
+      "minHist": 40.95,
+      "marketMin": 40.95,
       "history": [
-        107.0,
-        107.0
+        40.95,
+        40.95
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-nKZK6+vL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61dMpOPnHoL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -841,19 +1141,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0FYXPT7BQ",
-      "name": "كيدززون لعبة سيارات وطائرات قابلة للسحب للخلف من 30 قطعة، سيارات سباق صغيرة وطائرات، سيارات لعبة مع صندوق تخزين، العاب سيارات هدايا للحفلات، العاب للاولاد والبنات الصغار بعمر 3 سنوات فما فوق (20 سيارة - 10 طائرات)",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 285.5,
-      "wasPrice": 285.5,
-      "avg90": 285.5,
-      "minHist": 285.5,
-      "marketMin": 285.5,
+      "id": "B08YY2YCRR",
+      "name": "زيت زهرة دوار الشمس من كريستال - 2.2 لتر",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 252.99,
+      "wasPrice": 252.99,
+      "avg90": 252.99,
+      "minHist": 252.99,
+      "marketMin": 252.99,
       "history": [
-        285.5,
-        285.5
+        252.99,
+        252.99
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61oufcUycuL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71tfw2qfwUL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -861,19 +1161,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0FTY1GWMV",
-      "name": "لعبة حلقة تكديس تعليمية على شكل بطة ملونة للرضع والأطفال الصغار للتنسيق بين اليد والعين والتعرف على الألوان وتطوير المهارات الحركية مصنوعة من بلاستيك آمن وخالٍ من بيسفينول أ من كيدز زون",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 85.0,
-      "wasPrice": 85.0,
-      "avg90": 85.0,
-      "minHist": 85.0,
-      "marketMin": 85.0,
+      "id": "B09MBWKLWG",
+      "name": "نودلز جامبو فورية بنكهة الخضار من اندومي، 100 غرام",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 9.99,
+      "wasPrice": 9.99,
+      "avg90": 9.99,
+      "minHist": 9.99,
+      "marketMin": 9.99,
       "history": [
-        85.0,
-        85.0
+        9.99,
+        9.99
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41KhK9FsXIL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71gNFuiFt1L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -881,19 +1181,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0HFK2TJWY",
-      "name": "كرة دامبلينج بحجم 8.5 سم من المالتوز والجليتر، بطيئة الارتداد، بعد ضغطها تعود إلى شكلها الأصلي، قطعة واحدة عشوائية",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 137.0,
-      "wasPrice": 137.0,
-      "avg90": 137.0,
-      "minHist": 137.0,
-      "marketMin": 137.0,
+      "id": "B07BZ265BB",
+      "name": "مكرونة سباجيتي من المطابخ، 400 جرام",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 14.99,
+      "wasPrice": 14.99,
+      "avg90": 14.99,
+      "minHist": 14.99,
+      "marketMin": 14.99,
       "history": [
-        137.0,
-        137.0
+        14.99,
+        14.99
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/7114VBqKhFL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71P6wETHJQL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -901,19 +1201,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0FTZ312YW",
-      "name": "ألعاب شخشيخة حيوانات قطيفة ناعمة للأطفال من كيدز زون، ألعاب يدوية للأطفال الرضع مع علامات تصدر صوت طقطقة، شخشيخة لتنمية الحواس للأطفال حديثي الولادة والأطفال الصغار (شخصيات متنوعة)",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 113.0,
-      "wasPrice": 113.0,
-      "avg90": 113.0,
-      "minHist": 113.0,
-      "marketMin": 113.0,
+      "id": "B0BZPJ9R6S",
+      "name": "شاي ليبتون أسود ناعم، 500 جرام",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 113.75,
+      "wasPrice": 113.75,
+      "avg90": 113.75,
+      "minHist": 113.75,
+      "marketMin": 113.75,
       "history": [
-        113.0,
-        113.0
+        113.75,
+        113.75
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51eIX+1vEdL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vcdIylBTL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -921,19 +1221,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0CG3F4FM7",
-      "name": "كتاب تلوين مائي سحري للأطفال من كاكونوكي، 5 قطع، كتب تلوين قابلة لإعادة الاستخدام للأطفال لا تسبب الفوضى، مع أقلام مائية للأولاد والبنات بعمر 3 و4 و5 و6 سنوات، التصميم ب",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 98.19,
-      "wasPrice": 98.19,
-      "avg90": 98.19,
-      "minHist": 98.19,
-      "marketMin": 98.19,
+      "id": "B0CVW9DPCB",
+      "name": "حليب كرتون كامل الدسم من جهينة عبوة متعددة 1 لتر الترا ايدج - 6 عبوات، وفر 10 جنيه",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 295.95,
+      "wasPrice": 295.95,
+      "avg90": 295.95,
+      "minHist": 295.95,
+      "marketMin": 295.95,
       "history": [
-        98.19,
-        98.19
+        295.95,
+        295.95
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81QSzGNq4eL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/712t3O9xoaL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -941,19 +1241,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0HBN62YNK",
-      "name": "مكعب ضغط بجل سكويز لامع شفاف مضاد للإجهاد | تصميم مكعب فريد, ألوان متنوعة, مقاوم للتمزق, لعبة حسية, للأعمار 3+",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 91.0,
-      "wasPrice": 91.0,
-      "avg90": 91.0,
-      "minHist": 91.0,
-      "marketMin": 91.0,
+      "id": "B018SJBUIA",
+      "name": "دقيق مصرى الضحى 1 كيلو",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 41.95,
+      "wasPrice": 41.95,
+      "avg90": 41.95,
+      "minHist": 41.95,
+      "marketMin": 41.95,
       "history": [
-        91.0,
-        91.0
+        41.95,
+        41.95
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/615o-bagEaL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81RIRHWpo0L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -961,19 +1261,19 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0GXXR5L93",
-      "name": "لعبة كرة زلابية إسفنجية ملونة",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 104.5,
-      "wasPrice": 104.5,
-      "avg90": 104.5,
-      "minHist": 104.5,
-      "marketMin": 104.5,
+      "id": "B0D9FH4JTD",
+      "name": "مولتو اكس اكس ال معجنات محشوة كريمة - 60 جم",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 9.99,
+      "wasPrice": 9.99,
+      "avg90": 9.99,
+      "minHist": 9.99,
+      "marketMin": 9.99,
       "history": [
-        104.5,
-        104.5
+        9.99,
+        9.99
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Rs+dCJm6L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71XNgSLAooL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -981,19 +1281,79 @@
       "competitorSource": "Amazon Baseline"
     },
     {
-      "id": "B0BZTVJHWJ",
-      "name": "بطاقات فلاش تعليمية للأطفال باللغة الإنجليزية واللغة العربية لتعلم الحروف العربية من مينمر، 224 كلمة أساسية مرئية، ألعاب الأطفال الصغار لتعلم اللغة العربية",
-      "category": "الأكثر مبيعاً - ألعاب وهوايات",
-      "currentPrice": 169.0,
-      "wasPrice": 169.0,
-      "avg90": 169.0,
-      "minHist": 169.0,
-      "marketMin": 169.0,
+      "id": "B0B34QF2S2",
+      "name": "ارز ابيض مصري من الساعة - 1 كجم",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 38.5,
+      "wasPrice": 38.5,
+      "avg90": 38.5,
+      "minHist": 38.5,
+      "marketMin": 38.5,
       "history": [
-        169.0,
-        169.0
+        38.5,
+        38.5
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71fFZdaGTlL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81oKs2KY29L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B08BSM47WM",
+      "name": "برطمان مسحوق مشروب الشوكولاتة الساخنة 3 في 1 من كادبوري، 300 جم",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 105.99,
+      "wasPrice": 105.99,
+      "avg90": 105.99,
+      "minHist": 105.99,
+      "marketMin": 105.99,
+      "history": [
+        105.99,
+        105.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81JnKri+9bL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B07G86SNYJ",
+      "name": "زجاجة زيت مختلطة من حلوة، 4.5 لتر",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 428.99,
+      "wasPrice": 428.99,
+      "avg90": 428.99,
+      "minHist": 428.99,
+      "marketMin": 428.99,
+      "history": [
+        428.99,
+        428.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71yP+jDJ+UL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B087TTC9SN",
+      "name": "شاي ناعم سائب من العروسة بوزن 250 جرام (عبوة من قطعة واحدة)",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 51.99,
+      "wasPrice": 51.99,
+      "avg90": 51.99,
+      "minHist": 51.99,
+      "marketMin": 51.99,
+      "history": [
+        51.99,
+        51.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Wt3mQoH+L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
