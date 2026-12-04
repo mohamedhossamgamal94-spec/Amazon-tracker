@@ -70,7 +70,7 @@
 
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
     <!-- Notice Banner -->
-    <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-amber-200">
+    <div id="statusBanner" class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-amber-200">
       <div class="flex items-center gap-2">
         <i data-lucide="info" class="w-4 h-4 shrink-0 text-amber-400"></i>
         <span id="liveStatusText">
@@ -625,7 +625,7 @@
               </div>
               <div class="text-left shrink-0">
                 <div class="text-base font-extrabold text-white tabular-nums">${fmtPrice(d.currentPrice)}</div>
-                <div class="text-[11px] text-slate-500 line-through tabular-nums">${fmtPrice(d.wasPrice)}</div>
+                ${Number(d.wasPrice) > Number(d.currentPrice) ? `<div class="text-[11px] text-slate-500 line-through tabular-nums">${fmtPrice(d.wasPrice)}</div>` : ""}
               </div>
             </div>
             <div class="mt-3 pt-2.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-[11px]">
@@ -985,8 +985,12 @@
           renderKPIs();
           renderDealsList();
           renderSelectedDetail();
+          const banner = document.getElementById("statusBanner");
+          if (banner) {
+            banner.className = "rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-emerald-200";
+          }
           if (statusEl) {
-            statusEl.innerHTML = `<strong>بيانات حية من آخر فحص تلقائي:</strong> تم تحميل ${list.length} منتج من <code class="bg-slate-900 px-1.5 py-0.5 rounded text-emerald-300">deals_export.json</code>.`;
+            statusEl.innerHTML = `<strong>بيانات حية من آخر فحص تلقائي:</strong> تم تحميل ${list.length} منتج من <code class="bg-slate-900 px-1.5 py-0.5 rounded text-emerald-300">deals_export.json</code> (يتحدث تلقائياً كل دقيقتين).`;
           }
           return;
         }
@@ -1004,6 +1008,7 @@
       renderSelectedDetail();
       updateConfigPreview();
       loadLiveDeals();
+      setInterval(loadLiveDeals, 120000);
     });
   </script>
 </body>

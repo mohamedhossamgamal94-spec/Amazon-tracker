@@ -212,6 +212,8 @@ def run_once(cfg: dict):
     exported = []
     seen = set()
     market_checks = 0
+    wa_sent = 0
+    max_wa = int(cfg.get('notifications', {}).get('max_whatsapp_per_run', 5))
     for product in candidates:
         if product["id"] in seen or product["currentPrice"] <= 0:
             continue
@@ -260,7 +262,9 @@ def run_once(cfg: dict):
                 f"السعر: {product['currentPrice']:,.0f} ج.م | السوق ({product['competitorSource']}): {product['marketMin']:,.0f} ج.م\n"
                 f"الخصم: {verdict.real_discount_vs_avg_pct:.0f}% | {buy_url}"
             )
-            send_whatsapp_alert(cfg, plain_msg)
+            if wa_sent < max_wa:
+                send_whatsapp_alert(cfg, plain_msg)
+                wa_sent += 1
             tg_msg = (
                 f"<b>{verdict.verdict_type}</b> | {verdict.name}\n"
                 f"السعر: <b>{product['currentPrice']:,.0f}</b> | السوق ({product['competitorSource']}): {product['marketMin']:,.0f}\n"

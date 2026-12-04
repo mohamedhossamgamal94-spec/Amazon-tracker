@@ -115,7 +115,7 @@ def _scrape_feed(category_name: str, url: str, max_items: int = 25) -> List[Dict
     return items
 
 
-def scan_all_amazon_eg_departments(delay_seconds: float = 1.5) -> List[Dict]:
+def scan_all_amazon_eg_departments(delay_seconds: float = 0.8) -> List[Dict]:
     all_items: List[Dict] = []
     for idx, (cat_name, url) in enumerate(AMAZON_EG_FEEDS):
         batch = _scrape_feed(cat_name, url)

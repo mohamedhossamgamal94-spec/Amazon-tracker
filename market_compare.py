@@ -38,7 +38,7 @@ def _extract_prices(html: str, min_reasonable: float, max_reasonable: float) -> 
 
 def _query_store(name: str, url: str, low: float, high: float) -> Optional[Tuple[float, str]]:
     try:
-        r = requests.get(url, headers=HEADERS, timeout=8)
+        r = requests.get(url, headers=HEADERS, timeout=6)
         if not r.ok:
             return None
         ps = _extract_prices(r.text, low, high)

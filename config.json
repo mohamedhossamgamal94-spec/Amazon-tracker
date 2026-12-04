@@ -3,16 +3,17 @@
   "keepa_api_key": "YOUR_KEEPA_API_KEY",
   "scan_keepa_deals": false,
   "scan_all_amazon_eg_departments": true,
-  "poll_interval_minutes": 15,
+  "poll_interval_minutes": 5,
   "thresholds": {
-    "price_glitch_drop_pct": 55,
-    "real_deal_min_pct": 20,
+    "price_glitch_drop_pct": 45,
+    "real_deal_min_pct": 10,
     "fake_list_inflation_pct": 20
   },
   "notifications": {
     "whatsapp_enabled": true,
     "whatsapp_phone": "",
     "whatsapp_callmebot_apikey": "",
+    "max_whatsapp_per_run": 5,
     "telegram_enabled": false,
     "telegram_bot_token": "",
     "telegram_chat_id": ""
