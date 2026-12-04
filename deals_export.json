@@ -26,11 +26,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 246.58,
       "wasPrice": 246.58,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 246.58,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         246.58
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61g+vjBnbAL._AC_UL300_SR300,200_.jpg",
@@ -38,7 +38,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B0976FWQDX",
@@ -46,11 +46,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 155.0,
       "wasPrice": 155.0,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 155.0,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         155.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51Z6ALE-jAL._AC_UL300_SR300,200_.jpg",
@@ -58,7 +58,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B07LG24QPF",
@@ -86,11 +86,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 229.0,
       "wasPrice": 229.0,
-      "avg90": 115.0,
+      "avg90": 99.0,
       "minHist": 229.0,
-      "marketMin": 115.0,
+      "marketMin": 99.0,
       "history": [
-        115.0,
+        99.0,
         229.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41+1qC+AUtL._AC_UL300_SR300,200_.jpg",
@@ -98,7 +98,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Raya"
     },
     {
       "id": "B09KXYC7QV",
@@ -206,11 +206,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 114.95,
       "wasPrice": 114.95,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 114.95,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         114.95
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61-feXipltL._AC_UL300_SR300,200_.jpg",
@@ -218,7 +218,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B0CZ94NRQW",
@@ -226,11 +226,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 77.0,
       "wasPrice": 77.0,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 77.0,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         77.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61pi-hgdSjL._AC_UL300_SR300,200_.jpg",
@@ -238,7 +238,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B0GHFQTPMJ",
@@ -346,11 +346,11 @@
       "category": "الأكثر مبيعاً - عناية وجمال",
       "currentPrice": 92.5,
       "wasPrice": 92.5,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 92.5,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         92.5
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71BmO3Ev+kL._AC_UL300_SR300,200_.jpg",
@@ -358,7 +358,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B0DVCSTC9H",
