@@ -1,9 +1,9 @@
 {
   "amazon_domain": "amazon.eg",
-  "keepa_api_key": "YOUR_KEEPA_API_KEY",
+  "keepa_api_key": "",
   "scan_keepa_deals": false,
   "scan_all_amazon_eg_departments": true,
-  "poll_interval_minutes": 5,
+  "poll_interval_minutes": 15,
   "thresholds": {
     "price_glitch_drop_pct": 45,
     "real_deal_min_pct": 10,
@@ -14,6 +14,7 @@
     "whatsapp_phone": "",
     "whatsapp_callmebot_apikey": "",
     "max_whatsapp_per_run": 5,
+    "cooldown_hours": 12,
     "telegram_enabled": false,
     "telegram_bot_token": "",
     "telegram_chat_id": ""

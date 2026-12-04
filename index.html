@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>رادار صفقات أمازون | كاشف غلطات التسعير والخصومات الوهمية</title>
+  <meta name="description" content="رادار متابعة أسعار أمازون مصر ومقارنتها بالسجل التاريخي والأسواق المحلية مع تنبيهات واتساب." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1120'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%2310b981' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%2310b981'/%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
@@ -44,7 +46,7 @@
             <h1 class="text-base sm:text-lg font-extrabold text-white tracking-tight">رادار صفقات أمازون</h1>
             <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
-              محرك التحقق الذكي
+              مراقبة الأسعار
             </span>
           </div>
           <p class="text-xs text-slate-400">كاشف غلطات التسعير (Price Glitches) وفلترة الخصومات الوهمية</p>
@@ -98,7 +100,7 @@
           <i data-lucide="zap" class="w-4 h-4 text-rose-400"></i>
         </div>
         <div id="kpiGlitch" class="text-2xl font-extrabold text-rose-400 tabular-nums">0</div>
-        <div class="text-[11px] text-slate-400 mt-1">هبوط حاد ≥ 55% عن المتوسط</div>
+        <div class="text-[13px] text-slate-400 mt-1">هبوط حاد ≥ 45% عن السجل/السوق</div>
       </div>
 
       <div class="glass-card rounded-2xl p-4">
@@ -107,7 +109,7 @@
           <i data-lucide="badge-check" class="w-4 h-4 text-emerald-400"></i>
         </div>
         <div id="kpiReal" class="text-2xl font-extrabold text-emerald-400 tabular-nums">0</div>
-        <div class="text-[11px] text-slate-400 mt-1">أقل من السوق ومتوسط 90 يوم</div>
+        <div class="text-[13px] text-slate-400 mt-1">خصم فعلي مقارنة بالسجل والسوق</div>
       </div>
 
       <div class="glass-card rounded-2xl p-4">
@@ -116,7 +118,7 @@
           <i data-lucide="shield-alert" class="w-4 h-4 text-amber-400"></i>
         </div>
         <div id="kpiFake" class="text-2xl font-extrabold text-amber-400 tabular-nums">0</div>
-        <div class="text-[11px] text-slate-400 mt-1">تضخيم سعر شطب لإغراء المشتري</div>
+        <div class="text-[13px] text-slate-400 mt-1">بدون خصم فعلي أو سعر مضخم</div>
       </div>
 
       <div class="glass-card rounded-2xl p-4">
@@ -125,7 +127,7 @@
           <i data-lucide="trending-down" class="w-4 h-4 text-sky-400"></i>
         </div>
         <div id="kpiAvgSave" class="text-2xl font-extrabold text-sky-400 tabular-nums">0%</div>
-        <div class="text-[11px] text-slate-400 mt-1">مقارنة بمتوسط 90 يوم الفعلي</div>
+        <div class="text-[13px] text-slate-400 mt-1">مقارنة بالسجل المرصود</div>
       </div>
     </section>
 
@@ -145,7 +147,8 @@
             <input id="searchInput" type="text" placeholder="ابحث باسم المنتج أو ASIN..." class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 pr-8 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
             <i data-lucide="search" class="w-3.5 h-3.5 text-slate-500 absolute right-2.5 top-2.5"></i>
           </div>
-          <select id="categoryFilter" class="rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-emerald-500">
+          <input id="maxPriceInput" type="number" min="1" placeholder="أقصى سعر (ج.م)" class="w-32 rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-[13px] text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
+          <select id="categoryFilter" class="rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-[13px] text-slate-200 focus:outline-none focus:border-emerald-500">
             <option value="ALL">كل الأقسام</option>
           </select>
           <select id="sortFilter" class="rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-emerald-500">
@@ -168,6 +171,9 @@
         <!-- Selected Deal Deep Inspection -->
         <div id="detailPanel" class="lg:col-span-5">
           <div class="glass-card rounded-2xl p-5 sticky top-20 space-y-4">
+            <button type="button" id="backToListBtn" class="lg:hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-[13px] font-bold text-slate-200">
+              <span>← رجوع للقائمة</span>
+            </button>
             <div class="flex items-start justify-between gap-3">
               <img id="detailImg" src="" alt="صورة المنتج" class="hidden w-16 h-16 rounded-xl object-contain bg-white p-1 shrink-0 border border-slate-700" />
               <div class="flex-1 min-w-0">
@@ -176,7 +182,7 @@
                 <p id="detailMeta" class="text-xs text-slate-400 mt-0.5"></p>
               </div>
               <div class="text-left shrink-0">
-                <div class="text-[11px] text-slate-400">تقييم المصداقية</div>
+                <div class="text-[13px] text-slate-400">درجة ثقة تقديرية</div>
                 <div id="detailScore" class="text-2xl font-extrabold tabular-nums text-emerald-400">--</div>
               </div>
             </div>
@@ -190,10 +196,16 @@
                 <span>شراء / فتح على أمازون</span>
                 <span>↗</span>
               </a>
-              <a id="detailCompareLink" href="https://www.google.com" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-bold transition">
-                <span>بحث السعر في السوق المصري</span>
-                <span>↗</span>
-              </a>
+              <div class="grid grid-cols-2 gap-2">
+                <a id="detailCompareLink" href="https://www.noon.com/egypt-en/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1 py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-bold transition">
+                  <span>بحث في نون</span>
+                  <span>↗</span>
+                </a>
+                <a id="detailJumiaLink" href="https://www.jumia.com.eg/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1 py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-bold transition">
+                  <span>بحث في جوميا</span>
+                  <span>↗</span>
+                </a>
+              </div>
             </div>
 
             <!-- Price Breakdown Table -->
@@ -207,7 +219,7 @@
                 <div id="detailWas" class="text-base font-bold text-slate-400 line-through tabular-nums mt-0.5">--</div>
               </div>
               <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
-                <div class="text-slate-400">المتوسط الفعلي (90 يوم)</div>
+                <div class="text-slate-400">متوسط السجل المرصود</div>
                 <div id="detailAvg90" class="text-base font-extrabold text-sky-300 tabular-nums mt-0.5">--</div>
               </div>
               <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
@@ -218,7 +230,7 @@
 
             <!-- Chart -->
             <div>
-              <div class="text-xs font-bold text-slate-300 mb-2">منحنى السعر التاريخي (90 يوم) مقابل المنافسين</div>
+              <div class="text-[13px] font-bold text-slate-300 mb-2">سجل الأسعار المرصود مقابل السوق</div>
               <div class="relative h-60 w-full">
                 <canvas id="radarChart"></canvas>
               </div>
@@ -309,7 +321,7 @@
               <h3 id="anTitle" class="text-lg font-extrabold text-white">نتيجة التحليل</h3>
             </div>
             <div class="text-center px-4 py-2 rounded-2xl bg-slate-900 border border-slate-800">
-              <div class="text-[11px] text-slate-400">مؤشر الصدق</div>
+              <div class="text-[13px] text-slate-400">درجة ثقة تقديرية</div>
               <div id="anScore" class="text-2xl font-extrabold tabular-nums">--</div>
             </div>
           </div>
@@ -352,17 +364,17 @@
             <div>
               <div class="flex justify-between font-bold mb-1">
                 <span>حد غلطة التسعير (هبوط عن متوسط 90 يوم)</span>
-                <span id="lblGlitch" class="text-rose-400 tabular-nums">55%</span>
+                <span id="lblGlitch" class="text-rose-400 tabular-nums">45%</span>
               </div>
-              <input id="ruleGlitch" type="range" min="35" max="85" value="55" class="w-full accent-rose-500" />
+              <input id="ruleGlitch" type="range" min="35" max="85" value="45" class="w-full accent-rose-500" />
             </div>
 
             <div>
               <div class="flex justify-between font-bold mb-1">
                 <span>الحد الأدنى للعرض الحقيقي (توفير فعلي)</span>
-                <span id="lblReal" class="text-emerald-400 tabular-nums">15%</span>
+                <span id="lblReal" class="text-emerald-400 tabular-nums">10%</span>
               </div>
-              <input id="ruleReal" type="range" min="5" max="45" value="15" class="w-full accent-emerald-500" />
+              <input id="ruleReal" type="range" min="5" max="45" value="10" class="w-full accent-emerald-500" />
             </div>
 
             <div>
@@ -385,7 +397,7 @@
               </div>
               <div>
                 <label class="block text-slate-300 font-semibold mb-1">فترة الفحص (بالدقائق)</label>
-                <input id="ruleInterval" type="number" min="1" max="120" value="5" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 tabular-nums" />
+                <input id="ruleInterval" type="number" min="1" max="120" value="15" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-slate-100 tabular-nums" />
               </div>
             </div>
           </div>
@@ -505,19 +517,21 @@
     ];
 
     let state = {
-      deals: [...INITIAL_DEALS],
+      deals: [],
       filter: "ALL",
       category: "ALL",
       search: "",
+      maxPrice: 0,
       sortBy: "SMART",
       hideFake: false,
-      selectedId: INITIAL_DEALS[0].id,
+      visibleCount: 20,
+      selectedId: null,
       rules: {
-        glitchDropPct: 55,
-        realDealPct: 15,
+        glitchDropPct: 45,
+        realDealPct: 10,
         fakeInflationPct: 20,
         domain: "amazon.eg",
-        intervalMinutes: 5
+        intervalMinutes: 15
       }
     };
 
@@ -536,47 +550,80 @@
       return Number(n || 0).toLocaleString("en-US", { maximumFractionDigits: 0 }) + " ج.م";
     }
 
+    function escapeHtml(str) {
+      return String(str ?? "").replace(/[&<>"']/g, ch => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[ch]));
+    }
+
+    function safeUrl(url) {
+      try {
+        const u = new URL(String(url || ""));
+        return u.protocol === "https:" ? u.href : "";
+      } catch {
+        return "";
+      }
+    }
+
     // Core Deal & Glitch Evaluation Engine
     function evaluateDeal(item) {
       const current = Math.max(1, Number(item.currentPrice));
       const was = Math.max(current, Number(item.wasPrice || current));
+      const histArr = Array.isArray(item.history) ? item.history.filter(p => Number(p) > 0) : [];
+      const hasRealHistory = item.hasRealHistory === true || histArr.length >= 3;
       const avg90 = Math.max(1, Number(item.avg90 || current));
       const minHist = Math.max(1, Number(item.minHist || avg90));
-      const marketMin = Math.max(1, Number(item.marketMin || avg90));
+      const hasMarket = Number(item.marketMin) > 0;
+      const marketMin = hasMarket ? Number(item.marketMin) : 0;
 
-      const claimedDiscountPct = ((was - current) / was) * 100;
-      const realDiscountVsAvgPct = ((avg90 - current) / avg90) * 100;
-      const vsMarketPct = ((marketMin - current) / marketMin) * 100;
-      const listInflationPct = ((was - avg90) / avg90) * 100;
+      const claimedDiscountPct = was > current ? ((was - current) / was) * 100 : 0;
+      const realDiscountVsAvgPct = hasRealHistory ? ((avg90 - current) / avg90) * 100 : 0;
+      const vsMarketPct = hasMarket ? ((marketMin - current) / marketMin) * 100 : 0;
+      const listInflationPct = hasRealHistory ? ((was - avg90) / avg90) * 100 : 0;
 
       let type = "FAKE";
-      let label = "⚠️ خصم وهمي / مضلل";
+      let label = "⚠️ بدون خصم / غير مؤكد";
       let score = 25;
       let reason = "";
 
-      const isTrusted = item.isTrustedSeller !== false;
-      const sellerLabel = item.sellerName || (isTrusted ? "أمازون / بائع موثوق" : "بائع غير معروف");
+      const sellerLabel = item.sellerName || "غير محدد";
+      const isTrusted = item.isAmazonOrFba === true || item.isTrustedSeller === true;
+      const sellerNote = sellerLabel.includes("غير محدد")
+        ? "البائع غير محدد من صفحة البحث"
+        : (isTrusted ? `بائع موثوق (${sellerLabel})` : `بائع خارجي (${sellerLabel}) — راجع التقييم`);
 
-      const sellerNote = isTrusted ? `بائع موثوق (${sellerLabel})` : `بائع غير معروف (${sellerLabel}) — راجع وقرر بنفسك`;
+      const isHistGlitch = hasRealHistory && realDiscountVsAvgPct >= state.rules.glitchDropPct && (!hasMarket || vsMarketPct >= 25);
+      const isMarketGlitch = hasMarket && vsMarketPct >= state.rules.glitchDropPct && claimedDiscountPct >= 40;
+      const isHistReal = hasRealHistory && realDiscountVsAvgPct >= state.rules.realDealPct && (!hasMarket || vsMarketPct >= 5);
+      const isNewReal = !hasRealHistory && claimedDiscountPct >= state.rules.realDealPct && (!hasMarket || vsMarketPct >= 5);
 
-      if (realDiscountVsAvgPct >= state.rules.glitchDropPct && vsMarketPct >= 35) {
+      if (isHistGlitch || isMarketGlitch) {
         type = "GLITCH";
-        label = isTrusted ? "🚨 غلطة تسعير (بائع موثوق)" : "🚨 غلطة تسعير (بائع غير معروف)";
-        score = Math.min(99, Math.round(78 + realDiscountVsAvgPct * 0.25));
-        reason = `هبوط ضخم بنسبة ${realDiscountVsAvgPct.toFixed(1)}% عن متوسط الـ 90 يوم (${fmtPrice(avg90)}) وأقل من المنافسين بـ ${vsMarketPct.toFixed(1)}%. حالة البائع: ${sellerNote}.`;
-      } else if (realDiscountVsAvgPct >= state.rules.realDealPct && vsMarketPct >= 5) {
+        label = isTrusted ? "🚨 هبوط حاد / غلطة محتملة" : "🚨 هبوط حاد (راجع البائع)";
+        const dropRef = Math.max(realDiscountVsAvgPct, vsMarketPct);
+        score = Math.min(98, Math.round(75 + dropRef * 0.25));
+        reason = `هبوط كبير بنسبة ${dropRef.toFixed(1)}% ${hasRealHistory ? `عن متوسط السجل (${fmtPrice(avg90)})` : "مقارنة بالسوق"}${hasMarket ? ` وأرخص من المنافسين (${fmtPrice(marketMin)}) بـ ${vsMarketPct.toFixed(1)}%` : ""}. ${sellerNote}.`;
+      } else if (isHistReal || isNewReal) {
         type = "REAL";
-        label = "✅ عرض حقيقي يستاهل";
-        score = Math.min(95, Math.round(62 + realDiscountVsAvgPct * 0.9 + (current <= minHist ? 10 : 0)));
-        reason = `توفير فعلي ${realDiscountVsAvgPct.toFixed(1)}% عن متوسط السعر التاريخي (${fmtPrice(avg90)})، والسعر أرخص من السوق المنافس (${fmtPrice(marketMin)}) بنسبة ${vsMarketPct.toFixed(1)}%.`;
+        label = "✅ عرض حقيقي";
+        const effDisc = hasRealHistory ? realDiscountVsAvgPct : claimedDiscountPct;
+        score = Math.min(94, Math.round(60 + effDisc * 0.8 + (hasRealHistory && current <= minHist ? 8 : 0)));
+        reason = hasRealHistory
+          ? `توفير فعلي ${realDiscountVsAvgPct.toFixed(1)}% عن متوسط السجل (${fmtPrice(avg90)})${hasMarket ? ` وأقل من السوق (${fmtPrice(marketMin)})` : ""}. ${sellerNote}.`
+          : `رصد جديد — خصم معلن ${claimedDiscountPct.toFixed(1)}% (بدلاً من ${fmtPrice(was)})${hasMarket ? ` وأقل من السوق (${fmtPrice(marketMin)})` : ""}. جاري بناء السجل التاريخي.`;
       } else {
         type = "FAKE";
-        label = "⚠️ خصم وهمي / تلاعب";
-        const inflationNote = listInflationPct >= state.rules.fakeInflationPct
-          ? `تم تضخيم "سعر الشطب" بنسبة ${listInflationPct.toFixed(1)}% فوق المتوسط الفعلي لإظهار خصم ${claimedDiscountPct.toFixed(0)}%، بينما `
-          : "";
-        score = Math.max(8, Math.round(40 - Math.max(0, listInflationPct) * 0.5 + realDiscountVsAvgPct));
-        reason = `${inflationNote}السعر الحالي (${fmtPrice(current)}) قريب جداً من متوسط الـ 90 يوم (${fmtPrice(avg90)}) ومن سعر السوق المنافس (${fmtPrice(marketMin)}). الخصم المعلن غير حقيقي.`;
+        label = claimedDiscountPct <= 0.5 && !hasRealHistory ? "➖ بدون خصم معلن" : "⚠️ خصم ضعيف / تلاعب";
+        score = Math.max(10, Math.round(38 - Math.max(0, listInflationPct) * 0.4 + Math.max(0, realDiscountVsAvgPct)));
+        if (claimedDiscountPct <= 0.5 && !hasRealHistory) {
+          reason = "لا يوجد خصم معلن حالياً على أمازون، وجاري تجميع السجل التاريخي.";
+        } else if (hasRealHistory && listInflationPct >= state.rules.fakeInflationPct) {
+          reason = `تضخيم سعر الشطب بنسبة ${listInflationPct.toFixed(1)}% فوق المتوسط الفعلي (${fmtPrice(avg90)}).`;
+        } else if (hasMarket && vsMarketPct < 0) {
+          reason = `السعر الحالي (${fmtPrice(current)}) أعلى من أقل سعر منافس (${fmtPrice(marketMin)}).`;
+        } else {
+          reason = `السعر الحالي (${fmtPrice(current)}) قريب من المعتاد ولا يمثل خصماً قوياً.`;
+        }
       }
 
       return {
@@ -584,8 +631,10 @@
         label,
         score,
         reason,
+        hasRealHistory,
+        hasMarket,
         claimedDiscountPct,
-        realDiscountVsAvgPct,
+        realDiscountVsAvgPct: hasRealHistory ? realDiscountVsAvgPct : claimedDiscountPct,
         vsMarketPct,
         listInflationPct
       };
@@ -616,13 +665,34 @@
       const container = document.getElementById("dealsList");
       const q = state.search.trim().toLowerCase();
 
+      if (!state.deals.length) {
+        container.innerHTML = `
+          <div class="glass-card rounded-2xl p-8 text-center space-y-3">
+            <div class="text-sm text-slate-300">لا توجد بيانات محملة حالياً. في انتظار ملف <code class="text-emerald-300">deals_export.json</code> من آخر تشغيلة أو يمكنك استيراد ملف JSON يدوياً.</div>
+            <button type="button" id="loadSampleBtn" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-[13px] font-bold text-slate-200 transition">عرض أمثلة توضيحية</button>
+          </div>`;
+        const sampleBtn = document.getElementById("loadSampleBtn");
+        if (sampleBtn) {
+          sampleBtn.addEventListener("click", () => {
+            state.deals = [...INITIAL_DEALS];
+            state.selectedId = INITIAL_DEALS[0].id;
+            populateCategories();
+            renderKPIs();
+            renderDealsList();
+            renderSelectedDetail();
+          });
+        }
+        return;
+      }
+
       const filtered = state.deals
         .map(d => ({ d, ev: evaluateDeal(d) }))
         .filter(({ d, ev }) => {
           if (state.hideFake && ev.type === "FAKE") return false;
           if (state.filter !== "ALL" && ev.type !== state.filter) return false;
           if (state.category !== "ALL" && d.category !== state.category) return false;
-          if (q && !d.name.toLowerCase().includes(q) && !d.id.toLowerCase().includes(q)) return false;
+          if (state.maxPrice > 0 && Number(d.currentPrice) > state.maxPrice) return false;
+          if (q && !String(d.name || "").toLowerCase().includes(q) && !String(d.id || "").toLowerCase().includes(q)) return false;
           return true;
         });
 
@@ -640,48 +710,63 @@
         return;
       }
 
-      container.innerHTML = filtered.map(({ d, ev }) => {
+      const shown = filtered.slice(0, state.visibleCount);
+      const cardsHtml = shown.map(({ d, ev }) => {
         const isSelected = d.id === state.selectedId;
         const borderClass = isSelected ? "border-emerald-400 ring-1 ring-emerald-400/50" : "border-slate-800 hover:border-slate-600";
-        const thumb = d.imageUrl
-          ? `<img src="${d.imageUrl}" alt="" class="w-12 h-12 rounded-xl object-contain bg-white p-1 shrink-0 border border-slate-700" loading="lazy" />`
+        const imgHref = safeUrl(d.imageUrl);
+        const thumb = imgHref
+          ? `<img src="${escapeHtml(imgHref)}" alt="" class="w-14 h-14 rounded-xl object-contain bg-white p-1 shrink-0 border border-slate-700" loading="lazy" />`
           : "";
+        const wasHtml = Number(d.wasPrice) > Number(d.currentPrice)
+          ? `<div class="text-[13px] text-slate-400 tabular-nums">بدلاً من <span class="line-through text-slate-500">${fmtPrice(d.wasPrice)}</span></div>`
+          : "";
+        const mktText = ev.hasMarket ? `${fmtPrice(d.marketMin)} (${escapeHtml(d.competitorSource || "السوق")})` : "لا يوجد مطابق";
+        const discLabel = ev.hasRealHistory ? "عن السجل" : "المعلن";
         return `
-          <div data-deal-id="${d.id}" class="deal-card cursor-pointer glass-card rounded-2xl p-4 border ${borderClass} transition">
+          <div data-deal-id="${escapeHtml(d.id)}" class="deal-card cursor-pointer glass-card rounded-2xl p-4 border ${borderClass} transition">
             <div class="flex items-start justify-between gap-3">
               ${thumb}
               <div class="space-y-1 flex-1 min-w-0">
                 <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${badgeClasses(ev.type)}">${ev.label}</span>
-                  <span class="text-[11px] text-slate-400">${d.category} • ${d.id}</span>
-                  <span class="text-[11px] text-slate-500">${d.timestamp || "الآن"}</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-[13px] font-bold ${badgeClasses(ev.type)}">${escapeHtml(ev.label)}</span>
+                  <span class="text-[13px] text-slate-400">${escapeHtml(d.category)} • ${escapeHtml(d.id)}</span>
                 </div>
-                <h3 class="text-sm font-bold text-white leading-snug">${d.name}</h3>
+                <h3 class="text-sm sm:text-base font-bold text-white leading-snug">${escapeHtml(d.name)}</h3>
               </div>
               <div class="text-left shrink-0">
                 <div class="text-base font-extrabold text-white tabular-nums">${fmtPrice(d.currentPrice)}</div>
-                ${Number(d.wasPrice) > Number(d.currentPrice)
-                  ? `<div class="text-[11px] text-slate-400 tabular-nums">بدلاً من <span class="line-through text-slate-500">${fmtPrice(d.wasPrice)}</span></div>`
-                  : (Number(d.marketMin) > Number(d.currentPrice)
-                      ? `<div class="text-[11px] text-purple-300 tabular-nums">بدلاً من ${fmtPrice(d.marketMin)} (${d.competitorSource || "السوق"})</div>`
-                      : "")}
+                ${wasHtml}
               </div>
             </div>
-            <div class="mt-3 pt-2.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-[11px]">
-              <div class="flex items-center gap-3">
+            <div class="mt-3 pt-2.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-[13px]">
+              <div class="flex flex-wrap items-center gap-3">
                 <span class="text-slate-400">المعلن: <strong class="text-slate-200 tabular-nums">${ev.claimedDiscountPct.toFixed(0)}%</strong></span>
-                <span class="text-slate-400">الحقيقي: <strong class="${ev.realDiscountVsAvgPct >= 15 ? 'text-emerald-400' : 'text-amber-400'} tabular-nums">${ev.realDiscountVsAvgPct.toFixed(0)}%</strong></span>
-                <span class="text-slate-400">المنافس: <strong class="text-purple-300 tabular-nums">${fmtPrice(d.marketMin)}</strong></span>
+                <span class="text-slate-400">${discLabel}: <strong class="${ev.realDiscountVsAvgPct >= 10 ? 'text-emerald-400' : 'text-amber-400'} tabular-nums">${ev.realDiscountVsAvgPct.toFixed(0)}%</strong></span>
+                <span class="text-slate-400">المنافس: <strong class="text-purple-300 tabular-nums">${mktText}</strong></span>
               </div>
               <div class="flex items-center gap-2">
-                <span class="font-bold text-sky-400">مصداقية ${ev.score}/100</span>
-                <a href="https://www.amazon.eg/dp/${encodeURIComponent(d.id)}" target="_blank" rel="noopener noreferrer" class="quick-buy px-2.5 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40 font-bold transition">شراء ↗</a>
+                <span class="font-bold text-sky-400">ثقة ${ev.score}/100</span>
+                <a href="https://www.amazon.eg/dp/${encodeURIComponent(d.id)}" target="_blank" rel="noopener noreferrer" class="quick-buy px-3 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40 font-bold transition">شراء ↗</a>
               </div>
             </div>
           </div>
         `;
       }).join("");
 
+      const moreBtn = filtered.length > state.visibleCount
+        ? `<button type="button" id="showMoreBtn" class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-[13px] font-bold text-slate-200 transition">عرض المزيد (${filtered.length - state.visibleCount} متبقي)</button>`
+        : "";
+
+      container.innerHTML = cardsHtml + moreBtn;
+
+      const smBtn = document.getElementById("showMoreBtn");
+      if (smBtn) {
+        smBtn.addEventListener("click", () => {
+          state.visibleCount += 20;
+          renderDealsList();
+        });
+      }
       container.querySelectorAll(".quick-buy").forEach(a => a.addEventListener("click", e => e.stopPropagation()));
       container.querySelectorAll(".deal-card").forEach(card => {
         card.addEventListener("click", () => {
@@ -706,39 +791,41 @@
       badge.textContent = ev.label;
 
       const imgEl = document.getElementById("detailImg");
-      if (item.imageUrl) {
-        imgEl.src = item.imageUrl;
+      const safeImg = safeUrl(item.imageUrl);
+      if (safeImg) {
+        imgEl.src = safeImg;
         imgEl.classList.remove("hidden");
       } else {
         imgEl.classList.add("hidden");
       }
       const amzLink = document.getElementById("detailAmazonLink");
       if (amzLink) amzLink.href = `https://www.amazon.eg/dp/${encodeURIComponent(item.id)}`;
+      const shortQ = String(item.name || "").split(" ").slice(0, 5).join(" ");
       const cmpLink = document.getElementById("detailCompareLink");
-      if (cmpLink) {
-        const q = item.name.split(" ").slice(0, 5).join(" ") + " سعر مصر";
-        cmpLink.href = `https://www.google.com/search?q=${encodeURIComponent(q)}`;
-      }
+      if (cmpLink) cmpLink.href = `https://www.noon.com/egypt-en/search/?q=${encodeURIComponent(shortQ)}`;
+      const jumiaLink = document.getElementById("detailJumiaLink");
+      if (jumiaLink) jumiaLink.href = `https://www.jumia.com.eg/catalog/?q=${encodeURIComponent(shortQ)}`;
+
       document.getElementById("detailTitle").textContent = item.name;
-      document.getElementById("detailMeta").textContent = `ASIN: ${item.id} • ${item.category} • مقارنة مع ${item.competitorSource || "السوق"}`;
+      document.getElementById("detailMeta").textContent = `ASIN: ${item.id} • ${item.category} • البائع: ${item.sellerName || "غير محدد"}`;
 
       const scoreEl = document.getElementById("detailScore");
       scoreEl.textContent = `${ev.score}/100`;
       scoreEl.className = `text-2xl font-extrabold tabular-nums ${ev.type === "GLITCH" ? "text-rose-400" : ev.type === "REAL" ? "text-emerald-400" : "text-amber-400"}`;
 
       const reasonBox = document.getElementById("detailReasonBox");
-      reasonBox.className = `rounded-xl p-3 text-xs leading-relaxed border ${badgeClasses(ev.type)}`;
+      reasonBox.className = `rounded-xl p-3 text-[13px] leading-relaxed border ${badgeClasses(ev.type)}`;
       reasonBox.textContent = ev.reason;
 
       document.getElementById("detailCurrent").textContent = fmtPrice(item.currentPrice);
-      document.getElementById("detailWas").textContent = fmtPrice(item.wasPrice);
-      document.getElementById("detailAvg90").textContent = fmtPrice(item.avg90);
-      document.getElementById("detailMarket").textContent = fmtPrice(item.marketMin);
+      document.getElementById("detailWas").textContent = Number(item.wasPrice) > Number(item.currentPrice) ? fmtPrice(item.wasPrice) : "لا يوجد خصم";
+      document.getElementById("detailAvg90").textContent = ev.hasRealHistory ? fmtPrice(item.avg90) : "رصد جديد";
+      document.getElementById("detailMarket").textContent = ev.hasMarket ? `${fmtPrice(item.marketMin)} (${item.competitorSource || "السوق"})` : "لا يوجد مطابق";
 
-      const hist = item.history && item.history.length ? item.history : [item.avg90, item.avg90 * 0.98, item.avg90 * 1.02, item.minHist, item.avg90, item.currentPrice];
-      const labels = hist.map((_, idx) => idx === hist.length - 1 ? "الآن" : `نقطة ${idx + 1}`);
-      const marketLine = hist.map(() => item.marketMin);
-      const wasLine = hist.map(() => item.wasPrice);
+      const hist = item.history && item.history.length ? item.history : [item.currentPrice];
+      const labels = hist.map((_, idx) => idx === hist.length - 1 ? "الآن" : `رصد ${idx + 1}`);
+      const marketLine = ev.hasMarket ? hist.map(() => item.marketMin) : [];
+      const wasLine = Number(item.wasPrice) > Number(item.currentPrice) ? hist.map(() => item.wasPrice) : [];
 
       const ctx = document.getElementById("radarChart").getContext("2d");
       if (radarChartInstance) radarChartInstance.destroy();
@@ -851,7 +938,9 @@
     function updateConfigPreview() {
       const cfg = {
         amazon_domain: state.rules.domain,
-        scan_all_categories: true,
+        keepa_api_key: "",
+        scan_keepa_deals: false,
+        scan_all_amazon_eg_departments: true,
         poll_interval_minutes: Number(state.rules.intervalMinutes),
         thresholds: {
           price_glitch_drop_pct: Number(state.rules.glitchDropPct),
@@ -859,9 +948,14 @@
           fake_list_inflation_pct: Number(state.rules.fakeInflationPct)
         },
         notifications: {
-          telegram_enabled: true,
-          telegram_bot_token: "YOUR_BOT_TOKEN",
-          telegram_chat_id: "YOUR_CHAT_ID"
+          whatsapp_enabled: true,
+          whatsapp_phone: "",
+          whatsapp_callmebot_apikey: "",
+          max_whatsapp_per_run: 5,
+          cooldown_hours: 12,
+          telegram_enabled: false,
+          telegram_bot_token: "",
+          telegram_chat_id: ""
         },
         watchlist_asins: state.deals.slice(0, 5).map(d => d.id)
       };
@@ -898,14 +992,27 @@
 
     document.getElementById("searchInput").addEventListener("input", e => {
       state.search = e.target.value;
+      state.visibleCount = 20;
       renderDealsList();
     });
+    document.getElementById("maxPriceInput").addEventListener("input", e => {
+      state.maxPrice = Number(e.target.value) || 0;
+      state.visibleCount = 20;
+      renderDealsList();
+    });
+    const backBtn = document.getElementById("backToListBtn");
+    if (backBtn) {
+      backBtn.addEventListener("click", () => {
+        const listEl = document.getElementById("dealsList");
+        if (listEl) listEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
 
     function populateCategories() {
       const sel = document.getElementById("categoryFilter");
       const currentVal = state.category;
       const cats = Array.from(new Set(state.deals.map(d => d.category).filter(Boolean)));
-      sel.innerHTML = `<option value="ALL">كل الأقسام (${cats.length})</option>` + cats.map(c => `<option value="${c}">${c}</option>`).join("");
+      sel.innerHTML = `<option value="ALL">كل الأقسام (${cats.length})</option>` + cats.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
       sel.value = cats.includes(currentVal) ? currentVal : "ALL";
       state.category = sel.value;
     }
@@ -1006,8 +1113,10 @@
           const parsed = JSON.parse(ev.target.result);
           const list = Array.isArray(parsed) ? parsed : parsed.deals;
           if (!Array.isArray(list) || !list.length) throw new Error("Empty");
-          state.deals = list;
-          state.selectedId = list[0].id;
+          const clean = list.filter(x => x && typeof x.id === "string" && typeof x.name === "string" && Number(x.currentPrice) > 0);
+          if (!clean.length) throw new Error("Invalid items");
+          state.deals = clean;
+          state.selectedId = clean[0].id;
           populateCategories();
           renderKPIs();
           renderDealsList();
@@ -1062,23 +1171,30 @@
         const data = await resp.json();
         const list = Array.isArray(data) ? data : data.deals;
         if (Array.isArray(list) && list.length) {
-          state.deals = list;
-          state.selectedId = list[0].id;
+          const prevScrollY = window.scrollY;
+          const customItems = state.deals.filter(d => String(d.id || "").startsWith("CUSTOM-"));
+          const merged = [...customItems, ...list];
+          state.deals = merged;
+          if (!merged.some(d => d.id === state.selectedId)) {
+            state.selectedId = merged[0].id;
+          }
+          populateCategories();
           renderKPIs();
           renderDealsList();
           renderSelectedDetail();
+          window.scrollTo(0, prevScrollY);
           const banner = document.getElementById("statusBanner");
           if (banner) {
-            banner.className = "rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-emerald-200";
+            banner.className = "rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-[13px] text-emerald-200";
           }
           if (statusEl) {
-            statusEl.innerHTML = `<strong>بيانات حية من آخر فحص تلقائي:</strong> تم تحميل ${list.length} منتج من <code class="bg-slate-900 px-1.5 py-0.5 rounded text-emerald-300">deals_export.json</code> (يتحدث تلقائياً كل دقيقتين).`;
+            statusEl.innerHTML = `<strong>بيانات حية من آخر فحص تلقائي:</strong> تم تحميل ${list.length} منتج من <code class="bg-slate-900 px-1.5 py-0.5 rounded text-emerald-300">deals_export.json</code> (يتحدث تلقائياً كل 15 دقيقة تقريباً عبر GitHub Actions).`;
           }
           return;
         }
       } catch (_) {}
       if (statusEl) {
-        statusEl.innerHTML = `البيانات المعروضة حالياً <strong>بيانات محاكاة تجريبية</strong> (في انتظار أول ملف <code class="bg-slate-900 px-1.5 py-0.5 rounded text-amber-300">deals_export.json</code> من الفحص).`;
+        statusEl.innerHTML = `في انتظار تحميل <code class="bg-slate-900 px-1.5 py-0.5 rounded text-amber-300">deals_export.json</code> من آخر تشغيلة فحص.`;
       }
     }
 

@@ -1,7 +1,7 @@
 """
-Title-Verified Multi-Store Egyptian Market Price Comparison
-Only accepts a competitor price if the store's product card title genuinely shares
-key product tokens with the Amazon item (eliminating false matches like Raya=99 for Play-Doh).
+Strict Title & Model-Verified Egyptian Market Price Comparison
+Rejects weak keyword overlaps (e.g. matching a 10 EGP snack with a 99 EGP bundle)
+by requiring >=60% meaningful token overlap AND matching numeric model/size tokens when present.
 """
 
 import re
@@ -22,14 +22,17 @@ HEADERS = {
 STOP_WORDS = {
     "من", "في", "على", "مع", "الي", "إلى", "عن", "أو", "و", "لـ", "ال",
     "اسود", "أسود", "ابيض", "أبيض", "رمادي", "ازرق", "أزرق", "احمر", "أحمر",
-    "قطع", "قطعة", "عبوة", "حجم", "متر", "سم", "جنيه", "مع", "جديد",
-    "for", "with", "and", "the", "black", "white", "grey", "gray", "pack", "pcs",
+    "قطع", "قطعة", "عبوة", "حجم", "متر", "سم", "جنيه", "جديد", "اصلي", "أصلي",
+    "for", "with", "and", "the", "black", "white", "grey", "gray", "pack", "pcs", "new",
 }
 
 
-def _tokens(text: str) -> Set[str]:
+def _extract_tokens(text: str) -> Tuple[Set[str], Set[str]]:
     words = re.findall(r"[\w\u0600-\u06FF]{2,}", text.lower())
-    return {w for w in words if w not in STOP_WORDS and not w.isdigit()}
+    word_tokens = {w for w in words if w not in STOP_WORDS and not w.isdigit()}
+    # Extract numbers/sizes/models (e.g. 128gb, 500ml, 1000xm5, 27, 65w)
+    spec_tokens = set(re.findall(r"[a-z0-9]*\d{2,4}[a-z0-9]*", text.lower()))
+    return word_tokens, spec_tokens
 
 
 def _parse_num(text: str) -> float:
@@ -41,27 +44,39 @@ def _parse_num(text: str) -> float:
 
 
 def _query_store_matched(
-    store_name: str, url: str, target_tokens: Set[str], low: float, high: float
+    store_name: str,
+    url: str,
+    target_words: Set[str],
+    target_specs: Set[str],
+    low: float,
+    high: float,
 ) -> Optional[Tuple[float, str]]:
     try:
         r = requests.get(url, headers=HEADERS, timeout=6)
         if not r.ok:
             return None
         soup = BeautifulSoup(r.text, "html.parser")
-        candidates: List[float] = []
-
-        # Inspect product cards rather than grabbing arbitrary page numbers
         cards = soup.select("article, div.product-item, li.product-item, div.product, div[data-product-id]")
-        for card in cards[:15]:
+        if not cards:
+            return None
+
+        candidates: List[float] = []
+        for card in cards[:12]:
             card_text = card.get_text(" ", strip=True)
-            card_toks = _tokens(card_text)
-            overlap = len(target_tokens & card_toks)
-            # Require at least 2 meaningful shared keywords (or 1 if query only had 1-2 tokens)
-            min_needed = 2 if len(target_tokens) >= 3 else 1
-            if overlap < min_needed:
+            card_words, card_specs = _extract_tokens(card_text)
+            if not target_words:
                 continue
 
-            for m in re.findall(r'(\d[\d,]{1,7}(?:\.\d{1,2})?)\s*(?:EGP|LE|ج\.م|جنيه)', card_text, flags=re.I):
+            overlap_ratio = len(target_words & card_words) / len(target_words)
+            min_words = 2 if len(target_words) >= 2 else 1
+            if len(target_words & card_words) < min_words or overlap_ratio < 0.60:
+                continue
+
+            # If Amazon title specifies numeric specs/sizes/models, require at least one spec match
+            if target_specs and not (target_specs & card_specs):
+                continue
+
+            for m in re.findall(r"(\d[\d,]{1,7}(?:\.\d{1,2})?)\s*(?:EGP|LE|ج\.م|جنيه)", card_text, flags=re.I):
                 val = _parse_num(m)
                 if low <= val <= high:
                     candidates.append(val)
@@ -74,22 +89,21 @@ def _query_store_matched(
 
 
 def fetch_egypt_market_min(product_name: str, reference_price: float) -> Tuple[Optional[float], str]:
-    target_tokens = _tokens(" ".join(product_name.split()[:8]))
-    if not target_tokens:
-        return None, "لا يوجد مطابق محلي"
+    short_title = " ".join(product_name.split()[:7])
+    target_words, target_specs = _extract_tokens(short_title)
+    if len(target_words) < 2:
+        return None, "لا يوجد مطابق دقيق"
 
     short_query = " ".join(product_name.split()[:5])
     q = quote_plus(short_query)
-    low_bound = max(30.0, reference_price * 0.4)
-    high_bound = max(500.0, reference_price * 5.0)
+    low_bound = max(15.0, reference_price * 0.35)
+    high_bound = max(300.0, reference_price * 6.0)
 
+    # Focus on server-rendered Egyptian stores that return HTML product cards without JS
     stores = [
         ("EGPrices", f"https://www.egprices.com/en/search?q={q}"),
-        ("Noon", f"https://www.noon.com/egypt-en/search/?q={q}"),
-        ("B.TECH", f"https://btech.com/en/catalogsearch/result/?q={q}"),
         ("Jumia", f"https://www.jumia.com.eg/catalog/?q={q}"),
         ("2B", f"https://2b.com.eg/en/catalogsearch/result/?q={q}"),
-        ("Carrefour", f"https://www.carrefouregypt.com/mafegy/en/v4/search?keyword={q}"),
         ("Raya", f"https://www.rayashop.com/en/catalogsearch/result/?q={q}"),
         ("Dream2000", f"https://dream2000.com/en/catalogsearch/result/?q={q}"),
     ]
@@ -97,7 +111,7 @@ def fetch_egypt_market_min(product_name: str, reference_price: float) -> Tuple[O
     found: List[Tuple[float, str]] = []
     with ThreadPoolExecutor(max_workers=len(stores)) as pool:
         futures = [
-            pool.submit(_query_store_matched, name, url, target_tokens, low_bound, high_bound)
+            pool.submit(_query_store_matched, name, url, target_words, target_specs, low_bound, high_bound)
             for name, url in stores
         ]
         for fut in as_completed(futures):
@@ -111,4 +125,4 @@ def fetch_egypt_market_min(product_name: str, reference_price: float) -> Tuple[O
         best_price, best_src = min(found, key=lambda x: x[0])
         return best_price, best_src
 
-    return None, "سعر أمازون"
+    return None, "لا يوجد مطابق دقيق"
