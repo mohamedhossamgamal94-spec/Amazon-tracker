@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T14:10:31.184229+00:00",
+  "generatedAt": "2026-12-04T14:20:22.100454+00:00",
   "total": 8,
   "deals": [
     {
       "id": "B09DG9YK7G",
       "name": "لعبة اكسيلوفون خشبية من تيفويب، آلات موسيقية إبداعية خشبية 8 نوتات، اكسيلوفون للاطفال، تنمية المهارات الموسيقية للأطفال",
       "category": "ألعاب وهوايات",
-      "currentPrice": 82.95,
-      "wasPrice": 82.95,
-      "avg90": 102.03,
+      "currentPrice": 85.32,
+      "wasPrice": 85.32,
+      "avg90": 100.35,
       "minHist": 82.95,
       "marketMin": null,
       "history": [
@@ -20,7 +20,8 @@
         104.41,
         104.41,
         104.41,
-        82.95
+        82.95,
+        85.32
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/617mjaIG1eL._AC_UL300_SR300,200_.jpg",
       "sellerName": "غير محدد (صفحة بحث)",
@@ -28,11 +29,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T14:10:31.184229+00:00",
+      "timestamp": "2026-12-04T14:20:22.100454+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "REAL",
-      "score": 83,
-      "realDiscountPct": 18.7
+      "score": 72,
+      "realDiscountPct": 15.0
     },
     {
       "id": "B0CDHKJM39",
@@ -52,6 +53,7 @@
         30.0,
         30.0,
         30.0,
+        30.0,
         30.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41sD5i-YxkL._AC_UL300_SR300,200_.jpg",
@@ -60,7 +62,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T14:10:31.184229+00:00",
+      "timestamp": "2026-12-04T14:20:22.100454+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -84,6 +86,7 @@
         94.5,
         94.5,
         94.5,
+        94.5,
         94.5
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71HqFGroRsL._AC_UL300_SR300,200_.jpg",
@@ -92,7 +95,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T14:10:31.184229+00:00",
+      "timestamp": "2026-12-04T14:20:22.100454+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -116,6 +119,7 @@
         87.0,
         87.0,
         87.0,
+        87.0,
         87.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IPTx5fflL._AC_UL300_SR300,200_.jpg",
@@ -124,7 +128,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T14:10:31.184229+00:00",
+      "timestamp": "2026-12-04T14:20:22.100454+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -148,6 +152,7 @@
         89.0,
         89.0,
         89.0,
+        89.0,
         89.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/516MhI2XF8L._AC_UL300_SR300,200_.jpg",
@@ -156,7 +161,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T14:10:31.184229+00:00",
+      "timestamp": "2026-12-04T14:20:22.100454+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -180,6 +185,7 @@
         87.68,
         87.68,
         87.68,
+        87.68,
         87.68
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71bLSnh8nEL._AC_UL300_SR300,200_.jpg",
@@ -188,7 +194,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T14:10:31.184229+00:00",
+      "timestamp": "2026-12-04T14:20:22.100454+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -212,6 +218,7 @@
         78.11,
         78.11,
         78.11,
+        78.11,
         78.11
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W3yu9wAcL._AC_UL300_SR300,200_.jpg",
@@ -220,7 +227,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T14:10:31.184229+00:00",
+      "timestamp": "2026-12-04T14:20:22.100454+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -232,7 +239,7 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 90.0,
       "wasPrice": 90.0,
-      "avg90": 85.0,
+      "avg90": 85.5,
       "minHist": 81.0,
       "marketMin": null,
       "history": [
@@ -244,6 +251,7 @@
         90.0,
         81.0,
         90.0,
+        90.0,
         90.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Bmvb0E+wL._AC_UL300_SR300,200_.jpg",
@@ -252,11 +260,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-04T14:10:31.184229+00:00",
+      "timestamp": "2026-12-04T14:20:22.100454+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 36,
-      "realDiscountPct": -5.9
+      "realDiscountPct": -5.3
     }
   ]
 }
