@@ -366,11 +366,11 @@
       "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 46.0,
       "wasPrice": 46.0,
-      "avg90": 115.0,
+      "avg90": 99.0,
       "minHist": 46.0,
-      "marketMin": 115.0,
+      "marketMin": 99.0,
       "history": [
-        115.0,
+        99.0,
         46.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71AyLT7DKSL._AC_UL300_SR300,200_.jpg",
@@ -378,7 +378,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Raya"
     },
     {
       "id": "B0DLT67T9F",
@@ -526,11 +526,11 @@
       "category": "الأكثر مبيعاً - مستلزمات سيارات",
       "currentPrice": 42.69,
       "wasPrice": 42.69,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 42.69,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         42.69
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61b14ZGFlDL._AC_UL300_SR300,200_.jpg",
@@ -538,7 +538,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B096L5ZB2L",
@@ -566,11 +566,11 @@
       "category": "الأكثر مبيعاً - مستلزمات سيارات",
       "currentPrice": 69.0,
       "wasPrice": 69.0,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 69.0,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         69.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71k7CX6oGWL._AC_UL300_SR300,200_.jpg",
@@ -578,7 +578,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B0CCXZ8NXN",
@@ -606,11 +606,11 @@
       "category": "الأكثر مبيعاً - مستلزمات سيارات",
       "currentPrice": 51.42,
       "wasPrice": 51.42,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 51.42,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         51.42
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/613Kq2rkjOL._AC_UL300_SR300,200_.jpg",
@@ -618,7 +618,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B0DPGCVJ4C",
@@ -646,11 +646,11 @@
       "category": "الأكثر مبيعاً - مستلزمات سيارات",
       "currentPrice": 44.0,
       "wasPrice": 44.0,
-      "avg90": 99.0,
+      "avg90": 115.0,
       "minHist": 44.0,
-      "marketMin": 99.0,
+      "marketMin": 115.0,
       "history": [
-        99.0,
+        115.0,
         44.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61ar-pQMTfL._AC_UL300_SR300,200_.jpg",
@@ -658,7 +658,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "2B"
     },
     {
       "id": "B08WJNDTZZ",
@@ -686,11 +686,11 @@
       "category": "الأكثر مبيعاً - مستلزمات سيارات",
       "currentPrice": 1449.0,
       "wasPrice": 1449.0,
-      "avg90": 999.0,
+      "avg90": 1449.0,
       "minHist": 1449.0,
-      "marketMin": 999.0,
+      "marketMin": 1449.0,
       "history": [
-        999.0,
+        1449.0,
         1449.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71D3lCv+7ZL._AC_UL300_SR300,200_.jpg",
@@ -698,7 +698,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0F5BM9THK",
