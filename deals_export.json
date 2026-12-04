@@ -1,19 +1,39 @@
 {
   "deals": [
     {
-      "id": "B00FFE8TDG",
-      "name": "ارز مصري من الضحى - 1 كجم",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 39.99,
-      "wasPrice": 39.99,
+      "id": "B09Z5YTC7Z",
+      "name": "فالكيري اقلام ماركر ثنائية الرأس رفيع وإزميل عريض قلم تحديد ألوان متعددة عدد 48",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 185.99,
+      "wasPrice": 185.99,
+      "avg90": 115.0,
+      "minHist": 185.99,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        185.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71hflp6hOCL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B09381LZWT",
+      "name": "ورق للطباعة مقاس A4 بوزن 80 جرام للورقة من مالتي اوفيس - عبوة تضم 500 ورقة، قد تختلف العبوة | One ream of 500 sheets for copiers, laser and inkjet printers",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 180.0,
+      "wasPrice": 180.0,
       "avg90": 99.0,
-      "minHist": 39.99,
+      "minHist": 180.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        39.99
+        180.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71z7HgX8LFL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61PypxVCUnL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -21,19 +41,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0FB9GJFGM",
-      "name": "شيبسي جبنة 10 جنيه | جبنة",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 10.0,
-      "wasPrice": 10.0,
+      "id": "B09SLQXS2B",
+      "name": "شريط لاصق على الوجهين متعدد الوظائف قابل لإعادة الاستخدام شفاف وقابل للغسل وغير قابل للإزالة للسجاد والصور وبرواز الصور وأعمال المطبخ، عبوة من 60 شريط، شريط لاصق",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 29.99,
+      "wasPrice": 29.99,
       "avg90": 99.0,
-      "minHist": 10.0,
+      "minHist": 29.99,
       "marketMin": 99.0,
       "history": [
         99.0,
-        10.0
+        29.99
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71JhmAFqk4L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51HyYCpS+QL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -41,19 +61,39 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B07DWF8YRJ",
-      "name": "عبوة حليب كامل الدسم من لمار- 1 لتر",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 47.99,
-      "wasPrice": 47.99,
+      "id": "B0CSXKW52W",
+      "name": "ورق طباعة وتصوير من مرام، مقاس ايه 4، 70 غرام، 500 ورقة",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 151.2,
+      "wasPrice": 151.2,
+      "avg90": 115.0,
+      "minHist": 151.2,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        151.2
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61UT9HPxztL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B08K8Q12R1",
+      "name": "صواني تنظيم أدراج من بيوريكون، بتصميم بسيط، شفافة، بلاستيكية، غير قابلة للانزلاق وسهلة التنظيف، مجموعة من 11 قطعة",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 249.0,
+      "wasPrice": 249.0,
       "avg90": 99.0,
-      "minHist": 47.99,
+      "minHist": 249.0,
       "marketMin": 99.0,
       "history": [
         99.0,
-        47.99
+        249.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61uwzEaH2-L._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71jQ7WGAdCL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -61,19 +101,19 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0842HKTMQ",
-      "name": "المراعي لبن كامل الدسم 1 لتر بلاستيك",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
-      "currentPrice": 55.99,
-      "wasPrice": 55.99,
-      "avg90": 99.0,
-      "minHist": 55.99,
-      "marketMin": 99.0,
+      "id": "B0C55X3XVD",
+      "name": "استيك نقديه من سيمبا 50 جم 8x7.5سم كيس لصق ذاتى 60٪ مطاط",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 1600.0,
+      "wasPrice": 1600.0,
+      "avg90": 999.0,
+      "minHist": 1600.0,
+      "marketMin": 999.0,
       "history": [
-        99.0,
-        55.99
+        999.0,
+        1600.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Lj8VhEgiL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61r44xJSn4L._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
@@ -81,9 +121,169 @@
       "competitorSource": "Raya"
     },
     {
-      "id": "B0CBRVT6P7",
-      "name": "زجاجة ماء من ايلانو 600 ملليلتر 12 قطعة",
-      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "id": "B08WT33QZT",
+      "name": "قلم حبر جاف سائل من روتو، 0.7 ملم، ازرق - عبوة من 12 قطعة",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 72.0,
+      "wasPrice": 72.0,
+      "avg90": 99.0,
+      "minHist": 72.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        72.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51fnFZctEFL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0846D5CBP",
+      "name": "الة حاسبة رقمية من كاسيو FX-991ESPLUS-2WDTV - اسود",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 1129.0,
+      "wasPrice": 1129.0,
+      "avg90": 999.0,
+      "minHist": 1129.0,
+      "marketMin": 999.0,
+      "history": [
+        999.0,
+        1129.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/514Kel0a1xL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B01LWQADKY",
+      "name": "أستيكة خالية من بلاستيك بي في سي من فابر كاستل، قطعة واحدة صغيرة باللون الأبيض، موديل 188538",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 14.0,
+      "wasPrice": 14.0,
+      "avg90": 99.0,
+      "minHist": 14.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        14.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41KrUULyvuL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CPDZDXCF",
+      "name": "طقم منظمات أدراج من البلاستيك لمناسبة للمكتب والمنزل وغرفة النوم والمطبخ والحمام ودرج المكياج من اف واي واي، شفافة، 8 قطع",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 219.3,
+      "wasPrice": 219.3,
+      "avg90": 99.0,
+      "minHist": 219.3,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        219.3
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71EYIJ1QkjL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B07MX9X6LN",
+      "name": "تاتشفايف برأسين بحجمين مختلفين للرسم والتلوين قلم تحديد متعدد الألوان عدد 80",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 299.58,
+      "wasPrice": 299.58,
+      "avg90": 115.0,
+      "minHist": 299.58,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        299.58
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61SSN2JeucL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B0F376YFMN",
+      "name": "ورق ملاحظات لاصق متعدد الالوان بريليانت - 100 ورقة",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 23.0,
+      "wasPrice": 23.0,
+      "avg90": 99.0,
+      "minHist": 23.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        23.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-Mxthn-SL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0FKMXXPKF",
+      "name": "اقلام حبر جاف ازرق من بريما نون، 12 قطعة في كل عبوة كتابة عالية الاداء للنجاح الأكاديمي والمهني",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 42.1,
+      "wasPrice": 42.1,
+      "avg90": 115.0,
+      "minHist": 42.1,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        42.1
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/7121fxeaE8L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B003YE5ZKO",
+      "name": "دبوس دباسه من كورس 24/6 عبوه 1000 قطعه موديل 43101",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 15.0,
+      "wasPrice": 15.0,
+      "avg90": 99.0,
+      "minHist": 15.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        15.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81Sy9-7LHIL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0GZPKHNNZ",
+      "name": "دفتر رسم مطبوع مقاس A5 بزوايا مستديرة، (رخام المجرة، 96 ورقة)",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
       "currentPrice": 75.0,
       "wasPrice": 75.0,
       "avg90": 99.0,
@@ -93,12 +293,812 @@
         99.0,
         75.0
       ],
-      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vu0PCuGJL._AC_UL300_SR300,200_.jpg",
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/717riUXuVUL._AC_UL300_SR300,200_.jpg",
       "sellerName": "Amazon.eg",
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
       "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DVGZQ7MP",
+      "name": "دفتر ملاحظات مسطر مقاس A5، غلاف كرتون مقوى أسود، 160 صفحة، لوحة كتابة للملاحظات والمجلات والرسومات والمدرسة والمكتب والاستخدام الشخصي، متين ومحمول من يانك، لون أسود، عبوة من قطعة واحدة",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 89.2,
+      "wasPrice": 89.2,
+      "avg90": 99.0,
+      "minHist": 89.2,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        89.2
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61EdEvtH9JL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CVRQ6SY4",
+      "name": "مجموعة أقلام تحديد فنية من 24 قطعة برأسين مع قلم مزج من فينيك، للرسم والتخطيط والتلوين الدائم للأطفال والكبار، أقلام تلوين للمشروعات الفنية والرسم والتخطيط والتلوين، مع شنطة حمل",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 108.99,
+      "wasPrice": 108.99,
+      "avg90": 115.0,
+      "minHist": 108.99,
+      "marketMin": 115.0,
+      "history": [
+        115.0,
+        108.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61h8My0ZwvL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "2B"
+    },
+    {
+      "id": "B09G34PYN4",
+      "name": "صمغ HQMaster B-7000 بأطراف دقيقة 110 مل (3.7 أونصة) لاصق للحرف اليدوية والمجوهرات وإصلاح شاشة الهاتف ولصق إطارات التحكم عن بعد",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 86.98,
+      "wasPrice": 86.98,
+      "avg90": 99.0,
+      "minHist": 86.98,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        86.98
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61p1p6okkYL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0C55G28KL",
+      "name": "قلم جاف فرنساوى من رينولدز اخضر موديل 045",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 4.0,
+      "wasPrice": 4.0,
+      "avg90": 99.0,
+      "minHist": 4.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        4.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51BSAdsVrIL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0BJ2WG2KC",
+      "name": "كوب بالمصاصة بغطاء من تيتشيك، مصنوع من البلاستيك، سعة 600 مليلتر، بألوان متنوعة، مقاوم للتسرب ومحمول مع حزام كتف، عدد القطع: 1",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 79.21,
+      "wasPrice": 79.21,
+      "avg90": 99.0,
+      "minHist": 79.21,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        79.21
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61MeL0ZPCGL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0FFW2JHDH",
+      "name": "عدد 3 قلم حبر روتو فاين لاينر اصلي - أزرق و أسود وأحمر - سن دقيق 0.4 ملم",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 60.0,
+      "wasPrice": 60.0,
+      "avg90": 99.0,
+      "minHist": 60.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        60.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51fdNUjFqkL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CN1JJTHX",
+      "name": "قلم حبر جاف برافو 300 من 10 قطع",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 53.0,
+      "wasPrice": 53.0,
+      "avg90": 99.0,
+      "minHist": 53.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        53.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71GMidxImXL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0FKMPS56H",
+      "name": "ألوان خشب ملونة من بريما (12 لون، قصيرة) مجموعة صغيرة لإبداعات فنية وأكاديمية بألوان زاهية",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 45.79,
+      "wasPrice": 45.79,
+      "avg90": 99.0,
+      "minHist": 45.79,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        45.79
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71JXkuNBaFL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DLT67T9F",
+      "name": "نصف دستة أقلام جاف سائل من روتو أصلي - 3 أزرق 2 أسود 1 أحمر - 0.7 ملم",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 44.0,
+      "wasPrice": 44.0,
+      "avg90": 99.0,
+      "minHist": 44.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        44.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71c8zyBJ1PL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DDTQDPSY",
+      "name": "حامل اقلام من كيو شوب® منظم مكتب شبكي معدني دائري للمكتب والمنزل وطاولة الدراسة",
+      "category": "الأكثر مبيعاً - مستلزمات مكتبية وقرطاسية",
+      "currentPrice": 46.0,
+      "wasPrice": 46.0,
+      "avg90": 99.0,
+      "minHist": 46.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        46.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71AyLT7DKSL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0CDHKJM39",
+      "name": "صلصال سحري يجف بالهواء من ريزنور، صلصال ناعم وخفيف للأعمال اليدوية، مع أدوات نحت واكسسوارات للزينة على شكل حيوانات، هدية فنية للأطفال من عمر 3 إلى 12 سنة، 12 لون، 12 قطعة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 30.22,
+      "wasPrice": 30.22,
+      "avg90": 99.0,
+      "minHist": 30.22,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        30.22
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41sD5i-YxkL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B094D42LRN",
+      "name": "ألعاب مونتيسوري للأولاد والبنات من سن 1 - 3 سنوات، ألعاب خشبية للفرز والتركيب للأطفال في مرحلة ما قبل المدرسة، ألعاب تعليمية، ألعاب تركيب للتعرف على الألوان، هدية أحجية تعليمية خشب",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 81.0,
+      "wasPrice": 81.0,
+      "avg90": 99.0,
+      "minHist": 81.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        81.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Bmvb0E+wL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0DFLKYMG6",
+      "name": "لعبة شطرنج مغناطيسية من هكوسوس، لعبة شطرنج مغناطيسية عائلية ممتعة مع 28 قطعة احجار، لعبة شطرنج مغناطيسية للاطفال والكبار، هدايا العاب مغناطيسية للاولاد والبنات، 2-4 لاعبين",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 79.5,
+      "wasPrice": 79.5,
+      "avg90": 99.0,
+      "minHist": 79.5,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        79.5
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71HqFGroRsL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0HFWPDS6T",
+      "name": "لعبة سكويشي على شكل زبدة بحجم 113 جم، صغيرة وذات ارتفاع بطيء من البولي يوريثان (قطعة واحدة عشوائية)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 87.0,
+      "wasPrice": 87.0,
+      "avg90": 99.0,
+      "minHist": 87.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        87.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51IPTx5fflL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B09DG9YK7G",
+      "name": "لعبة اكسيلوفون خشبية من تيفويب، آلات موسيقية إبداعية خشبية 8 نوتات، اكسيلوفون للاطفال، تنمية المهارات الموسيقية للأطفال",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 104.41,
+      "wasPrice": 104.41,
+      "avg90": 99.0,
+      "minHist": 104.41,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        104.41
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/617mjaIG1eL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0C2PV8S6Z",
+      "name": "انابيب بوب حسية على شكل زرافة، 4 عبوات من لعبة الزرافة بقاعدة شفط تلسكوبية، العاب سفر فيدجيت للاطفال الصغار من سن 3 و4 و5 و6 و7 و8 و9 سنوات للاولاد والبنات",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 87.68,
+      "wasPrice": 87.68,
+      "avg90": 99.0,
+      "minHist": 87.68,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        87.68
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71bLSnh8nEL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B091CZJK32",
+      "name": "لعبة كريتيف للاطفال بتصميم فك واسنان التمساح الذي يعض الاصبع لعبة مسلية",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 77.87,
+      "wasPrice": 77.87,
+      "avg90": 99.0,
+      "minHist": 77.87,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        77.87
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W3yu9wAcL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0H5HGV3M8",
+      "name": "كتاب تلوين ماندالا كبير الحجم - 24 رسمة احترافية عالية الدقة للبالغين والاطفال الموهوبين بجودة فائقة (كوزي فريندز)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 89.0,
+      "wasPrice": 89.0,
+      "avg90": 99.0,
+      "minHist": 89.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        89.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/516MhI2XF8L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0F943TZMZ",
+      "name": "مجموعة خشخيشات للأطفال من عمر 0 ​​إلى 6 أشهر، مع علبة تخزين وألعاب مخصصة لمرحلة التسنين، مناسبة البنات والأولاد الرضع بعمر 3 إلى 12 شهر، هدية مثالية للمواليد الجدد في عيد الميلاد، 11 قطعة، لون بينك",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 278.0,
+      "wasPrice": 278.0,
+      "avg90": 99.0,
+      "minHist": 278.0,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        278.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/519JU4SjSKL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B0BN76V6R2",
+      "name": "لوح رسم رقمي من ماجيك تشوكبورد بمقاس 21.6 سم، أسود، متوافق مع ويندوز، للرسم والكتابة وتدوين الملاحظات وتطوير الإبداع",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 65.83,
+      "wasPrice": 65.83,
+      "avg90": 99.0,
+      "minHist": 65.83,
+      "marketMin": 99.0,
+      "history": [
+        99.0,
+        65.83
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61QcpyGG6zL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Raya"
+    },
+    {
+      "id": "B081VFXQZN",
+      "name": "ألعاب كرات المحيط البلاستيكية الناعمة - 50 قطعة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 94.0,
+      "wasPrice": 94.0,
+      "avg90": 94.0,
+      "minHist": 94.0,
+      "marketMin": 94.0,
+      "history": [
+        94.0,
+        94.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71SpB2aOfpL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0HLXJ15PJ",
+      "name": "كتاب تلوين بعنوان (Cozy Girl&Freinds) مع 24 رسمة احترافية للكبار والأطفال الموهوبين، كبير الحجم",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 109.0,
+      "wasPrice": 109.0,
+      "avg90": 109.0,
+      "minHist": 109.0,
+      "marketMin": 109.0,
+      "history": [
+        109.0,
+        109.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Yw+jomw6L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0GKX5JJNK",
+      "name": "جوانتي إطلاق شبكة العنكبوت قابل للتفعيل بالحركة للأطفال، مجموعة ألعاب قاذف سبايدر مان الواقعية للعب والحفلات التنكرية من كيدز زون",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 85.0,
+      "wasPrice": 85.0,
+      "avg90": 85.0,
+      "minHist": 85.0,
+      "marketMin": 85.0,
+      "history": [
+        85.0,
+        85.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81O7-DJzXGL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0BS9T5JG5",
+      "name": "لعبة مضمار تسلق السلالم الكهربائية للاطفال من كيدولوجي، العاب على شكل بطة دوارة مع اضواء وامضة وموسيقى للاطفال الصغار الاولاد والبنات (3 شرائح بطة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 148.45,
+      "wasPrice": 148.45,
+      "avg90": 148.45,
+      "minHist": 148.45,
+      "marketMin": 148.45,
+      "history": [
+        148.45,
+        148.45
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vG+KdbEKL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B09X9GDJXJ",
+      "name": "العاب بطة الاستحمام من يورفيلا، بطة مطاطية عائلية تصدر صوت صرير وبطة عائمة، لعبة ديكور حفلات استقبال المولود الجديد للاطفال الصغار الاولاد والبنات (عائلة بطة غمزة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 36.6,
+      "wasPrice": 36.6,
+      "avg90": 36.6,
+      "minHist": 36.6,
+      "marketMin": 36.6,
+      "history": [
+        36.6,
+        36.6
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41hLrjP+klL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0BK8MVX46",
+      "name": "مجموعة الرسم الضخمة 208 قطعة - مجموعة رسم للأطفال مع أقلام تلوين، وأقلام شمعية، وألوان باستيل زيتية، وألوان مائية، وإكسسوارات فنية للاولاد و البنات (ازرق _ زهري)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 275.01,
+      "wasPrice": 275.01,
+      "avg90": 275.01,
+      "minHist": 275.01,
+      "marketMin": 275.01,
+      "history": [
+        275.01,
+        275.01
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81bikcE2BOL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0GX8DMRWJ",
+      "name": "مكعب الجبن الاسفنجي، مكعب ضغط الجبن المزيف، لعبة محاكاة تخفيف التوتر، لعبة يد إسفنجية لتخفيف التوتر، كرات ضغط إسفنجية بالجبن الناعم، جوائز الفصول الدراسية، العاب تململ تهدئة للبالغين",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 107.0,
+      "wasPrice": 107.0,
+      "avg90": 107.0,
+      "minHist": 107.0,
+      "marketMin": 107.0,
+      "history": [
+        107.0,
+        107.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-nKZK6+vL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0FYXPT7BQ",
+      "name": "كيدززون لعبة سيارات وطائرات قابلة للسحب للخلف من 30 قطعة، سيارات سباق صغيرة وطائرات، سيارات لعبة مع صندوق تخزين، العاب سيارات هدايا للحفلات، العاب للاولاد والبنات الصغار بعمر 3 سنوات فما فوق (20 سيارة - 10 طائرات)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 285.5,
+      "wasPrice": 285.5,
+      "avg90": 285.5,
+      "minHist": 285.5,
+      "marketMin": 285.5,
+      "history": [
+        285.5,
+        285.5
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61oufcUycuL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0FTY1GWMV",
+      "name": "لعبة حلقة تكديس تعليمية على شكل بطة ملونة للرضع والأطفال الصغار للتنسيق بين اليد والعين والتعرف على الألوان وتطوير المهارات الحركية مصنوعة من بلاستيك آمن وخالٍ من بيسفينول أ من كيدز زون",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 85.0,
+      "wasPrice": 85.0,
+      "avg90": 85.0,
+      "minHist": 85.0,
+      "marketMin": 85.0,
+      "history": [
+        85.0,
+        85.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41KhK9FsXIL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0HFK2TJWY",
+      "name": "كرة دامبلينج بحجم 8.5 سم من المالتوز والجليتر، بطيئة الارتداد، بعد ضغطها تعود إلى شكلها الأصلي، قطعة واحدة عشوائية",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 137.0,
+      "wasPrice": 137.0,
+      "avg90": 137.0,
+      "minHist": 137.0,
+      "marketMin": 137.0,
+      "history": [
+        137.0,
+        137.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/7114VBqKhFL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0FTZ312YW",
+      "name": "ألعاب شخشيخة حيوانات قطيفة ناعمة للأطفال من كيدز زون، ألعاب يدوية للأطفال الرضع مع علامات تصدر صوت طقطقة، شخشيخة لتنمية الحواس للأطفال حديثي الولادة والأطفال الصغار (شخصيات متنوعة)",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 113.0,
+      "wasPrice": 113.0,
+      "avg90": 113.0,
+      "minHist": 113.0,
+      "marketMin": 113.0,
+      "history": [
+        113.0,
+        113.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51eIX+1vEdL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0CG3F4FM7",
+      "name": "كتاب تلوين مائي سحري للأطفال من كاكونوكي، 5 قطع، كتب تلوين قابلة لإعادة الاستخدام للأطفال لا تسبب الفوضى، مع أقلام مائية للأولاد والبنات بعمر 3 و4 و5 و6 سنوات، التصميم ب",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 98.19,
+      "wasPrice": 98.19,
+      "avg90": 98.19,
+      "minHist": 98.19,
+      "marketMin": 98.19,
+      "history": [
+        98.19,
+        98.19
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81QSzGNq4eL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0HBN62YNK",
+      "name": "مكعب ضغط بجل سكويز لامع شفاف مضاد للإجهاد | تصميم مكعب فريد, ألوان متنوعة, مقاوم للتمزق, لعبة حسية, للأعمار 3+",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 91.0,
+      "wasPrice": 91.0,
+      "avg90": 91.0,
+      "minHist": 91.0,
+      "marketMin": 91.0,
+      "history": [
+        91.0,
+        91.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/615o-bagEaL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0GXXR5L93",
+      "name": "لعبة كرة زلابية إسفنجية ملونة",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 104.5,
+      "wasPrice": 104.5,
+      "avg90": 104.5,
+      "minHist": 104.5,
+      "marketMin": 104.5,
+      "history": [
+        104.5,
+        104.5
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Rs+dCJm6L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0BZTVJHWJ",
+      "name": "بطاقات فلاش تعليمية للأطفال باللغة الإنجليزية واللغة العربية لتعلم الحروف العربية من مينمر، 224 كلمة أساسية مرئية، ألعاب الأطفال الصغار لتعلم اللغة العربية",
+      "category": "الأكثر مبيعاً - ألعاب وهوايات",
+      "currentPrice": 169.0,
+      "wasPrice": 169.0,
+      "avg90": 169.0,
+      "minHist": 169.0,
+      "marketMin": 169.0,
+      "history": [
+        169.0,
+        169.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71fFZdaGTlL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B00FFE8TDG",
+      "name": "ارز مصري من الضحى - 1 كجم",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 39.99,
+      "wasPrice": 39.99,
+      "avg90": 39.99,
+      "minHist": 39.99,
+      "marketMin": 39.99,
+      "history": [
+        39.99,
+        39.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71z7HgX8LFL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0FB9GJFGM",
+      "name": "شيبسي جبنة 10 جنيه | جبنة",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 10.0,
+      "wasPrice": 10.0,
+      "avg90": 10.0,
+      "minHist": 10.0,
+      "marketMin": 10.0,
+      "history": [
+        10.0,
+        10.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71JhmAFqk4L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B07DWF8YRJ",
+      "name": "عبوة حليب كامل الدسم من لمار- 1 لتر",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 47.99,
+      "wasPrice": 47.99,
+      "avg90": 47.99,
+      "minHist": 47.99,
+      "marketMin": 47.99,
+      "history": [
+        47.99,
+        47.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61uwzEaH2-L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0842HKTMQ",
+      "name": "المراعي لبن كامل الدسم 1 لتر بلاستيك",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 55.99,
+      "wasPrice": 55.99,
+      "avg90": 55.99,
+      "minHist": 55.99,
+      "marketMin": 55.99,
+      "history": [
+        55.99,
+        55.99
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Lj8VhEgiL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0CBRVT6P7",
+      "name": "زجاجة ماء من ايلانو 600 ملليلتر 12 قطعة",
+      "category": "الأكثر مبيعاً - سوبر ماركت",
+      "currentPrice": 75.0,
+      "wasPrice": 75.0,
+      "avg90": 75.0,
+      "minHist": 75.0,
+      "marketMin": 75.0,
+      "history": [
+        75.0,
+        75.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vu0PCuGJL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0DJDJ4TWV",
@@ -106,11 +1106,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 15.25,
       "wasPrice": 15.25,
-      "avg90": 99.0,
+      "avg90": 15.25,
       "minHist": 15.25,
-      "marketMin": 99.0,
+      "marketMin": 15.25,
       "history": [
-        99.0,
+        15.25,
         15.25
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/515sWrk9efL._AC_UL300_SR300,200_.jpg",
@@ -118,7 +1118,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B00UEMFGJO",
@@ -126,11 +1126,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 40.95,
       "wasPrice": 40.95,
-      "avg90": 99.0,
+      "avg90": 40.95,
       "minHist": 40.95,
-      "marketMin": 99.0,
+      "marketMin": 40.95,
       "history": [
-        99.0,
+        40.95,
         40.95
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61dMpOPnHoL._AC_UL300_SR300,200_.jpg",
@@ -138,7 +1138,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B08YY2YCRR",
@@ -146,11 +1146,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 252.99,
       "wasPrice": 252.99,
-      "avg90": 99.0,
+      "avg90": 252.99,
       "minHist": 252.99,
-      "marketMin": 99.0,
+      "marketMin": 252.99,
       "history": [
-        99.0,
+        252.99,
         252.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71tfw2qfwUL._AC_UL300_SR300,200_.jpg",
@@ -158,7 +1158,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B09MBWKLWG",
@@ -166,11 +1166,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 9.99,
       "wasPrice": 9.99,
-      "avg90": 99.0,
+      "avg90": 9.99,
       "minHist": 9.99,
-      "marketMin": 99.0,
+      "marketMin": 9.99,
       "history": [
-        99.0,
+        9.99,
         9.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71gNFuiFt1L._AC_UL300_SR300,200_.jpg",
@@ -178,7 +1178,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B07BZ265BB",
@@ -186,11 +1186,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 14.99,
       "wasPrice": 14.99,
-      "avg90": 99.0,
+      "avg90": 14.99,
       "minHist": 14.99,
-      "marketMin": 99.0,
+      "marketMin": 14.99,
       "history": [
-        99.0,
+        14.99,
         14.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71P6wETHJQL._AC_UL300_SR300,200_.jpg",
@@ -198,7 +1198,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0BZPJ9R6S",
@@ -206,11 +1206,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 113.75,
       "wasPrice": 113.75,
-      "avg90": 99.0,
+      "avg90": 113.75,
       "minHist": 113.75,
-      "marketMin": 99.0,
+      "marketMin": 113.75,
       "history": [
-        99.0,
+        113.75,
         113.75
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vcdIylBTL._AC_UL300_SR300,200_.jpg",
@@ -218,7 +1218,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0CVW9DPCB",
@@ -226,11 +1226,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 295.95,
       "wasPrice": 295.95,
-      "avg90": 115.0,
+      "avg90": 295.95,
       "minHist": 295.95,
-      "marketMin": 115.0,
+      "marketMin": 295.95,
       "history": [
-        115.0,
+        295.95,
         295.95
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/712t3O9xoaL._AC_UL300_SR300,200_.jpg",
@@ -238,7 +1238,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B018SJBUIA",
@@ -246,11 +1246,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 41.95,
       "wasPrice": 41.95,
-      "avg90": 99.0,
+      "avg90": 41.95,
       "minHist": 41.95,
-      "marketMin": 99.0,
+      "marketMin": 41.95,
       "history": [
-        99.0,
+        41.95,
         41.95
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81RIRHWpo0L._AC_UL300_SR300,200_.jpg",
@@ -258,7 +1258,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0D9FH4JTD",
@@ -266,11 +1266,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 9.99,
       "wasPrice": 9.99,
-      "avg90": 99.0,
+      "avg90": 9.99,
       "minHist": 9.99,
-      "marketMin": 99.0,
+      "marketMin": 9.99,
       "history": [
-        99.0,
+        9.99,
         9.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71XNgSLAooL._AC_UL300_SR300,200_.jpg",
@@ -278,7 +1278,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B0B34QF2S2",
@@ -286,11 +1286,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 38.5,
       "wasPrice": 38.5,
-      "avg90": 115.0,
+      "avg90": 38.5,
       "minHist": 38.5,
-      "marketMin": 115.0,
+      "marketMin": 38.5,
       "history": [
-        115.0,
+        38.5,
         38.5
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81oKs2KY29L._AC_UL300_SR300,200_.jpg",
@@ -298,7 +1298,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "2B"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B08BSM47WM",
@@ -306,11 +1306,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 105.99,
       "wasPrice": 105.99,
-      "avg90": 99.0,
+      "avg90": 105.99,
       "minHist": 105.99,
-      "marketMin": 99.0,
+      "marketMin": 105.99,
       "history": [
-        99.0,
+        105.99,
         105.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81JnKri+9bL._AC_UL300_SR300,200_.jpg",
@@ -318,7 +1318,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B07G86SNYJ",
@@ -326,11 +1326,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 428.99,
       "wasPrice": 428.99,
-      "avg90": 999.0,
+      "avg90": 428.99,
       "minHist": 428.99,
-      "marketMin": 999.0,
+      "marketMin": 428.99,
       "history": [
-        999.0,
+        428.99,
         428.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71yP+jDJ+UL._AC_UL300_SR300,200_.jpg",
@@ -338,7 +1338,7 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
     },
     {
       "id": "B087TTC9SN",
@@ -346,11 +1346,11 @@
       "category": "الأكثر مبيعاً - سوبر ماركت",
       "currentPrice": 51.99,
       "wasPrice": 51.99,
-      "avg90": 99.0,
+      "avg90": 51.99,
       "minHist": 51.99,
-      "marketMin": 99.0,
+      "marketMin": 51.99,
       "history": [
-        99.0,
+        51.99,
         51.99
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Wt3mQoH+L._AC_UL300_SR300,200_.jpg",
@@ -358,7 +1358,507 @@
       "sellerRating": 85.0,
       "sellerReviews": 10,
       "isAmazonOrFba": false,
-      "competitorSource": "Raya"
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B09NRNLTZV",
+      "name": "منشفة مايكروفايبر - 4 قطع، 35 سم × 40 سم",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 59.0,
+      "wasPrice": 59.0,
+      "avg90": 59.0,
+      "minHist": 59.0,
+      "marketMin": 59.0,
+      "history": [
+        59.0,
+        59.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71Y-MqQtGzL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B096L5ZB2L",
+      "name": "ماء تنظيف زجاج السيارة من اوفلاين اوتو، 2 لتر",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 47.0,
+      "wasPrice": 47.0,
+      "avg90": 47.0,
+      "minHist": 47.0,
+      "marketMin": 47.0,
+      "history": [
+        47.0,
+        47.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81oZjO-+pDL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0CXPDG6KV",
+      "name": "فرشة تنظيف لإزالة الغبار والأتربة من الأجزاء التفصيلية للسيارة بشعيرات ناعمة وبدون غطاء لتنظيف التابلوه والأجزاء الداخلية والخارجية وفتحة السقف والأسطح الجلدية من ايه ام رولز، مجموعة من قطعتين",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 42.69,
+      "wasPrice": 42.69,
+      "avg90": 42.69,
+      "minHist": 42.69,
+      "marketMin": 42.69,
+      "history": [
+        42.69,
+        42.69
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61b14ZGFlDL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0931ZQ9Q6",
+      "name": "RABIGALA Balaclava Face Mask Ski Mask for Men Women UV Protection Neck Gaiter for Skiing Motorcycle",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 69.0,
+      "wasPrice": 69.0,
+      "avg90": 69.0,
+      "minHist": 69.0,
+      "marketMin": 69.0,
+      "history": [
+        69.0,
+        69.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71k7CX6oGWL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0CCXZ8NXN",
+      "name": "معطر جو اير او معلق للسيارة، اكسسوارات السيارات من جودرج اير، رائحة زهرة الورود (7.5 جم)",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 93.0,
+      "wasPrice": 93.0,
+      "avg90": 93.0,
+      "minHist": 93.0,
+      "marketMin": 93.0,
+      "history": [
+        93.0,
+        93.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71CfU2PG9ML._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0DPGCVJ4C",
+      "name": "فرشاة متعددة الاستخدامات لتنظيف الزجاج بطول 24 سم، مزودة بكاشطة وممسحة مطاطية، لتنظيف النوافذ والمكاتب والجدران والأسطح الزجاجية، أداة منزلية متينة وفعالة للتنظيف",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 61.25,
+      "wasPrice": 61.25,
+      "avg90": 61.25,
+      "minHist": 61.25,
+      "marketMin": 61.25,
+      "history": [
+        61.25,
+        61.25
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/31+lcHrr7GL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0DMF1DHF3",
+      "name": "فرشاة تنظيف الزجاج الأمامي للسيارة وإزالة الشحوم من سيليرفلور، فرشاة تنظيف زجاج السيارة مقاومة للمطر، 120 مل، منظف زجاج السيارة، طلاء سائل كاره للماء، ملحقات تنظيف زجاج السيارة",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 44.0,
+      "wasPrice": 44.0,
+      "avg90": 44.0,
+      "minHist": 44.0,
+      "marketMin": 44.0,
+      "history": [
+        44.0,
+        44.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61ar-pQMTfL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0BKWXJB29",
+      "name": "توتال انيرجيز كوارتز 7000 S 10W-40 تقنية صناعية - 5 لتر",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 1449.0,
+      "wasPrice": 1449.0,
+      "avg90": 1449.0,
+      "minHist": 1449.0,
+      "marketMin": 1449.0,
+      "history": [
+        1449.0,
+        1449.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71D3lCv+7ZL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0BGPLGQKQ",
+      "name": "سلة مهملات من ميتسيا مصنوعة من ABS بسعة 1977.48 سم مكعب باللون الأسود مقاومة للماء و قابلة للطي و معلقة",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 51.42,
+      "wasPrice": 51.42,
+      "avg90": 51.42,
+      "minHist": 51.42,
+      "marketMin": 51.42,
+      "history": [
+        51.42,
+        51.42
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/613Kq2rkjOL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B08WJNDTZZ",
+      "name": "واقي سيارة 3 في 1 من فريدا، راسبيري ايس كريم - 300 مل",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 74.0,
+      "wasPrice": 74.0,
+      "avg90": 74.0,
+      "minHist": 74.0,
+      "marketMin": 74.0,
+      "history": [
+        74.0,
+        74.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51VaKFoKswL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0H8LNT7J9",
+      "name": "منظم صندوق خلفي للسيارة متين من قماش أوكسفورد بغطاء فيلكرو و4 جيوب خارجية قابل للطي بأحزمة مانعة للانزلاق ومقابض حمل من دي بيل™، أسود، متوسط، 48 لتر",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 473.0,
+      "wasPrice": 473.0,
+      "avg90": 473.0,
+      "minHist": 473.0,
+      "marketMin": 473.0,
+      "history": [
+        473.0,
+        473.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71KX3CuJ42L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0BYXNFXV5",
+      "name": "توتال انيرجيز كوارتز 5000 SL 20W-50-5 لتر (4 لتر + 1 مجاني)",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 1099.0,
+      "wasPrice": 1099.0,
+      "avg90": 1099.0,
+      "minHist": 1099.0,
+      "marketMin": 1099.0,
+      "history": [
+        1099.0,
+        1099.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61VJgigVzoL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B09NCVS7V4",
+      "name": "قاعدة اكواب للسيارة من سينجارو، 4 قطع حامل اكواب عالمية مانعة للانزلاق مدمجة في كوستر زينة، ملحقات السيارة الداخلية، لون اسود",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 94.5,
+      "wasPrice": 94.5,
+      "avg90": 94.5,
+      "minHist": 94.5,
+      "marketMin": 94.5,
+      "history": [
+        94.5,
+        94.5
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/713NNLmDI4L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0F5BM9THK",
+      "name": "ايونك منشفة تجفيف سيارة احترافية فاخرة من المايكروفايبر، فائقة الامتصاص مع تقنية الحلقة الملفوفة، تجفيف خالٍ من الخطوط والخدوش للسيارات 40 × 60 سم (رمادي)",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 295.0,
+      "wasPrice": 295.0,
+      "avg90": 295.0,
+      "minHist": 295.0,
+      "marketMin": 295.0,
+      "history": [
+        295.0,
+        295.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71STMzVfgKL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B091J64SNB",
+      "name": "كمبرسر للسيارة 2 اسطوانة 12 فولت موديل توتال TTAC2506",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 155000.0,
+      "wasPrice": 155000.0,
+      "avg90": 155000.0,
+      "minHist": 155000.0,
+      "marketMin": 155000.0,
+      "history": [
+        155000.0,
+        155000.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/610WP8BiEwL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B08WJLCBC9",
+      "name": "معطر جو للسيارة يثبت على مراية السيارة، بزيوت عطرية وغطاء موزع خشبي، برائحة بلاك ايس، أسود",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 53.0,
+      "wasPrice": 53.0,
+      "avg90": 53.0,
+      "minHist": 53.0,
+      "marketMin": 53.0,
+      "history": [
+        53.0,
+        53.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61t6oWZxGXL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B096L7LCRY",
+      "name": "فوطة مايكروفايبر للسيارات دبل فيس، 25×35سم - ألوان متنوعة - مقاس صغير",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 18.17,
+      "wasPrice": 18.17,
+      "avg90": 18.17,
+      "minHist": 18.17,
+      "marketMin": 18.17,
+      "history": [
+        18.17,
+        18.17
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71AJWihjPoL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B09V27R871",
+      "name": "مظلة واقية من الشمس للزجاج الامامي للسيارة قابلة للطي من ان سي، تحجب الاشعة فوق البنفسجية للسيارة [48 25.6 انش (122 × 65 سم)] تناسب معظم السيارات",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 125.0,
+      "wasPrice": 125.0,
+      "avg90": 125.0,
+      "minHist": 125.0,
+      "marketMin": 125.0,
+      "history": [
+        125.0,
+        125.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41gto9vM37L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0CMVB27L8",
+      "name": "معطر جو من فوج، بنكهة الفراولة",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 33.8,
+      "wasPrice": 33.8,
+      "avg90": 33.8,
+      "minHist": 33.8,
+      "marketMin": 33.8,
+      "history": [
+        33.8,
+        33.8
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51M4INEDahL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0C5VJ3XTK",
+      "name": "TotalEnergies - سائل تنظيف الزجاج الأمامي ضد الحشرات",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 149.0,
+      "wasPrice": 149.0,
+      "avg90": 149.0,
+      "minHist": 149.0,
+      "marketMin": 149.0,
+      "history": [
+        149.0,
+        149.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61bqcxcc8FL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0DHRY1YL5",
+      "name": "مجموعة سدادات مانعة للتسرب للفجوات في السيارة - منظم فجوة مقعد السيارة، سدادة فجوة المقعد مع حامل موبايل، منظم جانبي لمقعد السيارة لمنع سقوط الأغراض بين المقاعد (قطعتان-أسود)",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 84.0,
+      "wasPrice": 84.0,
+      "avg90": 84.0,
+      "minHist": 84.0,
+      "marketMin": 84.0,
+      "history": [
+        84.0,
+        84.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W7EqjJc0L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B08WJQ6RY3",
+      "name": "واقي سيارة 3 في 1 من فريدا، فروستي - 300 مل",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 74.0,
+      "wasPrice": 74.0,
+      "avg90": 74.0,
+      "minHist": 74.0,
+      "marketMin": 74.0,
+      "history": [
+        74.0,
+        74.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/41cjBbCITnL._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B0998DWDKY",
+      "name": "حامل مناديل جلد للسيارة للتعليق على الجزء الخلفي بمسند رأس المقعد، حامل مناديل قابل للتعليق للسيارة، حامل مناديل ورقية متعدد الاستخدامات للسيارة، من ساينش",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 75.0,
+      "wasPrice": 75.0,
+      "avg90": 75.0,
+      "minHist": 75.0,
+      "marketMin": 75.0,
+      "history": [
+        75.0,
+        75.0
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61urPoaN7iS._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B09JSG21L6",
+      "name": "قماشة تنظيف من إيرلاب من المايكروفايبر، أزرق، 41 × 41 سم، 4 قطع، فائقة الامتصاص وخالية من الوبر والخطوط",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 129.85,
+      "wasPrice": 129.85,
+      "avg90": 129.85,
+      "minHist": 129.85,
+      "marketMin": 129.85,
+      "history": [
+        129.85,
+        129.85
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81ngRlrcn+L._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
+    },
+    {
+      "id": "B098TWVN97",
+      "name": "توتال تمساح كوريك 2 طن 15 باوند الموديل: توتال THT108225",
+      "category": "الأكثر مبيعاً - مستلزمات سيارات",
+      "currentPrice": 1595.79,
+      "wasPrice": 1595.79,
+      "avg90": 1595.79,
+      "minHist": 1595.79,
+      "marketMin": 1595.79,
+      "history": [
+        1595.79,
+        1595.79
+      ],
+      "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51Xltlc1PiS._AC_UL300_SR300,200_.jpg",
+      "sellerName": "Amazon.eg",
+      "sellerRating": 85.0,
+      "sellerReviews": 10,
+      "isAmazonOrFba": false,
+      "competitorSource": "Amazon Baseline"
     }
   ]
 }
