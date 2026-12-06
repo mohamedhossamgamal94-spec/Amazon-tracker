@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:00:24.861504+00:00",
+  "generatedAt": "2026-12-06T10:35:17.371464+00:00",
   "total": 8,
   "deals": [
     {
@@ -8,7 +8,7 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 87.0,
       "wasPrice": 87.0,
-      "avg90": 94.46,
+      "avg90": 94.19,
       "minHist": 87.0,
       "marketMin": null,
       "history": [
@@ -39,7 +39,7 @@
         94.99,
         94.99,
         94.99,
-        94.99,
+        87.0,
         87.0,
         87.0
       ],
@@ -49,23 +49,22 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-06T10:00:24.861504+00:00",
+      "timestamp": "2026-12-06T10:35:17.371464+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 46,
-      "realDiscountPct": 7.9
+      "realDiscountPct": 7.6
     },
     {
       "id": "B091CZJK32",
       "name": "لعبة كريتيف للاطفال بتصميم فك واسنان التمساح الذي يعض الاصبع لعبة مسلية",
       "category": "ألعاب وهوايات",
-      "currentPrice": 90.85,
-      "wasPrice": 90.85,
-      "avg90": 92.18,
+      "currentPrice": 92.07,
+      "wasPrice": 92.07,
+      "avg90": 92.17,
       "minHist": 90.85,
       "marketMin": null,
       "history": [
-        92.35,
         92.35,
         92.35,
         92.35,
@@ -94,7 +93,8 @@
         91.85,
         91.35,
         90.85,
-        90.85
+        90.85,
+        92.07
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61W3yu9wAcL._AC_UL300_SR300,200_.jpg",
       "sellerName": "غير محدد (صفحة بحث)",
@@ -102,11 +102,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-06T10:00:24.861504+00:00",
+      "timestamp": "2026-12-06T10:35:17.371464+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
-      "score": 39,
-      "realDiscountPct": 1.4
+      "score": 38,
+      "realDiscountPct": 0.1
     },
     {
       "id": "B0CDHKJM39",
@@ -155,7 +155,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-06T10:00:24.861504+00:00",
+      "timestamp": "2026-12-06T10:35:17.371464+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -208,7 +208,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-06T10:00:24.861504+00:00",
+      "timestamp": "2026-12-06T10:35:17.371464+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -261,7 +261,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-06T10:00:24.861504+00:00",
+      "timestamp": "2026-12-06T10:35:17.371464+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -291,6 +291,7 @@
         66.88,
         66.88,
         66.88,
+        66.88,
         66.88
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/61QcpyGG6zL._AC_UL300_SR300,200_.jpg",
@@ -299,7 +300,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-06T10:00:24.861504+00:00",
+      "timestamp": "2026-12-06T10:35:17.371464+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -329,6 +330,7 @@
         278.0,
         278.0,
         278.0,
+        278.0,
         278.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/519JU4SjSKL._AC_UL300_SR300,200_.jpg",
@@ -337,7 +339,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-06T10:00:24.861504+00:00",
+      "timestamp": "2026-12-06T10:35:17.371464+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -353,7 +355,6 @@
       "minHist": 79.5,
       "marketMin": null,
       "history": [
-        103.6,
         103.6,
         103.6,
         103.6,
@@ -382,6 +383,7 @@
         103.6,
         103.6,
         103.6,
+        103.6,
         103.6
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71HqFGroRsL._AC_UL300_SR300,200_.jpg",
@@ -390,7 +392,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-06T10:00:24.861504+00:00",
+      "timestamp": "2026-12-06T10:35:17.371464+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 37,
