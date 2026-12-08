@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:40:17.833481+00:00",
+  "generatedAt": "2026-12-08T22:45:22.485812+00:00",
   "total": 8,
   "deals": [
     {
@@ -49,7 +49,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-08T22:40:17.833481+00:00",
+      "timestamp": "2026-12-08T22:45:22.485812+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -102,7 +102,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-08T22:40:17.833481+00:00",
+      "timestamp": "2026-12-08T22:45:22.485812+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -155,7 +155,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-08T22:40:17.833481+00:00",
+      "timestamp": "2026-12-08T22:45:22.485812+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -197,6 +197,7 @@
         99.0,
         99.0,
         99.0,
+        99.0,
         99.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-nKZK6+vL._AC_UL300_SR300,200_.jpg",
@@ -205,7 +206,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-08T22:40:17.833481+00:00",
+      "timestamp": "2026-12-08T22:45:22.485812+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -258,7 +259,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-08T22:40:17.833481+00:00",
+      "timestamp": "2026-12-08T22:45:22.485812+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -300,6 +301,7 @@
         148.45,
         148.45,
         148.45,
+        148.45,
         148.45
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71vG+KdbEKL._AC_UL300_SR300,200_.jpg",
@@ -308,7 +310,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-08T22:40:17.833481+00:00",
+      "timestamp": "2026-12-08T22:45:22.485812+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -324,7 +326,6 @@
       "minHist": 87.0,
       "marketMin": null,
       "history": [
-        94.0,
         87.0,
         87.0,
         94.0,
@@ -337,6 +338,7 @@
         94.0,
         94.0,
         87.0,
+        94.0,
         94.0,
         94.0,
         94.0,
@@ -361,7 +363,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-08T22:40:17.833481+00:00",
+      "timestamp": "2026-12-08T22:45:22.485812+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -373,11 +375,10 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 110.25,
       "wasPrice": 110.25,
-      "avg90": 103.18,
+      "avg90": 103.31,
       "minHist": 95.0,
       "marketMin": null,
       "history": [
-        106.5,
         106.5,
         95.0,
         95.0,
@@ -406,6 +407,7 @@
         106.5,
         106.5,
         110.25,
+        110.25,
         110.25
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/71HqFGroRsL._AC_UL300_SR300,200_.jpg",
@@ -414,11 +416,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-08T22:40:17.833481+00:00",
+      "timestamp": "2026-12-08T22:45:22.485812+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 35,
-      "realDiscountPct": -6.8
+      "realDiscountPct": -6.7
     }
   ]
 }
