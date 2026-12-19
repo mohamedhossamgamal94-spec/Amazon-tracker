@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:30:53.184518+00:00",
+  "generatedAt": "2026-12-19T07:35:35.115231+00:00",
   "total": 8,
   "deals": [
     {
@@ -8,7 +8,7 @@
       "category": "ساعات وإكسسوارات",
       "currentPrice": 1999.0,
       "wasPrice": 2555.0,
-      "avg90": 2101.59,
+      "avg90": 2097.93,
       "minHist": 1999.0,
       "marketMin": null,
       "history": [
@@ -38,6 +38,7 @@
         1999.0,
         1999.0,
         1999.0,
+        1999.0,
         1999.0
       ],
       "imageUrl": "https://m.media-amazon.com/images/I/61+wwNBP7aL._AC_UL320_.jpg",
@@ -46,37 +47,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-19T07:30:53.184518+00:00",
+      "timestamp": "2026-12-19T07:35:35.115231+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 34,
-      "realDiscountPct": 4.9
-    },
-    {
-      "id": "B0FXY86KMT",
-      "name": "ساعة ذكية 6R (OSW-823) مع مكالمات بلوتوث، شاشة HD 1.38 بوصة من اورايمو، مراقب صحة 24 ساعة (معدل نبضات القلب، تشبع الأكسجين)، أكثر من 100 وضع رياضي، مقاومة للماء IP68، بطارية تدوم 7 أيام",
-      "category": "ساعات وإكسسوارات",
-      "currentPrice": 1199.0,
-      "wasPrice": 1469.0,
-      "avg90": 1232.67,
-      "minHist": 1199.0,
-      "marketMin": null,
-      "history": [
-        1300.0,
-        1199.0,
-        1199.0
-      ],
-      "imageUrl": "https://m.media-amazon.com/images/I/51JQKqlQkZL._AC_UL320_.jpg",
-      "sellerName": "غير محدد (صفحة بحث)",
-      "sellerRating": 0.0,
-      "sellerReviews": 0,
-      "isAmazonOrFba": false,
-      "hasRealHistory": true,
-      "timestamp": "2026-12-19T07:30:53.184518+00:00",
-      "competitorSource": "لا يوجد مطابق دقيق",
-      "verdictType": "FAKE",
-      "score": 33,
-      "realDiscountPct": 2.7
+      "realDiscountPct": 4.7
     },
     {
       "id": "B0HQL44BT9",
@@ -84,7 +59,7 @@
       "category": "ساعات وإكسسوارات",
       "currentPrice": 299.0,
       "wasPrice": 499.0,
-      "avg90": 305.3,
+      "avg90": 304.6,
       "minHist": 299.0,
       "marketMin": null,
       "history": [
@@ -96,7 +71,7 @@
         320.0,
         320.0,
         320.0,
-        320.0,
+        299.0,
         299.0,
         299.0,
         299.0,
@@ -125,11 +100,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-19T07:30:53.184518+00:00",
+      "timestamp": "2026-12-19T07:35:35.115231+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
-      "score": 15,
-      "realDiscountPct": 2.1
+      "score": 14,
+      "realDiscountPct": 1.8
     },
     {
       "id": "B0DRPKLBCN",
@@ -178,7 +153,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-19T07:30:53.184518+00:00",
+      "timestamp": "2026-12-19T07:35:35.115231+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 14,
@@ -231,7 +206,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-19T07:30:53.184518+00:00",
+      "timestamp": "2026-12-19T07:35:35.115231+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 22,
@@ -284,7 +259,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-19T07:30:53.184518+00:00",
+      "timestamp": "2026-12-19T07:35:35.115231+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 24,
@@ -337,11 +312,46 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-19T07:30:53.184518+00:00",
+      "timestamp": "2026-12-19T07:35:35.115231+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 28,
       "realDiscountPct": 0.0
+    },
+    {
+      "id": "B0DWFQCY3V",
+      "name": "ساعة هواوي باند 10 الذكية، تصميم معدني وارتداء مريح، تحليل نوم احترافي، مساعدة صحية عاطفية، 100 وضع للتمرين، عمر بطارية قوي، اي او اس واندرويد، اسود",
+      "category": "ساعات وإكسسوارات",
+      "currentPrice": 1900.0,
+      "wasPrice": 2349.0,
+      "avg90": 1778.33,
+      "minHist": 1709.0,
+      "marketMin": null,
+      "history": [
+        1709.0,
+        1709.0,
+        1709.0,
+        1709.0,
+        1709.0,
+        1799.0,
+        1799.0,
+        1799.0,
+        1799.0,
+        1799.0,
+        1900.0,
+        1900.0
+      ],
+      "imageUrl": "https://m.media-amazon.com/images/I/41abF4vT-OL._AC_UL320_.jpg",
+      "sellerName": "غير محدد (صفحة بحث)",
+      "sellerRating": 0.0,
+      "sellerReviews": 0,
+      "isAmazonOrFba": false,
+      "hasRealHistory": true,
+      "timestamp": "2026-12-19T07:35:35.115231+00:00",
+      "competitorSource": "لا يوجد مطابق دقيق",
+      "verdictType": "FAKE",
+      "score": 25,
+      "realDiscountPct": -6.8
     },
     {
       "id": "B0FMQ3NNBG",
@@ -349,11 +359,10 @@
       "category": "ساعات وإكسسوارات",
       "currentPrice": 1210.0,
       "wasPrice": 1660.0,
-      "avg90": 1080.69,
+      "avg90": 1083.14,
       "minHist": 1022.75,
       "marketMin": null,
       "history": [
-        1136.39,
         1136.39,
         1136.39,
         1136.39,
@@ -382,6 +391,7 @@
         1022.75,
         1022.75,
         1210.0,
+        1210.0,
         1210.0
       ],
       "imageUrl": "https://m.media-amazon.com/images/I/61alXwrLh4L._AC_UL320_.jpg",
@@ -390,11 +400,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-19T07:30:53.184518+00:00",
+      "timestamp": "2026-12-19T07:35:35.115231+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 17,
-      "realDiscountPct": -12.0
+      "realDiscountPct": -11.7
     }
   ]
 }
