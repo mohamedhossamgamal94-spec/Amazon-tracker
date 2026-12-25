@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:14:07.649991+00:00",
+  "generatedAt": "2026-12-25T19:20:46.566697+00:00",
   "total": 8,
   "deals": [
     {
@@ -49,7 +49,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-25T19:14:07.649991+00:00",
+      "timestamp": "2026-12-25T19:20:46.566697+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 36,
@@ -102,7 +102,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-25T19:14:07.649991+00:00",
+      "timestamp": "2026-12-25T19:20:46.566697+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -155,7 +155,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-25T19:14:07.649991+00:00",
+      "timestamp": "2026-12-25T19:20:46.566697+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -208,7 +208,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-25T19:14:07.649991+00:00",
+      "timestamp": "2026-12-25T19:20:46.566697+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -261,7 +261,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-25T19:14:07.649991+00:00",
+      "timestamp": "2026-12-25T19:20:46.566697+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -314,7 +314,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-25T19:14:07.649991+00:00",
+      "timestamp": "2026-12-25T19:20:46.566697+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -367,7 +367,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-25T19:14:07.649991+00:00",
+      "timestamp": "2026-12-25T19:20:46.566697+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -379,7 +379,7 @@
       "category": "موبايلات وتابلت",
       "currentPrice": 17400.0,
       "wasPrice": 17400.0,
-      "avg90": 16960.0,
+      "avg90": 16980.0,
       "minHist": 16800.0,
       "marketMin": null,
       "history": [
@@ -404,7 +404,7 @@
         16800.0,
         16800.0,
         16800.0,
-        16800.0,
+        17400.0,
         17400.0,
         17400.0,
         17400.0,
@@ -420,11 +420,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2026-12-25T19:14:07.649991+00:00",
+      "timestamp": "2026-12-25T19:20:46.566697+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 37,
-      "realDiscountPct": -2.6
+      "realDiscountPct": -2.5
     }
   ]
 }
