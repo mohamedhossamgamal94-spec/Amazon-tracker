@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:25:17.583337+00:00",
+  "generatedAt": "2027-01-01T14:30:08.478203+00:00",
   "total": 8,
   "deals": [
     {
@@ -8,13 +8,13 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 77.25,
       "wasPrice": 77.25,
-      "avg90": 79.25,
+      "avg90": 78.58,
       "minHist": 77.25,
       "marketMin": null,
       "history": [
         97.27,
         97.27,
-        97.27,
+        77.25,
         77.25,
         77.25,
         77.25,
@@ -49,11 +49,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T14:25:17.583337+00:00",
+      "timestamp": "2027-01-01T14:30:08.478203+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
-      "score": 41,
-      "realDiscountPct": 2.5
+      "score": 40,
+      "realDiscountPct": 1.7
     },
     {
       "id": "B0BK8MVX46",
@@ -61,7 +61,7 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 288.5,
       "wasPrice": 288.5,
-      "avg90": 288.68,
+      "avg90": 288.67,
       "minHist": 288.5,
       "marketMin": null,
       "history": [
@@ -85,7 +85,7 @@
         288.75,
         288.75,
         288.75,
-        288.75,
+        288.5,
         288.5,
         288.5,
         288.5,
@@ -102,7 +102,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T14:25:17.583337+00:00",
+      "timestamp": "2027-01-01T14:30:08.478203+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -112,8 +112,8 @@
       "id": "B0GX8DMRWJ",
       "name": "مكعب الجبن الاسفنجي، مكعب ضغط الجبن المزيف، لعبة محاكاة تخفيف التوتر، لعبة يد إسفنجية لتخفيف التوتر، كرات ضغط إسفنجية بالجبن الناعم، جوائز الفصول الدراسية، العاب تململ تهدئة للبالغين",
       "category": "ألعاب وهوايات",
-      "currentPrice": 91.99,
-      "wasPrice": 91.99,
+      "currentPrice": 92.0,
+      "wasPrice": 92.0,
       "avg90": 91.99,
       "minHist": 91.99,
       "marketMin": null,
@@ -147,7 +147,7 @@
         91.99,
         91.99,
         91.99,
-        91.99
+        92.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/51-nKZK6+vL._AC_UL300_SR300,200_.jpg",
       "sellerName": "غير محدد (صفحة بحث)",
@@ -155,7 +155,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T14:25:17.583337+00:00",
+      "timestamp": "2027-01-01T14:30:08.478203+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -208,7 +208,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T14:25:17.583337+00:00",
+      "timestamp": "2027-01-01T14:30:08.478203+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -261,7 +261,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T14:25:17.583337+00:00",
+      "timestamp": "2027-01-01T14:30:08.478203+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -314,7 +314,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T14:25:17.583337+00:00",
+      "timestamp": "2027-01-01T14:30:08.478203+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -367,7 +367,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T14:25:17.583337+00:00",
+      "timestamp": "2027-01-01T14:30:08.478203+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -379,11 +379,10 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 29.0,
       "wasPrice": 29.0,
-      "avg90": 28.53,
+      "avg90": 28.63,
       "minHist": 24.0,
       "marketMin": null,
       "history": [
-        26.0,
         26.0,
         26.0,
         29.0,
@@ -412,6 +411,7 @@
         29.0,
         29.0,
         24.0,
+        29.0,
         29.0
       ],
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/I/81UkicuRn-L._AC_UL300_SR300,200_.jpg",
@@ -420,11 +420,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T14:25:17.583337+00:00",
+      "timestamp": "2027-01-01T14:30:08.478203+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 37,
-      "realDiscountPct": -1.6
+      "realDiscountPct": -1.3
     }
   ]
 }
