@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:30:24.736896+00:00",
+  "generatedAt": "2027-01-01T10:35:33.484867+00:00",
   "total": 8,
   "deals": [
     {
@@ -8,7 +8,7 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 77.25,
       "wasPrice": 77.25,
-      "avg90": 86.59,
+      "avg90": 85.93,
       "minHist": 77.25,
       "marketMin": null,
       "history": [
@@ -25,7 +25,7 @@
         97.27,
         97.27,
         97.27,
-        97.27,
+        77.25,
         77.25,
         77.25,
         77.25,
@@ -49,11 +49,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T10:30:24.736896+00:00",
+      "timestamp": "2027-01-01T10:35:33.484867+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "REAL",
-      "score": 77,
-      "realDiscountPct": 10.8
+      "score": 76,
+      "realDiscountPct": 10.1
     },
     {
       "id": "B09DG9YK7G",
@@ -61,7 +61,7 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 91.0,
       "wasPrice": 91.0,
-      "avg90": 91.2,
+      "avg90": 91.17,
       "minHist": 91.0,
       "marketMin": null,
       "history": [
@@ -70,7 +70,7 @@
         92.0,
         92.0,
         92.0,
-        92.0,
+        91.0,
         91.0,
         91.0,
         91.0,
@@ -102,7 +102,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T10:30:24.736896+00:00",
+      "timestamp": "2027-01-01T10:35:33.484867+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -155,7 +155,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T10:30:24.736896+00:00",
+      "timestamp": "2027-01-01T10:35:33.484867+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -208,7 +208,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T10:30:24.736896+00:00",
+      "timestamp": "2027-01-01T10:35:33.484867+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -261,7 +261,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T10:30:24.736896+00:00",
+      "timestamp": "2027-01-01T10:35:33.484867+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -314,7 +314,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T10:30:24.736896+00:00",
+      "timestamp": "2027-01-01T10:35:33.484867+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -367,7 +367,7 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T10:30:24.736896+00:00",
+      "timestamp": "2027-01-01T10:35:33.484867+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 38,
@@ -379,7 +379,7 @@
       "category": "ألعاب وهوايات",
       "currentPrice": 29.0,
       "wasPrice": 29.0,
-      "avg90": 27.6,
+      "avg90": 27.7,
       "minHist": 26.0,
       "marketMin": null,
       "history": [
@@ -396,7 +396,7 @@
         26.0,
         26.0,
         26.0,
-        26.0,
+        29.0,
         29.0,
         29.0,
         29.0,
@@ -420,11 +420,11 @@
       "sellerReviews": 0,
       "isAmazonOrFba": false,
       "hasRealHistory": true,
-      "timestamp": "2027-01-01T10:30:24.736896+00:00",
+      "timestamp": "2027-01-01T10:35:33.484867+00:00",
       "competitorSource": "لا يوجد مطابق دقيق",
       "verdictType": "FAKE",
       "score": 36,
-      "realDiscountPct": -5.1
+      "realDiscountPct": -4.7
     }
   ]
 }
